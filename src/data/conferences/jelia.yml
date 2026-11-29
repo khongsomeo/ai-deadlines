@@ -1,0 +1,41 @@
+- title: JELIA
+  year: 2025
+  id: jelia25
+  full_name: 19th European Conference on Logics in Artificial Intelligence
+  link: "https://viam.science.tsu.ge/jelia2025/"
+  deadlines:
+    - type: abstract
+      label: "Abstract submission"
+      date: "2025-05-02 23:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: "(Extended) Abstract submission"
+      date: "2025-05-30 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper submission"
+      date: "2025-05-09 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Paper submission"
+      date: "2025-06-04 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of acceptance"
+      date: "2025-07-04 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Kutaisi
+  country: Georgia
+  venue: Kutaisi International University (KIU)
+  format: in-person
+  date: "September 1-4, 2025"
+  start: 2025-09-01
+  end: 2025-09-04
+  tags:
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1598/
+  note: "<b>Review:</b> Single-blind (not anonymous). <b>Length:</b> Long papers max 13 pages, short papers max 6 pages (excluding references and acknowledgments). <b>Platform:</b> EasyChair. <b>Preprints:</b> Dual submission not permitted (workshops without archival proceedings allowed). <b>Presentation:</b> In-person in Kutaisi, Georgia. <b>Proceedings:</b> Springer LNAI / LNCS (selected papers invited to TPLP journal fast-track)."

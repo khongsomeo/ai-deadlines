@@ -1,0 +1,31 @@
+- title: IPCO
+  year: 2027
+  id: ipco27
+  full_name: International Conference on Integer Programming and Combinatorial Optimization
+  link: https://ipco2027.org/
+  deadlines:
+    - type: submission
+      label: Paper Submission
+      date: "2026-11-10 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Notification of Acceptance
+      date: "2027-01-31 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: New York, NY, United States
+  city: New York, NY
+  country: United States
+  venue: Columbia University
+  format: in-person
+  date: June 15-17, 2027
+  start: 2027-06-15
+  end: 2027-06-17
+  note: '<b>Review:</b> Single-blind. <b>Length:</b> Max 12 pages in Springer LNCS format (excluding bibliography and optional appendix). <b>Platform:</b> EasyChair. <b>Preprints:</b> Permitted. <b>Presentation:</b> In-person in New York, NY. <b>Proceedings:</b> Springer LNCS.'
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/370/
+  tags:
+    - machine-learning
+    - data-mining

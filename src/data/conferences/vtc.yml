@@ -1,0 +1,31 @@
+- title: VTC
+  year: 2027
+  id: vtc27
+  full_name: "The 2027 IEEE 106th Vehicular Technology Conference: VTC2027-Fall"
+  link: "https://events.vtsociety.org/vtc2027-fall/"
+  deadlines:
+    - type: submission
+      label: "Regular Paper Submission"
+      date: "2027-02-01 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Acceptance Notification"
+      date: "2027-04-14 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Osaka"
+  country: "Japan"
+  venue: TBD
+  format: hybrid
+  date: "September 27-30, 2027"
+  start: 2027-09-27
+  end: 2027-09-30
+  tags:
+    - machine-learning
+    - signal-processing
+    - robotics
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/757/"
+  note: "<b>Length:</b> Regular papers up to 5 pages without overlength charge (up to 7 pages with additional fee; max 8 pages for review). <b>Platform:</b> TrackChair. <b>Presentation:</b> Hybrid (virtual presentations available for those who cannot travel). <b>Proceedings:</b> IEEE Xplore."

@@ -1,0 +1,43 @@
+- title: FSCD
+  year: 2027
+  id: fscd27
+  full_name: "12th International Conference on Formal Structures for Computation and Deduction"
+  link: "https://fscd-cade.science.ru.nl/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission Deadline"
+      date: "2027-04-19 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission Deadline"
+      date: "2027-04-26 23:59:00"
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: "Author Response Period Start"
+      date: "2027-06-08 07:59:00"
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: "Author Response Period End"
+      date: "2027-06-12 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Paper Notification"
+      date: "2027-06-28 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Nijmegen"
+  country: "The Netherlands"
+  venue: "Van der Valk Hotel Nijmegen-Lent"
+  format: in-person
+  date: "August 23-26, 2027"
+  start: 2027-08-23
+  end: 2027-08-26
+  tags:
+    - machine-learning
+    - security-and-privacy
+    - quantum-computing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2290/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Regular research papers max 15 pages excluding references and appendices; system descriptions max 15 pages excluding references (LIPIcs style). <b>Platform:</b> EasyChair (https://easychair.org/conferences/?conf=fscd2027). <b>Preprints:</b> Dual submission prohibited. <b>Presentation:</b> In-person presentation expected. <b>Proceedings:</b> Leibniz International Proceedings in Informatics (LIPIcs) open access."

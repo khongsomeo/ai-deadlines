@@ -1,0 +1,56 @@
+- title: ETRA
+  year: 2027
+  id: etra27
+  full_name: 2027 ACM Symposium on Eye Tracking Research & Applications
+  link: "https://etra.acm.org/2027/"
+  deadlines:
+    - type: abstract
+      label: "(Full Paper) Abstract Submission"
+      date: "2026-10-09 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Full Paper) Paper Submission"
+      date: "2026-10-16 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(Full Paper) First Round Reviews and Notifications"
+      date: "2027-01-22 07:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Full Paper) Revisions Due"
+      date: "2027-02-19 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(Full Paper) Second Round Reviews and Notifications"
+      date: "2027-03-16 07:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: "(Short Paper) Abstract Submission"
+      date: "2027-02-04 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Short Paper) Paper Submission"
+      date: "2027-02-11 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(Short Paper) Reviews and Notifications"
+      date: "2027-03-25 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Pamplona, Spain
+  city: Pamplona
+  country: Spain
+  venue: Baluarte Conference Centre and Auditorium
+  format: in-person
+  date: "June 7-10, 2027"
+  start: 2027-06-07
+  end: 2027-06-10
+  tags:
+    - human-computer-interaction
+    - computer-vision
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2263/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Full papers max 14 pages single-column plus unlimited references; short papers max 8 pages double-column plus unlimited references (max 150 words abstract). <b>Platform:</b> Precision Conference System (PCS). <b>Preprints:</b> Discretion advised (refrain from uploading 30 days prior to submission until camera-ready); dual submission prohibited. <b>Presentation:</b> In-person in Pamplona, Spain. <b>Proceedings:</b> PACM CGIT or PACM HCI (Full Papers) / ACM Digital Library (Short Papers)."

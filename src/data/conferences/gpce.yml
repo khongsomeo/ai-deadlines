@@ -1,0 +1,37 @@
+- title: GPCE
+  year: 2026
+  id: gpce26
+  full_name: "The ACM SIGPLAN International Conference on Generative Programming: Concepts & Experiences"
+  link: "https://2026.ecoop.org/home/gpce-2026"
+  deadlines:
+    - type: submission
+      label: "Paper deadline"
+      date: "2026-03-12 23:59:00"
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: "Author response period starts"
+      date: "2026-04-13 07:59:00"
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: "Author response period ends"
+      date: "2026-04-16 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Author Notification"
+      date: "2026-04-23 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Brussels"
+  country: "Belgium"
+  venue: "Vrije Universiteit Brussel"
+  format: in-person
+  date: "June 29, 2026"
+  start: 2026-06-29
+  end: 2026-06-29
+  tags:
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1039/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Full papers max 10 pages, short papers max 5 pages, tool demonstrations max 5 pages + 5-page demo outline, generative pearls max 10 pages (all excluding bibliography; ACM SIGPLAN format). <b>Platform:</b> HotCRP (https://gpce26.hotcrp.com/). <b>Preprints:</b> Original and unpublished work; adheres to ACM Publications Policies. <b>Presentation:</b> In-person in Brussels, Belgium. <b>Proceedings:</b> ACM Digital Library."

@@ -1,0 +1,45 @@
+- title: ETS
+  year: 2027
+  id: ets27
+  full_name: IEEE European Test Symposium
+  link: "https://ets2027.co.uk/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Deadline"
+      date: "2026-12-08 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Final PDF Submission Deadline"
+      date: "2026-12-15 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Industrial Track) Industrial Paper Submission"
+      date: "2026-12-15 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Authors Notification"
+      date: "2027-02-19 07:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(Industrial Track) Author Notification"
+      date: "2027-03-05 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: London, United Kingdom
+  city: London
+  country: United Kingdom
+  venue: "Senate House, University of London"
+  format: in-person
+  date: "May 24-28, 2027"
+  start: 2027-05-24
+  end: 2027-05-28
+  tags:
+    - machine-learning
+    - security-and-privacy
+    - signal-processing
+    - cryptography
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2316/"
+  note: "<b>Review:</b> Single-blind (submissions must not be anonymized). <b>Length:</b> Full scientific papers up to 6 pages inclusive of figures, tables, and references (short papers up to 4 pages for poster presentation; IEEE 2-column format); industrial papers 2 to 6 pages. <b>Platform:</b> Mole Systems. <b>Preprints:</b> Multiple submissions prohibited; IEEE plagiarism and AI policies apply. <b>Presentation:</b> In-person in London, UK (mandatory presentation; non-presented papers removed from IEEE Xplore). <b>Proceedings:</b> IEEE Xplore."

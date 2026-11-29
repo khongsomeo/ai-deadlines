@@ -1,0 +1,35 @@
+- title: MUM
+  year: 2026
+  id: mum26
+  full_name: 25th International Conference on Mobile and Ubiquitous Multimedia
+  link: "https://www.mum-conf.org/2026/"
+  deadlines:
+    - type: submission
+      label: Paper Submission
+      date: "2026-08-20 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (Extended) Paper Submission
+      date: "2026-08-27 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Decision Notification
+      date: "2026-10-05 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Glasgow
+  country: United Kingdom
+  venue: The Advanced Research Centre (ARC) at the University of Glasgow
+  format: in-person
+  date: December 1-4, 2026
+  start: 2026-12-01
+  end: 2026-12-04
+  tags:
+    - multimedia
+    - human-computer-interaction
+    - security-and-privacy
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1615/
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Long papers max 16 pages, short papers max 7 pages (single column, excluding references and appendices). <b>Platform:</b> EasyChair. <b>Preprints:</b> Dual submission not permitted. <b>Presentation:</b> In-person in Glasgow, United Kingdom. <b>Proceedings:</b> ACM Digital Library (ICPS)."

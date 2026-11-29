@@ -1,0 +1,36 @@
+- title: HAI
+  year: 2026
+  id: hai26
+  full_name: The 14th International Conference on Human-Agent Interaction
+  link: "https://hai-conference.net/hai2026/"
+  deadlines:
+    - type: submission
+      label: "Full Paper Submission"
+      date: "2026-05-29 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Full Paper Submission"
+      date: "2026-06-05 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of Acceptance"
+      date: "2026-07-31 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Osaka, Japan
+  city: Osaka
+  country: Japan
+  venue: "Ritsumeikan University, Osaka Ibaraki Campus"
+  format: in-person
+  date: "November 16-19, 2026"
+  start: 2026-11-16
+  end: 2026-11-19
+  tags:
+    - human-computer-interaction
+    - robotics
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2215/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 8 pages of content excluding references (Word ~7,000 words). <b>Platform:</b> Precision Conference System (PCS). <b>Preprints:</b> Allowed prior to submission (must be anonymized). <b>Presentation:</b> In-person in Osaka, Japan. <b>Proceedings:</b> ACM ICPS (ACM Digital Library)."

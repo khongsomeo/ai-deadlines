@@ -1,0 +1,62 @@
+- title: SPAA
+  year: 2027
+  id: spaa27
+  full_name: ACM Symposium on Parallelism in Algorithms and Architectures
+  link: "https://spaa.acm.org/"
+  deadlines:
+    - type: abstract
+      label: (Cycle 1) Abstract Registration
+      date: "2026-09-18 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (Cycle 1) Full Paper Submission
+      date: "2026-09-25 23:59:00"
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: (Cycle 1) Rebuttal Period Begins
+      date: "2026-11-16 00:00:00"
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: (Cycle 1) Rebuttal Period Closes
+      date: "2026-11-18 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: (Cycle 1) Author Notification
+      date: "2026-12-05 23:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: (Cycle 2) Abstract Registration
+      date: "2027-01-22 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (Cycle 2) Full Paper Submission
+      date: "2027-01-29 23:59:00"
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: (Cycle 2) Rebuttal Period Begins
+      date: "2027-03-22 00:00:00"
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: (Cycle 2) Rebuttal Period Closes
+      date: "2027-03-24 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: (Cycle 2) Author Notification
+      date: "2027-04-10 23:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Atlanta, GA
+  country: United States
+  venue: Hyatt Regency Atlanta (FCRC 2027)
+  format: in-person
+  date: "June 5-11, 2027"
+  start: 2027-06-05
+  end: 2027-06-11
+  tags:
+    - information-theory
+    - quantum-computing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1790/
+  note: "<b>Review:</b> Double-blind. <b>Platform:</b> HotCRP. <b>Presentation:</b> In-person in Atlanta, GA. <b>Proceedings:</b> ACM Digital Library."

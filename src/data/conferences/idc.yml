@@ -1,0 +1,29 @@
+- title: IDC
+  year: 2027
+  id: idc27
+  full_name: "ACM Interaction Design and Children Conference"
+  link: "https://idc.acm.org/2027/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission"
+      date: "2027-01-18 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission"
+      date: "2027-01-25 23:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Seattle, WA"
+  country: "United States"
+  venue: "University of Washington"
+  format: in-person
+  date: "June 21-24, 2027"
+  start: 2027-06-21
+  end: 2027-06-24
+  tags:
+    - human-computer-interaction
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/851/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Under 10,000 words excluding references and child participation section. <b>Platform:</b> Precision Conference System (PCS). <b>Presentation:</b> In-person in Seattle, WA. <b>Proceedings:</b> ACM Digital Library."

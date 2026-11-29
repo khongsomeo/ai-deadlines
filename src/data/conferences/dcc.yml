@@ -1,0 +1,40 @@
+- title: DCC
+  year: 2027
+  id: dcc27
+  full_name: Data Compression Conference
+  link: https://datacompressionconference.org/
+  deadlines:
+    - type: submission
+      label: Paper Submission Deadline
+      date: "2026-10-02 23:59:00"
+      timezone: America/Los_Angeles
+    - type: submission
+      label: (Extended) Paper Submission Deadline
+      date: "2026-10-09 23:59:00"
+      timezone: America/Los_Angeles
+    - type: final_decision
+      label: Paper-Acceptance Notification
+      date: "2026-11-22 07:59:00"
+      timezone: America/Los_Angeles
+  timezone: America/Los_Angeles
+  place: Snowbird, UT, United States
+  city: Snowbird, UT
+  country: United States
+  venue: The Cliff Lodge
+  format: in-person
+  date: March 23-26, 2027
+  start: 2027-03-23
+  end: 2027-03-26
+  note: '<b>Review:</b> Single-blind. <b>Length:</b> Single column, max 10 pages total including references and appendices. <b>Platform:</b> Microsoft CMT. <b>Presentation:</b> In-person in Snowbird, UT. <b>Proceedings:</b> IEEE Xplore.'
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/408/
+  tags:
+    - information-theory
+    - signal-processing
+    - multimedia
+    - machine-learning
+    - computer-vision
+    - data-mining
+    - information-retrieval

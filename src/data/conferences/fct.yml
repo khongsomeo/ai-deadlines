@@ -1,0 +1,31 @@
+- title: FCT
+  year: 2027
+  id: fct27
+  full_name: International Symposium on Fundamentals of Computation Theory
+  link: "https://dcti.ucv.ro/fct2027/"
+  deadlines:
+    - type: submission
+      label: "Paper submission deadline"
+      date: "2027-04-23 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Author notification"
+      date: "2027-06-30 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Craiova
+  country: Romania
+  venue: Central University Building, University of Craiova
+  format: in-person
+  date: "September 22-24, 2027"
+  start: 2027-09-22
+  end: 2027-09-24
+  tags:
+    - information-theory
+    - machine-learning
+    - security-and-privacy
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1383/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Max 12 pages including references (Springer LNCS format; appendix permitted and excluded from limit). <b>Platform:</b> Springer Nature METEOR (https://meteor.springer.com/FCT2027). <b>Preprints:</b> Preprints (such as arXiv) permitted; dual submission prohibited. <b>Presentation:</b> In-person attendance and presentation required. <b>Proceedings:</b> Springer Nature LNCS (ARCoSS subseries)."

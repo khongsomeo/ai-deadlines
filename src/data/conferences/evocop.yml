@@ -1,0 +1,33 @@
+- title: EvoCOP
+  year: 2027
+  id: evocop27
+  full_name: The 27th European Conference on Evolutionary Computation in Combinatorial Optimisation
+  link: "https://www.evostar.org/2027/evocop/"
+  deadlines:
+    - type: submission
+      label: "Submission Deadline"
+      date: "2026-11-01 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Submission Deadline"
+      date: "2026-11-16 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification"
+      date: "2027-01-10 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Mainz
+  country: Germany
+  venue: Johannes Gutenberg University Mainz
+  format: hybrid
+  date: "March 31 - April 2, 2027"
+  start: 2027-03-31
+  end: 2027-04-02
+  tags:
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2195/
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 14 pages plus unlimited pages for references, acknowledgements, and AI usage claim (Springer LNCS format). <b>Platform:</b> EasyChair. <b>Presentation:</b> At least one author must register and present the work in real time (on site or online). <b>Proceedings:</b> Springer LNCS."

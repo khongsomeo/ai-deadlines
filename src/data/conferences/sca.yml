@@ -1,0 +1,54 @@
+- title: SCA
+  year: 2026
+  id: sca26
+  full_name: The 25th ACM SIGGRAPH / Eurographics Symposium on Computer Animation
+  link: "https://computeranimation.org/"
+  deadlines:
+    - type: abstract
+      label: Abstract deadline (papers)
+      date: "2026-04-10 23:59:00"
+      timezone: UTC
+    - type: submission
+      label: Submission deadline (papers)
+      date: "2026-04-17 23:59:00"
+      timezone: UTC
+    - type: rebuttal_start
+      label: Rebuttal period starts
+      date: "2026-05-12 07:59:00"
+      timezone: UTC
+    - type: rebuttal_end
+      label: Rebuttal period ends
+      date: "2026-05-19 23:59:00"
+      timezone: UTC
+    - type: final_decision
+      label: Provisional paper notification of acceptance
+      date: "2026-05-29 07:59:00"
+      timezone: UTC
+    - type: submission
+      label: Revised paper deadline
+      date: "2026-06-10 23:59:00"
+      timezone: UTC
+    - type: final_decision
+      label: Journal notification
+      date: "2026-06-12 07:59:00"
+      timezone: UTC
+  timezone: UTC
+  city: Barcelona
+  country: Spain
+  venue: "Facultat de Matematiques i Estadistica, Universitat Politecnica de Catalunya"
+  format: in-person
+  date: "July 8-10, 2026"
+  start: 2026-07-08
+  end: 2026-07-10
+  tags:
+    - machine-learning
+    - computer-vision
+    - multimedia
+    - human-computer-interaction
+    - robotics
+    - speech-processing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/42/
+  note: "<b>Review:</b> Dual-anonymous (double-blind) with a two-cycle review process (provisional acceptance followed by second-round revision and review). <b>Length:</b> No strict maximum length, though Computer Graphics Forum and SCA recommend up to 10 pages excluding references (EG LaTeX template); supplementary material up to 500MB allowed. <b>Platform:</b> Eurographics SRMv2. <b>Preprints:</b> Follows SIGGRAPH anonymity policy; must not have previously appeared in or be currently submitted to any other conference or journal; arXiv and other prior sources must be properly credited without violating anonymity; follows Eurographics AI/LLM guidelines. <b>Presentation:</b> In-person in Barcelona, Spain; one full registration required per accepted paper. <b>Proceedings:</b> Accepted full papers published in Computer Graphics Forum (also available in Eurographics Digital Library)."

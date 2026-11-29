@@ -1,0 +1,42 @@
+- title: LPNMR
+  year: 2026
+  id: lpnmr26
+  full_name: "18th International Conference on Logic Programming and Non-monotonic Reasoning"
+  link: "https://lpnmr2026.aics.aau.at/"
+  deadlines:
+    - type: abstract
+      label: "Paper registration"
+      date: "2026-04-30 23:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: "(Extended) Paper registration"
+      date: "2026-05-10 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper submission"
+      date: "2026-05-07 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Paper submission"
+      date: "2026-05-17 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification"
+      date: "2026-06-11 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Klagenfurt"
+  country: "Austria"
+  venue: "University of Klagenfurt"
+  format: in-person
+  date: "September 7-11, 2026"
+  start: 2026-09-07
+  end: 2026-09-11
+  tags:
+    - data-mining
+    - natural-language-processing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1120/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Long papers up to 15 pages, short papers up to 8 pages (including title page, figures, tables, references, and appendix; Springer LNCS format). <b>Platform:</b> EasyChair. <b>Preprints:</b> Dual submission is prohibited; preprints/workshops without archival proceedings allowed. <b>Presentation:</b> In-person in Klagenfurt, Austria. <b>Proceedings:</b> Springer LNAI."

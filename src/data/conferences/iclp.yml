@@ -1,0 +1,45 @@
+- title: ICLP
+  year: 2026
+  id: iclp26
+  full_name: "The 42nd International Conference on Logic Programming"
+  link: "https://www.semsys.aau.at/events/iclp2026/"
+  deadlines:
+    - type: abstract
+      label: "(Regular Papers) Abstract Registration"
+      date: "2026-01-31 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Regular Papers) Paper Submission"
+      date: "2026-02-07 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(Regular Papers) First Notification"
+      date: "2026-03-12 07:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Technical Communications Submission"
+      date: "2026-03-27 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Regular Papers) Revision Submission"
+      date: "2026-04-03 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Final Notification"
+      date: "2026-04-24 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Lisbon"
+  country: "Portugal"
+  venue: "ISCTE – Instituto Universitário de Lisboa"
+  format: in-person
+  date: "July 20-23, 2026"
+  start: 2026-07-20
+  end: 2026-07-23
+  tags:
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1119/"
+  note: "<b>Length:</b> Regular papers max 14 pages including references (TPLP format); Technical Communications max 12 pages excluding references (EPTCS format). <b>Presentation:</b> In-person in Lisbon, Portugal (held as part of FLoC 2026). <b>Proceedings:</b> Cambridge University Press (Theory and Practice of Logic Programming - TPLP) for regular papers; Electronic Proceedings in Theoretical Computer Science (EPTCS) for Technical Communications."

@@ -1,0 +1,39 @@
+- title: IWQoS
+  year: 2026
+  id: iwqos26
+  full_name: IEEE/ACM International Symposium on Quality of Service
+  link: "https://iwqos2026.ieee-iwqos.org/"
+  deadlines:
+    - type: abstract
+      label: (Extended) Abstract Deadline
+      date: "2026-02-16 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (Extended) Full Paper Deadline
+      date: "2026-02-23 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: (Extended) Notification of Acceptance
+      date: "2026-04-30 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Istanbul, Turkey
+  city: Istanbul
+  country: Turkey
+  venue: Hilton Istanbul Maslak
+  format: in-person
+  date: "June 29 - July 2, 2026"
+  start: 2026-06-29
+  end: 2026-07-02
+  tags:
+    - machine-learning
+    - multimedia
+    - data-mining
+    - cryptography
+    - security-and-privacy
+    - quantum-computing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/717/
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 10 single-spaced, double-column pages including references and appendices (IEEE template, 10pt font). <b>Platform:</b> HotCRP. <b>Preprints:</b> Original research manuscripts only. <b>Presentation:</b> In-person in Istanbul, Türkiye. <b>Proceedings:</b> IEEE Xplore."

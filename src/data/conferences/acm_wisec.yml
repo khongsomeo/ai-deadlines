@@ -1,0 +1,40 @@
+- title: ACM_WiSec
+  year: 2027
+  id: acm_wisec27
+  full_name: The 20th ACM Conference on Security and Privacy in Wireless and Mobile Networks
+  link: "https://ntu-dtc.github.io/wisec2027/"
+  deadlines:
+    - type: submission
+      label: (First Cycle) Paper Submission
+      date: "2026-11-30 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: (First Cycle) Notification
+      date: "2027-01-11 07:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (Second Cycle) Paper Submission
+      date: "2027-02-15 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: (Second Cycle) Notification
+      date: "2027-04-12 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Singapore
+  country: Singapore
+  venue: TBD
+  format: in-person
+  date: "June 29 - July 2, 2027"
+  start: 2027-06-29
+  end: 2027-07-02
+  tags:
+    - security-and-privacy
+    - cryptography
+    - machine-learning
+    - information-theory
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2313/
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Full papers max 10 pages excluding bibliography and well-marked appendices (up to 12 pages total); short papers max 6 pages (including bibliography and appendices); SoK papers max 10 pages excluding bibliography and well-marked appendices (up to 15 pages total), using double-column ACM sigconf format (US Letter). <b>Platform:</b> HotCRP. <b>Preprints:</b> Double/simultaneous submissions are disallowed. <b>Presentation:</b> In-person in Singapore. <b>Proceedings:</b> ACM Digital Library (100% Open Access via ACM Open or subsidized 2027 APC)."

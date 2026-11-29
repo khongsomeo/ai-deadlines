@@ -1,0 +1,36 @@
+- title: I3DG
+  year: 2027
+  id: i3dg27
+  full_name: 2027 ACM SIGGRAPH Symposium on Interactive 3D Graphics and Games
+  link: "https://i3dsymposium.org/2027/"
+  deadlines:
+    - type: submission
+      label: Paper submission deadline
+      date: "2027-02-04 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Notification of committee decisions
+      date: "2027-03-17 07:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Revision deadline for conditionally accepted papers
+      date: "2027-04-02 23:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: TBD
+  country: TBD
+  venue: TBD
+  format: in-person
+  date: "May 2027"
+  start: 2027-05-01
+  end: 2027-05-31
+  tags:
+    - human-computer-interaction
+    - computer-vision
+    - machine-learning
+    - multimedia
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/85/
+  note: "<b>Review:</b> Double-blind peer review; two-round review process; no rebuttal process. <b>Length:</b> Max 16 pages excluding references in ACM conference format (acmsmall). <b>Platform:</b> EasyChair. <b>Presentation:</b> In-person mandatory. <b>Proceedings:</b> PACMCGIT Issue I3D 2027."

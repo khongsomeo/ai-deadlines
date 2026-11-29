@@ -1,0 +1,35 @@
+- title: PRIMA
+  year: 2026
+  id: prima26
+  full_name: The 27th International Conference on Principles and Practice of Multi-Agent Systems
+  link: "https://www.prima2026.org"
+  deadlines:
+    - type: abstract
+      label: (Extended) Abstract Submission
+      date: "2026-08-03 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (Extended) Paper Submission
+      date: "2026-08-03 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Author Notification
+      date: "2026-09-25 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Kumamoto
+  country: Japan
+  venue: Kumamoto-Jo Hall
+  format: in-person
+  date: "December 14-17, 2026"
+  start: 2026-12-14
+  end: 2026-12-17
+  tags:
+    - machine-learning
+    - human-computer-interaction
+    - robotics
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1663/
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Full papers up to 16 pages plus references (short papers up to 6 pages plus references). <b>Platform:</b> Microsoft CMT. <b>Proceedings:</b> Springer LNCS/LNAI."

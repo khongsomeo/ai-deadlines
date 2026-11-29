@@ -1,0 +1,44 @@
+- title: CNSM
+  year: 2026
+  id: cnsm26
+  full_name: "22nd International Conference on Network and Service Management"
+  link: "https://cnsm-conf.org/2026/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission"
+      date: "2026-06-15 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Paper Submission"
+      date: "2026-06-29 23:59:00"
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: "Rebuttal Period Start"
+      date: "2026-08-18 07:59:00"
+      timezone: UTC+2
+    - type: rebuttal_end
+      label: "Rebuttal Period End"
+      date: "2026-08-21 12:00:00"
+      timezone: UTC+2
+    - type: final_decision
+      label: "Acceptance Notification"
+      date: "2026-08-26 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Alcalá de Henares"
+  country: "Spain"
+  venue: "Escuela Politécnica Superior - Universidad de Alcalá"
+  format: in-person
+  date: "October 26-30, 2026"
+  start: 2026-10-26
+  end: 2026-10-30
+  tags:
+    - machine-learning
+    - security-and-privacy
+    - data-mining
+    - multimedia
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/813/"
+  note: "<b>Review:</b> Single-blind with rebuttal phase. <b>Length:</b> Full papers max 9 pages, mini-conference papers max 7 pages, short/poster papers max 5 pages (all including references, IEEE 2-column format, no extra pages permitted). <b>Platform:</b> EDAS (https://edas.info/N35030). <b>Preprints:</b> Original contributions only; multiple submissions and self-plagiarized papers will be rejected without review. <b>Presentation:</b> In-person in Alcalá de Henares (Madrid), Spain (at least one author must register and present the paper in person). <b>Proceedings:</b> IEEE Xplore, with selected papers invited to submit extended versions to IEEE TNSM and IJNM."

@@ -1,0 +1,34 @@
+- title: ICPADS
+  year: 2026
+  id: icpads26
+  full_name: "The 32nd IEEE International Conference on Parallel and Distributed Systems"
+  link: "https://www.cloud-conf.net/icpads2026/"
+  deadlines:
+    - type: submission
+      label: "Research Paper Submission Deadline"
+      date: "2026-08-15 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Author Notification"
+      date: "2026-09-15 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Tokyo"
+  country: "Japan"
+  venue: "International Conference Center, Waseda University"
+  format: in-person
+  date: "November 22-26, 2026"
+  start: 2026-11-22
+  end: 2026-11-26
+  tags:
+    - machine-learning
+    - security-and-privacy
+    - data-mining
+    - cryptography
+    - robotics
+    - signal-processing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1164/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Max 8 pages including figures and references (up to 2 additional pages subject to overlength page charge; IEEE 2-column, 10pt format). <b>Platform:</b> EasyChair (https://easychair.org/conferences/?conf=ieeeicpads2026). <b>Preprints:</b> Must be original and not under consideration elsewhere (IEEE plagiarism and double submission policies apply). <b>Presentation:</b> In-person presentation required by an author. <b>Proceedings:</b> IEEE Xplore."

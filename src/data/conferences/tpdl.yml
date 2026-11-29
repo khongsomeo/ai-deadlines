@@ -1,0 +1,38 @@
+- title: TPDL
+  year: 2027
+  id: tpdl27
+  full_name: "International Conference on Theory and Practice of Digital Libraries"
+  link: "https://tpdl2027.dei.unipd.it/"
+  deadlines:
+    - type: abstract
+      label: "Abstract registration (both tracks)"
+      date: "2027-04-02 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper submission (both tracks)"
+      date: "2027-04-09 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of acceptance"
+      date: "2027-05-30 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Venice"
+  country: "Italy"
+  venue: "San Servolo Island"
+  format: in-person
+  date: "September 27-29, 2027"
+  start: 2027-09-27
+  end: 2027-09-29
+  tags:
+    - data-mining
+    - human-computer-interaction
+    - information-retrieval
+    - machine-learning
+    - multimedia
+    - natural-language-processing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2013/"
+  note: "<b>Length:</b> Full papers max 15 pages + unlimited references; short and vision papers max 8 pages + unlimited references. <b>Platform:</b> EasyChair. <b>Proceedings:</b> Springer LNCS."

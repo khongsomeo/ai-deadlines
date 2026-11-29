@@ -1,0 +1,34 @@
+- title: MASCOTS
+  year: 2026
+  id: mascots26
+  full_name: International Symposium on the Modeling, Analysis, and Simulation of Computer and Telecommunication Systems
+  link: "https://mascots26.iitis.pl/"
+  deadlines:
+    - type: submission
+      label: Paper Submission Deadline
+      date: "2026-05-17 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (Extended) Paper Submission Deadline
+      date: "2026-06-05 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Paper Notification
+      date: "2026-07-20 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Genova
+  country: Italy
+  venue: University of Genova
+  format: in-person
+  date: "October 20-22, 2026"
+  start: 2026-10-20
+  end: 2026-10-22
+  tags:
+    - machine-learning
+    - information-theory
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1771/
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Max 8 pages in IEEE two-column format. <b>Platform:</b> EasyChair. <b>Proceedings:</b> IEEE Xplore."

@@ -1,0 +1,40 @@
+- title: EDOC
+  year: 2026
+  id: edoc26
+  full_name: "The 30th International Conference on Enterprise Design, Operations, and Computing"
+  link: "https://conf.researchr.org/home/edoc-2026"
+  deadlines:
+    - type: submission
+      label: "(1st round) Paper Submission"
+      date: "2026-03-20 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(1st round) Notification"
+      date: "2026-04-26 07:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(2nd round) Paper Submission"
+      date: "2026-05-22 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(2nd round) Notification"
+      date: "2026-07-08 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Enschede, Netherlands
+  city: Enschede
+  country: Netherlands
+  venue: "DesignLab, University of Twente"
+  format: in-person
+  date: "September 15-18, 2026"
+  start: 2026-09-15
+  end: 2026-09-18
+  tags:
+    - data-mining
+    - security-and-privacy
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/682/
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Max 15 pages excluding bibliography (Springer CS / LNCS style). <b>Platform:</b> EasyChair. <b>Presentation:</b> In-person in Enschede, Netherlands. <b>Proceedings:</b> Springer LNCS."

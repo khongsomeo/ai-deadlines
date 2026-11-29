@@ -1,0 +1,30 @@
+- title: FASE
+  year: 2027
+  id: fase27
+  full_name: "International Conference on Fundamental Approaches to Software Engineering (iFS 2027)"
+  link: "https://etaps.org/2027/conferences/ifs/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission"
+      date: "2026-10-15 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification"
+      date: "2026-12-22 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Copenhagen, Denmark
+  city: Copenhagen
+  country: Denmark
+  venue: TBD
+  format: in-person
+  date: "April 12-15, 2027"
+  start: 2027-04-12
+  end: 2027-04-15
+  tags:
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/554/"
+  note: "<b>Review:</b> Double-blind for regular research papers. <b>Length:</b> Long papers max 16 pages + 2 pages references; short papers max 8 pages + 2 pages references (optional appendix up to 6 pages; Springer LNCS format). <b>Platform:</b> EasyChair. <b>Preprints:</b> Unpublished and not submitted elsewhere; simultaneous submission to multiple ETAPS conferences forbidden. <b>Presentation:</b> In-person on-site in Copenhagen, Denmark (at least one author must attend). <b>Proceedings:</b> Springer LNCS ARCoSS (Gold Open Access CC-BY)."

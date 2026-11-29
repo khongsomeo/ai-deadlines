@@ -1,0 +1,43 @@
+- title: CONCUR
+  year: 2026
+  id: concur26
+  full_name: "The 37th International Conference on Concurrency Theory"
+  link: "https://confest-2026.github.io/concur/"
+  deadlines:
+    - type: abstract
+      label: "Abstracts"
+      date: "2026-04-20 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Submissions"
+      date: "2026-04-27 23:59:00"
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: "Rebuttal Start"
+      date: "2026-06-01 07:59:00"
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: "Rebuttal End"
+      date: "2026-06-03 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification"
+      date: "2026-06-15 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Liverpool"
+  country: "United Kingdom"
+  venue: "Central Teaching Hub, University of Liverpool"
+  format: in-person
+  date: "September 1-4, 2026"
+  start: 2026-09-01
+  end: 2026-09-04
+  tags:
+    - security-and-privacy
+    - quantum-computing
+    - cryptography
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/973/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Max 15 pages excluding references and appendices (LIPIcs style). <b>Platform:</b> EasyChair. <b>Preprints:</b> Original and unpublished; dual submission is prohibited. <b>Presentation:</b> In-person in Liverpool, United Kingdom. <b>Proceedings:</b> Leibniz International Proceedings in Informatics (LIPIcs); special issue in Logical Methods in Computer Science."

@@ -1,0 +1,33 @@
+- title: ECRTS
+  year: 2027
+  id: ecrts27
+  full_name: European Conference on Real-Time Systems (Euromicro Conference on Real-Time Systems)
+  link: https://www.ecrts.org/
+  deadlines:
+    - type: submission
+      label: Submission deadline
+      date: "2027-02-26 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Notification
+      date: TBD
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Prague, Czech Republic
+  city: Prague
+  country: Czech Republic
+  venue: TBD
+  format: in-person
+  date: July 13-16, 2027
+  start: 2027-07-13
+  end: 2027-07-16
+  note: '<b>Review:</b> Double-blind peer review. <b>Length:</b> Max 20 pages of technical content excluding bibliography (title page and appendices included; 1 extra page granted for camera-ready). <b>Platform:</b> HotCRP. <b>Preprints:</b> Preprints on public servers (e.g. arXiv, institutional repositories) and code on public repositories (e.g. GitHub, GitLab) are permitted; public advertising (e.g. social media, mailing lists) is prohibited until notification. <b>Presentation:</b> In-person in Prague, Czech Republic. <b>Proceedings:</b> Open-access proceedings published in LIPIcs.'
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/463/
+  tags:
+    - machine-learning
+    - security-and-privacy
+    - robotics
+    - multimedia

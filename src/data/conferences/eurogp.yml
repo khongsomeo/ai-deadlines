@@ -1,0 +1,36 @@
+- title: EUROGP
+  year: 2027
+  id: eurogp27
+  full_name: The 30th European Conference on Genetic Programming
+  link: https://www.evostar.org/2027/eurogp/
+  deadlines:
+    - type: submission
+      label: Submission deadline
+      date: "2026-11-01 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (Extended) Submission deadline
+      date: "2026-11-16 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Notification to authors
+      date: "2027-01-10 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Mainz, Germany
+  city: Mainz
+  country: Germany
+  venue: Johannes Gutenberg University Mainz
+  format: hybrid
+  date: March 31 - April 2, 2027
+  start: 2027-03-31
+  end: 2027-04-02
+  note: '<b>Review:</b> Double-blind. <b>Length:</b> Max 14 pages + unlimited pages for references, acknowledgements, and AI usage claim (Springer LNCS format). <b>Platform:</b> EasyChair. <b>Presentation:</b> Real-time presentation by a human presenter, on site or online. <b>Proceedings:</b> Springer LNCS.'
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/481/
+  tags:
+    - machine-learning
+    - robotics
+    - security-and-privacy

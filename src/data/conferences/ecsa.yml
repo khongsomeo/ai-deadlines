@@ -1,0 +1,36 @@
+- title: ECSA
+  year: 2027
+  id: ecsa27
+  full_name: European Conference on Software Architecture
+  link: "https://conf.researchr.org/home/ecsa-2027"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission"
+      date: "2027-03-12 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission"
+      date: "2027-03-19 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification"
+      date: "2027-04-28 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Porto, Portugal
+  city: Porto
+  country: Portugal
+  venue: "Faculty of Engineering, University of Porto (FEUP)"
+  format: in-person
+  date: "September 27 - October 1, 2027"
+  start: 2027-09-27
+  end: 2027-10-01
+  tags:
+    - machine-learning
+    - robotics
+    - quantum-computing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2165/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Research papers max 16+2 pages; short papers max 8+2 pages (Springer LNCS). <b>Platform:</b> HotCRP. <b>Preprints:</b> Preprints allowed. <b>Presentation:</b> In-person. <b>Proceedings:</b> Springer LNCS."

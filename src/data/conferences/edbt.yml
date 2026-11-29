@@ -1,0 +1,95 @@
+- title: EDBT
+  year: 2027
+  id: edbt27
+  full_name: 30th International Conference on Extending Database Technology
+  link: "https://edbticdt2027.github.io/"
+  deadlines:
+    - type: submission
+      label: (1st round) Paper Submission
+      date: "2026-02-04 17:00:00"
+      timezone: UTC-8
+    - type: rebuttal_start
+      label: (1st round) Author Feedback
+      date: "2026-03-19 17:00:00"
+      timezone: UTC-7
+    - type: final_decision
+      label: (1st round) Notification (Accept/Reject/Revise)
+      date: "2026-04-04 17:00:00"
+      timezone: UTC-7
+    - type: submission
+      label: (1st round) Revised Paper Submission
+      date: "2026-05-04 17:00:00"
+      timezone: UTC-7
+    - type: final_decision
+      label: (1st round) Final Notification (Accept/Reject)
+      date: "2026-05-27 17:00:00"
+      timezone: UTC-7
+    - type: submission
+      label: (2nd round) Paper Submission
+      date: "2026-06-10 17:00:00"
+      timezone: UTC-7
+    - type: rebuttal_start
+      label: (2nd round) Author Feedback
+      date: "2026-07-23 17:00:00"
+      timezone: UTC-7
+    - type: final_decision
+      label: (2nd round) Notification (Accept/Reject/Revise)
+      date: "2026-08-08 17:00:00"
+      timezone: UTC-7
+    - type: submission
+      label: (2nd round) Revised Paper Submission
+      date: "2026-09-07 17:00:00"
+      timezone: UTC-7
+    - type: final_decision
+      label: (2nd round) Final Notification (Accept/Reject)
+      date: "2026-09-30 17:00:00"
+      timezone: UTC-7
+    - type: submission
+      label: (3rd round) Paper Submission
+      date: "2026-10-07 17:00:00"
+      timezone: UTC-7
+    - type: rebuttal_start
+      label: (3rd round) Author Feedback
+      date: "2026-11-19 17:00:00"
+      timezone: UTC-8
+    - type: final_decision
+      label: (3rd round) Notification (Accept/Reject/Revise)
+      date: "2026-12-05 17:00:00"
+      timezone: UTC-8
+    - type: submission
+      label: (3rd round) Revised Paper Submission
+      date: "2027-01-04 17:00:00"
+      timezone: UTC-8
+    - type: final_decision
+      label: (3rd round) Final Notification (Accept/Reject)
+      date: "2027-01-27 17:00:00"
+      timezone: UTC-8
+    - type: submission
+      label: (Industrial Track) Paper Submission
+      date: "2026-11-27 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: (Industrial Track) Notification
+      date: "2027-01-29 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-8
+  place: Lille, France
+  city: Lille
+  country: France
+  venue: TBD
+  format: in-person
+  date: "April 6-9, 2027"
+  start: 2027-04-06
+  end: 2027-04-09
+  tags:
+    - data-mining
+    - machine-learning
+    - natural-language-processing
+    - information-retrieval
+    - security-and-privacy
+    - human-computer-interaction
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/528/
+  note: "<b>Review:</b> Single-blind (single-anonymous). <b>Length:</b> Regular research and E&A papers max 12 pages, short research and vision papers max 6 pages, excluding unlimited references. <b>Platform:</b> Microsoft CMT. <b>Preprints:</b> Submissions must present substantial new content and cannot be under review elsewhere during the evaluation period. <b>Presentation:</b> In-person in Lille, France. <b>Proceedings:</b> OpenProceedings.org."

@@ -1,0 +1,33 @@
+- title: DASFAA
+  year: 2027
+  id: dasfaa27
+  full_name: "The 32nd International Conference on Database Systems for Advanced Applications"
+  link: "https://dasfaa2027.github.io/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission"
+      date: "2026-11-25 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Acceptance Notification"
+      date: "2027-01-25 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Shenyang"
+  country: "China"
+  venue: TBD
+  format: in-person
+  date: "May 27-30, 2027"
+  start: 2027-05-27
+  end: 2027-05-30
+  tags:
+    - data-mining
+    - machine-learning
+    - information-retrieval
+    - security-and-privacy
+    - multimedia
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/988/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 16 pages including references and appendices in Springer LNCS format. <b>Platform:</b> Microsoft CMT. <b>Preprints:</b> Dual submission strictly prohibited. <b>Presentation:</b> In-person attendance required. <b>Proceedings:</b> Springer LNCS."

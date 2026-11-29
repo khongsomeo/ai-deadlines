@@ -1,0 +1,39 @@
+- title: FUZZ-IEEE
+  year: 2027
+  id: fuzz-ieee27
+  full_name: IEEE International Conference on Fuzzy Systems
+  link: "https://attend.ieee.org/fuzz-2027/"
+  deadlines:
+    - type: submission
+      label: "Full Paper Submission Deadline"
+      date: "2027-01-15 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Full Paper Acceptance Notification"
+      date: "2027-04-01 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Sydney, Australia
+  city: Sydney
+  country: Australia
+  venue: TBD
+  format: in-person
+  date: "July 10-13, 2027"
+  start: 2027-07-10
+  end: 2027-07-13
+  tags:
+    - machine-learning
+    - computer-vision
+    - signal-processing
+    - speech-processing
+    - multimedia
+    - human-computer-interaction
+    - data-mining
+    - information-retrieval
+    - natural-language-processing
+    - security-and-privacy
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/649/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 6 pages including references and appendices (up to 2 extra content pages allowed at additional charge). <b>Platform:</b> EasyChair. <b>Preprints:</b> Double-anonymous submission required; availability of technical reports on the web is not a breach; dual submissions prohibited. <b>Presentation:</b> In-person presentation in Sydney, Australia required by at least one author. <b>Proceedings:</b> IEEE Xplore."

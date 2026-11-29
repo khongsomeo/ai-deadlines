@@ -1,0 +1,45 @@
+- title: CSEDU
+  year: 2027
+  id: csedu27
+  full_name: "19th International Conference on Computer Supported Education"
+  link: "https://csedu.scitevents.org/"
+  deadlines:
+    - type: submission
+      label: "(1st Round) Paper Submission"
+      date: "2026-11-17 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) (1st Round) Paper Submission"
+      date: "2026-12-01 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(1st Round) Authors Notification"
+      date: "2027-01-15 07:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(2nd Round) Paper Submission"
+      date: "2026-12-21 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(2nd Round) Authors Notification"
+      date: "2027-02-15 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Rome"
+  country: "Italy"
+  venue: "Precise House Mantegna Roma"
+  format: hybrid
+  date: "April 16-18, 2027"
+  start: 2027-04-16
+  end: 2027-04-18
+  tags:
+    - human-computer-interaction
+    - machine-learning
+    - data-mining
+    - natural-language-processing
+    - multimedia
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2261/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Regular papers up to 12 pages (short papers max 8 pages) in conference proceedings. <b>Platform:</b> PRIMORIS. <b>Presentation:</b> In-person in Rome, Italy, with hybrid online presentation options. <b>Proceedings:</b> SCITEPRESS Digital Library."

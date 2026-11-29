@@ -1,0 +1,50 @@
+- title: SoCS
+  year: 2026
+  id: socs26
+  full_name: International Symposium on Combinatorial Search
+  link: "https://socs26.search-conference.org/"
+  deadlines:
+    - type: abstract
+      label: Abstract Submission Deadline
+      date: "2026-03-09 23:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: (Extended) Abstract Submission Deadline
+      date: "2026-03-16 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Paper Submission Deadline
+      date: "2026-03-16 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (Extended) Paper Submission Deadline
+      date: "2026-03-23 23:59:00"
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: Author Response Begins
+      date: "2026-04-28 07:59:00"
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: Author Response Closes
+      date: "2026-05-02 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Paper Notification
+      date: "2026-05-16 23:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Bremerhaven
+  country: Germany
+  venue: ATLANTIC Hotel Sail City
+  format: in-person
+  date: "August 14-16, 2026"
+  start: 2026-08-14
+  end: 2026-08-16
+  tags:
+    - machine-learning
+    - robotics
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2212/
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Long papers max 8 pages plus 2 pages references; short papers max 4 pages plus 2 pages references. <b>Platform:</b> EasyChair. <b>Presentation:</b> In-person in Bremerhaven, Germany. <b>Proceedings:</b> AAAI Press."

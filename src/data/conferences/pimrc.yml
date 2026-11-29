@@ -1,0 +1,34 @@
+- title: PIMRC
+  year: 2027
+  id: pimrc27
+  full_name: IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)
+  link: "https://pimrc2027.ieee-pimrc.org"
+  deadlines:
+    - type: submission
+      label: Deadline for Paper Submissions
+      date: "2027-03-12 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Notification of Acceptance
+      date: "2027-06-11 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Lisbon, Portugal
+  city: Lisbon
+  country: Portugal
+  venue: TBD
+  format: in-person
+  date: "September 7-10, 2027"
+  start: 2027-09-07
+  end: 2027-09-10
+  tags:
+    - information-theory
+    - machine-learning
+    - quantum-computing
+    - security-and-privacy
+    - signal-processing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/706/
+  note: "<b>Review:</b> Single-blind (author list on EDAS must match PDF). <b>Length:</b> Max 6 pages for initial review (10-point font, strictly rejected if longer); final paper max 6 pages with up to 2 extra pages at $100/page. <b>Platform:</b> EDAS. <b>Preprints:</b> Double submission prohibited. <b>Presentation:</b> In-person in Lisbon by an author. <b>Proceedings:</b> IEEE PIMRC 2027 Conference Proceedings and submitted to IEEE Xplore."

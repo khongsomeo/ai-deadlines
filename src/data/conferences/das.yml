@@ -1,0 +1,47 @@
+- title: DAS
+  year: 2026
+  id: das26
+  full_name: International Workshop on Document Analysis Systems
+  link: "https://das2026.seecs.edu.pk/"
+  deadlines:
+    - type: submission
+      label: Full Paper Submission
+      date: "2026-05-22 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Full Paper Acceptance Notification
+      date: "2026-06-15 07:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Short Paper Submission
+      date: "2026-06-29 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (Extended) Short Paper Submission
+      date: "2026-07-06 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Short Paper Acceptance Notification
+      date: "2026-07-13 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Vienna
+  country: Austria
+  venue: TU Wien (Campus Gußhaus)
+  format: in-person
+  date: "September 3-4, 2026"
+  start: 2026-09-03
+  end: 2026-09-04
+  tags:
+    - computer-vision
+    - machine-learning
+    - natural-language-processing
+    - information-retrieval
+    - human-computer-interaction
+    - security-and-privacy
+    - multimedia
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1998/
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Full papers max 17 pages; short papers max 8 pages (including figures and references). <b>Platform:</b> Microsoft CMT. <b>Preprints:</b> Original, previously unpublished work required. <b>Presentation:</b> In-person in Vienna, Austria (at least one author must register and present). <b>Proceedings:</b> Full papers published in Springer LNCS; short papers appear in non-archived booklet."

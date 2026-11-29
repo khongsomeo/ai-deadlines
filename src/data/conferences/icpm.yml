@@ -1,0 +1,38 @@
+- title: ICPM
+  year: 2027
+  id: icpm27
+  full_name: "The 8th International Conference on Process Mining"
+  link: "https://icpmconference.org/2027/"
+  deadlines:
+    - type: abstract
+      label: "Abstract submission"
+      date: "2026-09-04 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper submission"
+      date: "2026-09-11 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Paper submission"
+      date: "2026-09-18 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification"
+      date: "2026-11-04 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Rende"
+  country: "Italy"
+  venue: "University of Calabria"
+  format: in-person
+  date: "February 8-12, 2027"
+  start: 2027-02-08
+  end: 2027-02-12
+  tags:
+    - data-mining
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2307/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Max 13 pages including references and appendices (single column, ACM manuscript format). <b>Platform:</b> EasyChair (ICPM 2027 Main Track). <b>Preprints:</b> Authors may self-archive pre- and post-prints in open repositories (arXiv, institutional repository) per ACM policy; submissions must be original and not submitted elsewhere. <b>Presentation:</b> In-person in Rende, Italy. <b>Proceedings:</b> ACM International Conference Proceedings Series (ICPS)."

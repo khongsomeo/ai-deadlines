@@ -1,0 +1,38 @@
+- title: PPoPP
+  year: 2027
+  id: ppopp27
+  full_name: ACM SIGPLAN Annual Symposium on Principles and Practice of Parallel Programming
+  link: https://ppopp27.sigplan.org/
+  deadlines:
+    - type: submission
+      label: Paper Submission
+      date: "2026-08-03 23:59:00"
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: Author Response Begins
+      date: "2026-10-13 07:59:00"
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: Author Response Closes
+      date: "2026-10-15 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Author Notification
+      date: "2026-10-26 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Salt Lake City, UT
+  country: United States
+  venue: Salt Lake Marriott Downtown at City Creek
+  format: in-person
+  date: March 20-24, 2027
+  start: 2027-03-20
+  end: 2027-03-24
+  tags:
+    - machine-learning
+    - quantum-computing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1691/
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 10 pages excluding references (appendices not allowed, supplementary material allowed). <b>Platform:</b> HotCRP. <b>Preprints:</b> Allowed anytime. <b>Presentation:</b> In-person in Salt Lake City, UT, USA. <b>Proceedings:</b> ACM Digital Library."

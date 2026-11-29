@@ -1,0 +1,34 @@
+- title: ICCCN
+  year: 2027
+  id: icccn27
+  full_name: "The 36th International Conference on Computer Communications and Networks"
+  link: "https://www.icccn.org/icccn27/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission"
+      date: "2027-02-12 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission"
+      date: "2027-02-19 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of Acceptance"
+      date: "2027-04-16 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Rome"
+  country: "Italy"
+  venue: TBD
+  format: in-person
+  date: "July 12-15, 2027"
+  start: 2027-07-12
+  end: 2027-07-15
+  tags:
+    - machine-learning
+    - security-and-privacy
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2038/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Max 9 pages including references and figures. <b>Platform:</b> EasyChair. <b>Presentation:</b> Mandatory in-person/onsite presentation in Rome, Italy. <b>Proceedings:</b> IEEE Xplore."

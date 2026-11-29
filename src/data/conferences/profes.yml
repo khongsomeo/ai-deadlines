@@ -1,0 +1,35 @@
+- title: PROFES
+  year: 2026
+  id: profes26
+  full_name: International Conference on Product-Focused Software Process Improvement
+  link: "https://conf.researchr.org/home/profes-2026"
+  deadlines:
+    - type: submission
+      label: Submission
+      date: "2026-07-23 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Submission"
+      date: "2026-08-03 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Notification
+      date: "2026-09-11 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Karlskrona
+  country: Sweden
+  venue: Blekinge Tekniska Högskola
+  format: in-person
+  date: "November 30 - December 2, 2026"
+  start: 2026-11-30
+  end: 2026-12-02
+  tags:
+    - machine-learning
+    - data-mining
+    - human-computer-interaction
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1696/
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Max 16 pages including references (short papers max 8 pages). <b>Platform:</b> EasyChair. <b>Preprints:</b> Original submissions not previously published, accepted, or under review elsewhere. <b>Presentation:</b> In-person in Karlskrona, Sweden (at least one author must register and present). <b>Proceedings:</b> Springer LNCS."

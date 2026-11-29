@@ -1,0 +1,36 @@
+- title: CCNC
+  year: 2027
+  id: ccnc27
+  full_name: IEEE Consumer Communications & Networking Conference 2027
+  link: "https://ccnc2027.ieee-ccnc.org"
+  deadlines:
+    - type: submission
+      label: "Paper Submission Deadline"
+      date: "2026-08-31 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of Acceptance"
+      date: "2026-10-01 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Las Vegas, NV, United States
+  city: Las Vegas, NV
+  country: United States
+  venue: "Flamingo Las Vegas Hotel & Casino"
+  format: in-person
+  date: "January 9-12, 2027"
+  start: 2027-01-09
+  end: 2027-01-12
+  tags:
+    - machine-learning
+    - multimedia
+    - security-and-privacy
+    - cryptography
+    - robotics
+    - human-computer-interaction
+    - signal-processing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/616/"
+  note: "<b>Review:</b> Single-blind (author list on EDAS must match submission). <b>Length:</b> Regular papers max 6 pages (up to 3 additional overlength pages at US$100/page); Work-in-Progress papers max 4 pages. <b>Platform:</b> EDAS. <b>Preprints:</b> IEEE policies on plagiarism and multiple submissions apply (no dual submissions). <b>Presentation:</b> In-person presentation in Las Vegas, NV, USA required for inclusion in IEEE Xplore. <b>Proceedings:</b> IEEE Xplore."

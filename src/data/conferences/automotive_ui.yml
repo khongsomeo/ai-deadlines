@@ -1,0 +1,42 @@
+- title: Automotive_UI
+  year: 2027
+  id: automotive_ui27
+  full_name: "19th International ACM Conference on Automotive User Interfaces and Interactive Vehicular Applications"
+  link: "https://www.auto-ui.org/27/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission"
+      date: TBD
+      timezone: UTC-12
+    - type: submission
+      label: "Full Paper Submission"
+      date: TBD
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: "Reviews Released"
+      date: TBD
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification"
+      date: TBD
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Guangzhou"
+  country: "China"
+  venue: "The Hong Kong University of Science and Technology (Guangzhou), HKUST(GZ)"
+  format: in-person
+  date: "September 20–23, 2027"
+  start: 2027-09-20
+  end: 2027-09-23
+  tags:
+    - human-computer-interaction
+    - robotics
+    - machine-learning
+    - multimedia
+    - speech-processing
+    - security-and-privacy
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2349/"
+  note: "<b>Platform:</b> PCS. <b>Preprints:</b> Submissions must be original and not under review elsewhere; authors must follow ACM publication policies. <b>Presentation:</b> In-person at HKUST(GZ) in Guangzhou, China (at least one author must register and present). <b>Proceedings:</b> ACM Digital Library."

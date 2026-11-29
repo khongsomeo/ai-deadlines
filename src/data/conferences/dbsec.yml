@@ -1,0 +1,36 @@
+- title: DBSEC
+  year: 2026
+  id: dbsec26
+  full_name: "40th Annual IFIP WG 11.3 Conference on Data and Applications Security and Privacy (DBSec 2026)"
+  link: "https://dbsec2026.gmu.edu/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission Deadline"
+      date: "2026-03-27 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Paper Submission Deadline"
+      date: "2026-04-10 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification"
+      date: "2026-05-19 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Arlington, VA"
+  country: "United States"
+  venue: "Fuse at Mason Square, George Mason University"
+  format: in-person
+  date: "July 28-30, 2026"
+  start: 2026-07-28
+  end: 2026-07-30
+  tags:
+    - security-and-privacy
+    - cryptography
+    - data-mining
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2067/"
+  note: "<b>Review:</b> Single-blind (submissions are not anonymous). <b>Length:</b> Regular papers max 16 pages in LNCS format excluding bibliography and appendices (max 20 pages total); short papers up to 12 pages. <b>Preprints:</b> Original unpublished work only; dual submissions not permitted. <b>Presentation:</b> In-person in Arlington, VA. <b>Proceedings:</b> Springer LNCS."

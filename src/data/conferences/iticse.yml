@@ -1,0 +1,34 @@
+- title: ITiCSE
+  year: 2027
+  id: iticse27
+  full_name: The 32nd Annual ACM Conference on Innovation and Technology in Computer Science Education
+  link: "https://iticse.acm.org/2027/"
+  deadlines:
+    - type: abstract
+      label: "Mandatory abstract submission"
+      date: "2027-01-11 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Full paper submission"
+      date: "2027-01-18 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Author notification"
+      date: "2027-03-08 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Glasgow
+  country: United Kingdom
+  venue: James McCune Smith Learning Hub, University of Glasgow
+  format: in-person
+  date: "July 12-14, 2027"
+  start: 2027-07-12
+  end: 2027-07-14
+  tags:
+    - human-computer-interaction
+    - data-mining
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/126/
+  note: "<b>Review:</b> Dual-anonymous review (no rebuttal phase). <b>Length:</b> Max 6 pages body content + 1 page strictly for references (2-column ACM format). <b>Platform:</b> EasyChair. <b>Presentation:</b> In-person in Glasgow, Scotland, UK (at least one author must register and present). <b>Proceedings:</b> ACM Digital Library (ACM Open access)."

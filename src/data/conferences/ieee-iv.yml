@@ -1,0 +1,42 @@
+- title: IEEE-IV
+  year: 2027
+  id: ieee-iv27
+  full_name: "The 38th IEEE Intelligent Vehicles Symposium"
+  link: "https://ieee-iv.org/2027/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission"
+      date: "2026-11-15 23:59:00"
+      timezone: UTC-8
+    - type: final_decision
+      label: "Paper Notification"
+      date: "2027-01-15 07:59:00"
+      timezone: UTC-8
+    - type: submission
+      label: "Industry Paper Submission"
+      date: "2027-03-15 23:59:00"
+      timezone: UTC-8
+    - type: final_decision
+      label: "Industry Paper Notification"
+      date: "2027-03-31 07:59:00"
+      timezone: UTC-8
+  timezone: UTC-8
+  city: "Perth"
+  country: "Australia"
+  venue: "Crown Perth"
+  format: in-person
+  date: "June 15-18, 2027"
+  start: 2027-06-15
+  end: 2027-06-18
+  tags:
+    - robotics
+    - computer-vision
+    - machine-learning
+    - signal-processing
+    - human-computer-interaction
+    - security-and-privacy
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2062/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Regular papers up to 6 pages including figures and references (max 8 pages with extra charges). <b>Platform:</b> PaperCept. <b>Presentation:</b> In-person at Crown Perth, Australia. <b>Proceedings:</b> IEEE Xplore."

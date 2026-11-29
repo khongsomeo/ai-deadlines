@@ -1,0 +1,36 @@
+- title: GLOBECOM
+  year: 2026
+  id: globecom26
+  full_name: "IEEE Global Communications Conference"
+  link: "https://globecom2026.ieee-globecom.org/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission Deadline"
+      date: "2026-05-03 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Acceptance Notification"
+      date: "2026-08-01 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Macau, China
+  city: Macau
+  country: China
+  venue: The Venetian Macao
+  format: in-person
+  date: "December 7-11, 2026"
+  start: 2026-12-07
+  end: 2026-12-11
+  tags:
+    - machine-learning
+    - signal-processing
+    - security-and-privacy
+    - multimedia
+    - information-theory
+    - data-mining
+    - quantum-computing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2030/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Max 6 pages for review (camera-ready allows up to 7 pages with additional fee). <b>Platform:</b> EDAS. <b>Presentation:</b> In-person in Macau, China. <b>Proceedings:</b> IEEE Xplore."

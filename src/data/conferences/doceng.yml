@@ -1,0 +1,51 @@
+- title: DocEng
+  year: 2027
+  id: doceng27
+  full_name: The 27th ACM Symposium on Document Engineering
+  link: "https://doceng.org/doceng2027"
+  deadlines:
+    - type: abstract
+      label: Full Papers Abstract deadline
+      date: "2027-04-13 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Full Papers Manuscript deadline
+      date: "2027-04-20 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Full Papers Acceptance notification
+      date: "2027-05-24 07:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: Short Papers Abstract deadline
+      date: "2027-05-28 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Short Papers Manuscript deadline
+      date: "2027-06-04 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Short Papers Acceptance notification
+      date: "2027-07-09 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Calgary
+  country: Canada
+  venue: Mount Royal University
+  format: in-person
+  date: "August 24-27, 2027"
+  start: 2027-08-24
+  end: 2027-08-27
+  tags:
+    - natural-language-processing
+    - machine-learning
+    - computer-vision
+    - multimedia
+    - human-computer-interaction
+    - information-retrieval
+    - security-and-privacy
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2003/
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Full papers up to 10 pages, short papers up to 5 pages, demonstrations up to 2-page abstract; ACM sigconf format (LaTeX with acmart review option or Interim Word Document Layout; no TAPS). <b>Platform:</b> EasyChair. <b>Preprints:</b> Must be unpublished and not currently submitted elsewhere (ACM Plagiarism Policy). <b>Presentation:</b> In-person in Calgary, AB, Canada; at least one non-student registration required per paper. <b>Proceedings:</b> ACM Digital Library (ACM SIGWEB; ACM Open Access model via institutional ACM Open or APC)."

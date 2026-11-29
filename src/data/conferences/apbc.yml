@@ -1,0 +1,38 @@
+- title: APBC
+  year: 2026
+  id: apbc26
+  full_name: The 24th Asia Pacific Bioinformatics Conference
+  link: "https://www.apbc2026.com/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission"
+      date: "2026-06-15 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Paper Submission"
+      date: "2026-07-10 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Final Extension) Paper Submission"
+      date: "2026-07-17 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of Paper Acceptance"
+      date: "2026-09-01 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Hsinchu
+  country: Taiwan
+  venue: Bio-ICT Building, Boai Campus, National Yang Ming Chiao Tung University (NYCU)
+  format: in-person
+  date: "October 21-24, 2026"
+  start: 2026-10-21
+  end: 2026-10-24
+  tags:
+    - machine-learning
+    - data-mining
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/175/
+  note: "<b>Platform:</b> EasyChair (https://easychair.org/conferences/?conf=apbc2026). <b>Preprints:</b> Must not have been published or be under consideration elsewhere. <b>Presentation:</b> In-person in Hsinchu, Taiwan (mandatory author registration and presentation). <b>Proceedings:</b> Accepted papers invited to publish in IEEE/ACM TCBB, CBC, JMI, JISE, or Briefings in Bioinformatics."

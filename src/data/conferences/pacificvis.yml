@@ -1,0 +1,71 @@
+- title: PacificVis
+  year: 2027
+  id: pacificvis27
+  full_name: "The 20th IEEE Pacific Visualization Conference"
+  link: "https://pacificvis2027.github.io/"
+  deadlines:
+    - type: abstract
+      label: "TVCG Journal Track - Abstract Submission"
+      date: "2026-09-01 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "TVCG Journal Track - Paper Submission"
+      date: "2026-09-08 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "TVCG Journal Track - Notification (1st round)"
+      date: "2026-10-27 07:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "TVCG Journal Track - Revisions (2nd round)"
+      date: "2026-11-17 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "TVCG Journal Track - Final Notification (2nd round)"
+      date: "2026-12-15 07:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: "Conference Track - Abstract Submission"
+      date: "2026-11-02 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Conference Track - Paper Submission"
+      date: "2026-11-09 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Conference Track - Notification (1st round)"
+      date: "2026-12-16 07:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Conference Track - Revisions (2nd round)"
+      date: "2027-01-11 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Conference Track - Final Notification (2nd round)"
+      date: "2027-01-25 07:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "VisNotes (Short Paper) Track - Paper Submission"
+      date: "2027-01-04 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "VisNotes (Short Paper) Track - Notification"
+      date: "2027-02-04 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Busan, South Korea
+  city: Busan
+  country: South Korea
+  venue: Paradise Hotel Busan
+  format: in-person
+  date: "April 19-22, 2027"
+  start: 2027-04-19
+  end: 2027-04-22
+  tags:
+    - human-computer-interaction
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/724/"
+  note: "<b>Review:</b> Single-blind and double-blind allowed. <b>Length:</b> TVCG Journal track up to 9 pages + 2 pages references; Conference track up to 9 + 2 pages; VisNotes short papers up to 6 pages including references. <b>Platform:</b> Precision Conference System (PCS). <b>Preprints:</b> Preprints permitted; dual submission prohibited. <b>Presentation:</b> In-person in Busan, South Korea. <b>Proceedings:</b> IEEE Xplore Digital Library and IEEE TVCG."

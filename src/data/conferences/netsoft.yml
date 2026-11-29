@@ -1,0 +1,30 @@
+- title: NetSoft
+  year: 2027
+  id: netsoft27
+  full_name: "IEEE International Conference on Network Softwarization"
+  link: "https://netsoft2027.ieee-netsoft.org/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission Deadline"
+      date: "2027-01-15 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Acceptance Notification"
+      date: "2027-03-26 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Seoul"
+  country: "South Korea"
+  venue: TBD
+  format: in-person
+  date: "June 28 - July 2, 2027"
+  start: 2027-06-28
+  end: 2027-07-02
+  tags:
+    - machine-learning
+    - security-and-privacy
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2245/"
+  note: "<b>Length:</b> Full papers max 9 pages; short papers max 6 pages (including references). <b>Platform:</b> EDAS. <b>Presentation:</b> In-person in Seoul, South Korea. <b>Proceedings:</b> IEEE Xplore."

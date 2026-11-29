@@ -1,0 +1,26 @@
+- title: SSBSE
+  year: 2027
+  id: ssbse27
+  full_name: 19th International Symposium on Search-Based Software Engineering
+  link: https://conf.researchr.org/home/ssbse-2027
+  deadlines:
+    - type: submission
+      label: Paper Submission
+      date: TBD
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Shenzhen
+  country: China
+  venue: TBD
+  format: in-person
+  date: TBD
+  start: TBD
+  end: TBD
+  tags:
+    - machine-learning
+    - data-mining
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2283/
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Regular papers max 15 pages (Springer LNCS format). <b>Platform:</b> HotCRP. <b>Preprints:</b> Dual submission prohibited. <b>Presentation:</b> In-person in Shenzhen, China. <b>Proceedings:</b> Springer LNCS."

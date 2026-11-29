@@ -1,0 +1,34 @@
+- title: CANS
+  year: 2026
+  id: cans26
+  full_name: "25th International Conference on Cryptology and Network Security"
+  link: "https://uow-ic2.github.io/cans2026/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission Deadline"
+      date: "2026-06-10 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Paper Submission Deadline"
+      date: "2026-06-19 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of Acceptance"
+      date: "2026-08-10 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Wollongong"
+  country: "Australia"
+  venue: "University of Wollongong (Building 20)"
+  format: in-person
+  date: "November 23-25, 2026"
+  start: 2026-11-23
+  end: 2026-11-25
+  tags:
+    - cryptography
+    - security-and-privacy
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/982/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 20 pages of text plus up to 10 pages for references and appendices (max 30 pages total in Springer LNCS format). <b>Platform:</b> EasyChair. <b>Preprints:</b> Original work not previously published or simultaneously submitted elsewhere. <b>Presentation:</b> At least one author must register, attend, and present in person. <b>Proceedings:</b> Springer LNCS."

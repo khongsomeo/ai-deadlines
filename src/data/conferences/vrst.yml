@@ -1,0 +1,52 @@
+- title: VRST
+  year: 2026
+  id: vrst26
+  full_name: The 32nd ACM Symposium on Virtual Reality Software and Technology (VRST)
+  link: "https://vrst.acm.org/vrst2026/"
+  deadlines:
+    - type: abstract
+      label: Paper Abstracts Submission Due
+      date: "2026-06-17 23:59:59"
+      timezone: UTC-12
+    - type: submission
+      label: Papers (all materials) Submission Due
+      date: "2026-06-24 23:59:59"
+      timezone: UTC-12
+    - type: final_decision
+      label: Author Notification for Papers
+      date: "2026-08-28 07:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Revised Papers Submission Due
+      date: "2026-09-04 23:59:59"
+      timezone: UTC-12
+    - type: submission
+      label: (Extended) Revised Papers Submission Due
+      date: "2026-09-06 23:59:59"
+      timezone: UTC-12
+    - type: final_decision
+      label: Final Author Notification for Papers
+      date: "2026-09-11 07:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: (Extended) Final Author Notification for Papers
+      date: "2026-09-13 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Sendai
+  country: Japan
+  venue: Global Connect Hub – Atelier Q∞, Research Institute of Electrical Communication, Tohoku University
+  format: in-person
+  date: "November 16-18, 2026"
+  start: 2026-11-16
+  end: 2026-11-18
+  tags:
+    - human-computer-interaction
+    - computer-vision
+    - multimedia
+    - signal-processing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/67/
+  note: "<b>Review:</b> Double-blind, single-cycle review process without rebuttal (conditional acceptance with shepherding for revisions). <b>Length:</b> 4 to 9 double-column pages excluding references in LaTeX (ACM sigconf template). <b>Platform:</b> Precision Conferences System (PCS). <b>Preprints:</b> arXiv preprints allowed without indicating VRST review; dual submissions prohibited. <b>Presentation:</b> In-person oral presentation required. <b>Proceedings:</b> ACM Digital Library."

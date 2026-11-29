@@ -1,0 +1,31 @@
+- title: WALCOM
+  year: 2027
+  id: walcom27
+  full_name: "The 21st International Conference and Workshops on Algorithms and Computation"
+  link: "https://sites.google.com/gapps.ntnu.edu.tw/walcom2027/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission Deadline"
+      date: "2026-09-21 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of Acceptance"
+      date: "2026-11-09 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Taipei"
+  country: "Taiwan"
+  venue: TBD
+  format: in-person
+  date: "March 24-26, 2027"
+  start: 2027-03-24
+  end: 2027-03-26
+  tags:
+    - data-mining
+    - information-retrieval
+    - information-theory
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1448/"
+  note: "<b>Length:</b> Max 14 pages in LNCS style (including references, excluding optional appendix). <b>Platform:</b> EasyChair. <b>Preprints:</b> Dual submission strictly prohibited during the review period. <b>Presentation:</b> In-person onsite presentation required by at least one author. <b>Proceedings:</b> Springer LNCS (selected papers invited to Algorithmica, JGAA, or TCS)."

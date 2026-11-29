@@ -1,0 +1,34 @@
+- title: CHASE
+  year: 2027
+  id: chase27
+  full_name: "International Conference on Cooperative and Human Aspects of Software Engineering"
+  link: "https://conf.researchr.org/home/chase-2027"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission"
+      date: "2026-10-16 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission"
+      date: "2026-10-23 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification"
+      date: "2026-12-18 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Dublin"
+  country: "Ireland"
+  venue: "The Convention Centre Dublin (CCD)"
+  format: in-person
+  date: "April 26-27, 2027"
+  start: 2027-04-26
+  end: 2027-04-27
+  tags:
+    - human-computer-interaction
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2348/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Full papers up to 10 pages + 2 pages references; extended abstracts up to 5 pages including references. <b>Platform:</b> HotCRP. <b>Preprints:</b> Allowed on arXiv or similar sites provided CHASE 2027 is not mentioned and a different title is used during review. <b>Presentation:</b> In-person attendance required (at least one author must register and present). <b>Proceedings:</b> IEEE format, published in the ACM Digital Library."

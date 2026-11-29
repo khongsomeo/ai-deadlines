@@ -1,0 +1,35 @@
+- title: XP
+  year: 2027
+  id: xp27
+  full_name: The 28th International Conference on Agile Software Development
+  link: "https://conf.researchr.org/home/xp-2027"
+  deadlines:
+    - type: abstract
+      label: "Abstract submission (recommended)"
+      date: "2027-01-24 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Submission deadline"
+      date: "2027-01-31 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Author notification"
+      date: "2027-02-26 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Tampere
+  country: Finland
+  venue: Scandic Rosendahl
+  format: in-person
+  date: "May 31 - June 3, 2027"
+  start: 2027-05-31
+  end: 2027-06-03
+  tags:
+    - machine-learning
+    - human-computer-interaction
+    - data-mining
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/355/
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Full papers up to 15 pages, short papers up to 8 pages (Springer LNCS/LNBIP template). <b>Platform:</b> EasyChair. <b>Preprints:</b> Dual submission not permitted; open science artifact sharing encouraged. <b>Presentation:</b> In-person in Tampere, Finland. <b>Proceedings:</b> Springer LNBIP/LNCS."

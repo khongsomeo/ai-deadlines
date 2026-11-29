@@ -1,0 +1,39 @@
+- title: VISSOFT
+  year: 2026
+  id: vissoft26
+  full_name: IEEE Working Conference on Software Visualization
+  link: "https://vissoft.io/2026/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission"
+      date: "2026-06-06 23:59:59"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission"
+      date: "2026-06-13 23:59:59"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Paper Submission"
+      date: "2026-06-16 23:59:59"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification"
+      date: "2026-07-26 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Benevento, Italy
+  city: Benevento
+  country: Italy
+  venue: Complesso Sant'Agostino / Auditorium Sant'Agostino, University of Sannio
+  format: in-person
+  date: "September 14-15, 2026"
+  start: 2026-09-14
+  end: 2026-09-15
+  tags:
+    - human-computer-interaction
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/720/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Research track max 10 pages + 2 pages references; NIER track max 5 pages including references; Tools track short 4+1 pages, long 10+2 pages. <b>Platform:</b> EasyChair. <b>Preprints:</b> Open science and artifact reproduction packages (Zenodo) encouraged. <b>Presentation:</b> In-person in Benevento, Italy. <b>Proceedings:</b> IEEE Digital Library."

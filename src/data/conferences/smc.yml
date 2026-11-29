@@ -1,0 +1,33 @@
+- title: SMC
+  year: 2027
+  id: smc27
+  full_name: IEEE International Conference on Systems, Man, and Cybernetics
+  link: "https://ieee-smc2027.org/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission for Workshops, Regular and Special Sessions"
+      date: "2027-04-08 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of Papers Acceptance for Workshops, Regular and Special Sessions"
+      date: "2027-05-30 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Ho Chi Minh City, Vietnam
+  city: Ho Chi Minh City
+  country: Vietnam
+  venue: Sheraton Saigon Grand Opera Hotel
+  format: in-person
+  date: "October 6-10, 2027"
+  start: 2027-10-06
+  end: 2027-10-10
+  tags:
+    - human-computer-interaction
+    - robotics
+    - machine-learning
+    - security-and-privacy
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/611/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Regular papers up to 6 pages (up to 2 additional overlength pages allowed at $100 per page upon acceptance); short papers up to 4 pages. <b>Platform:</b> EasyChair (PaperCept for final camera-ready). <b>Presentation:</b> In-person in Ho Chi Minh City, Vietnam. <b>Proceedings:</b> IEEE Xplore."

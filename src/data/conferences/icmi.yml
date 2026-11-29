@@ -1,0 +1,47 @@
+- title: ICMI
+  year: 2026
+  id: icmi26
+  full_name: "The 28th ACM International Conference on Multimodal Interaction"
+  link: "https://icmi.acm.org/2026/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Deadline"
+      date: "2026-04-13 23:59:00"
+      timezone: UTC-7
+    - type: submission
+      label: "(Extended) Paper Submission"
+      date: "2026-04-23 23:59:00"
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: "Rebuttal Period Start"
+      date: "2026-06-08 07:59:00"
+      timezone: UTC-7
+    - type: rebuttal_end
+      label: "Rebuttal Period End"
+      date: "2026-06-13 23:59:00"
+      timezone: UTC-7
+    - type: final_decision
+      label: "Paper Notification"
+      date: "2026-07-01 07:59:00"
+      timezone: UTC-7
+  timezone: UTC-12
+  city: "Naples"
+  country: "Italy"
+  venue: "Royal Continental Hotel"
+  format: in-person
+  date: "October 5-9, 2026"
+  start: 2026-10-05
+  end: 2026-10-09
+  tags:
+    - human-computer-interaction
+    - machine-learning
+    - multimedia
+    - speech-processing
+    - computer-vision
+    - robotics
+    - natural-language-processing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1144/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Long papers max 8 pages, short papers max 4 pages, excluding references (Safe and Responsible Innovation Statement included within page limit; optional supplementary files). <b>Platform:</b> Precision Conference (PCS). <b>Preprints:</b> Dual submission prohibited; novel unpublished work only. <b>Presentation:</b> In-person in Napoli, Italy. <b>Proceedings:</b> ACM Digital Library (Open Access)."

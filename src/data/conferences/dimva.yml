@@ -1,0 +1,48 @@
+- title: DIMVA
+  year: 2027
+  id: dimva27
+  full_name: 24th Conference on Detection of Intrusions and Malware & Vulnerability Assessment
+  link: "https://www.dimva.org/dimva2027//"
+  deadlines:
+    - type: abstract
+      label: "(Cycle 1) Abstract Registration"
+      date: "2026-12-03 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Cycle 1) Paper Submission"
+      date: "2026-12-10 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(Cycle 1) Notification"
+      date: "2027-01-28 07:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: "(Cycle 2) Abstract Registration"
+      date: "2027-02-11 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Cycle 2) Paper Submission"
+      date: "2027-02-18 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(Cycle 2) Notification"
+      date: "2027-04-08 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Enschede, The Netherlands
+  city: Enschede
+  country: The Netherlands
+  venue: University of Twente
+  format: in-person
+  date: "June 30 - July 2, 2027"
+  start: 2027-06-30
+  end: 2027-07-02
+  tags:
+    - security-and-privacy
+    - cryptography
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/565/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 25 pages total (max 18 pages main paper, 5 pages bibliography, 2 pages appendices). <b>Platform:</b> HotCRP. <b>Preprints:</b> Online preprints allowed; dual submission prohibited. <b>Presentation:</b> In-person. <b>Proceedings:</b> Springer LNCS."

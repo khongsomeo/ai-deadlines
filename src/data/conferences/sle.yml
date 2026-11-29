@@ -1,0 +1,35 @@
+- title: SLE
+  year: 2026
+  id: sle26
+  full_name: "ACM SIGPLAN International Conference on Software Language Engineering"
+  link: "https://conf.researchr.org/home/sle-2026"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission Deadline"
+      date: "2026-02-27 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission Deadline"
+      date: "2026-03-06 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Paper Notification"
+      date: "2026-04-20 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Rennes"
+  country: "France"
+  venue: "Inria Centre at Rennes University"
+  format: in-person
+  date: "July 2-3, 2026"
+  start: 2026-07-02
+  end: 2026-07-03
+  tags:
+    - machine-learning
+    - quantum-computing
+    - human-computer-interaction
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1215/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Research papers 6-12 pages + 2 pages references/appendices; new ideas/vision and tool papers max 5 pages + 1 page references/appendices. <b>Platform:</b> HotCRP. <b>Preprints:</b> Unpublished work not under review elsewhere per ACM SIGPLAN Republication Policy. <b>Presentation:</b> In-person in Rennes, France. <b>Proceedings:</b> ACM Digital Library."

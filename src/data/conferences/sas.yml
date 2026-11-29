@@ -1,0 +1,26 @@
+- title: SAS
+  year: 2027
+  id: sas27
+  full_name: The 34th Static Analysis Symposium
+  link: "https://2027.splashcon.org/home/sas-2027"
+  deadlines:
+    - type: submission
+      label: Paper Submission
+      date: "TBD"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Prague
+  country: Czechia
+  venue: Diplomat Hotel Prague
+  format: in-person
+  date: "October 10-15, 2027"
+  start: 2027-10-10
+  end: 2027-10-15
+  tags:
+    - security-and-privacy
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1763/"
+  note: "<b>Presentation:</b> In-person in Prague, Czechia at SPLASH 2027."

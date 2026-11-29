@@ -1,0 +1,40 @@
+- title: GI
+  year: 2027
+  id: gi27
+  full_name: Graphics Interface 2027
+  link: "https://conferences.graphicsinterface.org/2027/"
+  deadlines:
+    - type: submission
+      label: "Submission Deadline"
+      date: "2027-02-05 23:59:00"
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: "Reviews Released"
+      date: "2027-03-23 07:59:00"
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: "Revisions Due"
+      date: "2027-04-16 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Final Decisions"
+      date: "2027-04-30 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Winnipeg, Canada
+  city: Winnipeg
+  country: Canada
+  venue: University of Winnipeg
+  format: in-person
+  date: "June 15-18, 2027"
+  start: 2027-06-15
+  end: 2027-06-18
+  tags:
+    - human-computer-interaction
+    - computer-vision
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/573/"
+  note: "<b>Review:</b> Single-blind (not anonymized; at least three reviewers). <b>Length:</b> Common length 6-10 double-column pages in ACM sigconf layout excluding references (7,000-9,000 words); over 12,000 words desk rejected; max upload 100 MB. <b>Platform:</b> Precision Conference System (PCS). <b>Presentation:</b> In-person attendance required at non-student rate (no hybrid/remote attendance; video option for visa/health issues). <b>Proceedings:</b> ACM Digital Library (no publication fees)."

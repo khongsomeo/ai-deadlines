@@ -1,0 +1,38 @@
+- title: AIME
+  year: 2027
+  id: aime27
+  full_name: "International Conference on Artificial Intelligence in Medicine"
+  link: "https://aime27.aimedicine.info/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission Deadline"
+      date: "2027-01-31 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Full Paper Submission Deadline"
+      date: "2027-02-07 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of Acceptance"
+      date: "2027-04-19 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Amsterdam"
+  country: "Netherlands"
+  venue: "KIT Royal Tropical Institute"
+  format: in-person
+  date: "July 5-8, 2027"
+  start: 2027-07-05
+  end: 2027-07-08
+  tags:
+    - machine-learning
+    - natural-language-processing
+    - computer-vision
+    - signal-processing
+    - data-mining
+    - human-computer-interaction
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/151/"
+  note: "<b>Length:</b> Full papers max 10 pages including references; short/demo papers max 5 pages including references (Springer LNCS format). <b>Platform:</b> EasyChair. <b>Presentation:</b> In-person attendance; one full registration required per accepted paper. <b>Proceedings:</b> Springer LNAI (LNCS subseries); selected best papers invited to Elsevier Artificial Intelligence in Medicine journal."

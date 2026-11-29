@@ -1,0 +1,34 @@
+- title: TARK
+  year: 2027
+  id: tark27
+  full_name: Conference on Theoretical Aspects of Rationality and Knowledge
+  link: "https://www.cs.cas.cz/tark2027/"
+  deadlines:
+    - type: abstract
+      label: Abstract Registration Deadline
+      date: "2027-03-12 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Paper Submission Deadline
+      date: "2027-03-19 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Author Notification
+      date: "2027-05-07 23:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Prague
+  country: Czechia
+  venue: Czech Academy of Sciences
+  format: in-person
+  date: "July 27-30, 2027"
+  start: 2027-07-27
+  end: 2027-07-30
+  tags:
+    - machine-learning
+    - information-theory
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1814/
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Extended abstracts max 10 pages excluding references. <b>Platform:</b> EasyChair. <b>Presentation:</b> In-person in Prague, Czechia. <b>Proceedings:</b> EPTCS."

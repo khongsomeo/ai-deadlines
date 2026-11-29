@@ -1,0 +1,33 @@
+- title: ILP
+  year: 2026
+  id: ilp26
+  full_name: "The 6th International Joint Conference on Learning and Reasoning"
+  link: "https://ijclr2026.webs.upv.es/"
+  deadlines:
+    - type: submission
+      label: "Conference paper submission"
+      date: "2026-05-31 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Conference paper submission"
+      date: "2026-06-15 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Conference paper notification"
+      date: "2026-07-24 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Valencia"
+  country: "Spain"
+  venue: "Alan Turing auditorium (V.1H.0.029), Building 1H, Escuela Técnica Superior de Ingeniería Informática (ETSINF), Campus de Vera, Universitat Politècnica de València"
+  format: in-person
+  date: "September 16-18, 2026"
+  start: 2026-09-16
+  end: 2026-09-18
+  tags:
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/819/"
+  note: "<b>Length:</b> Long papers up to 15 pages including references; short papers up to 9 pages including references (Springer LNCS format). <b>Platform:</b> Microsoft CMT. <b>Preprints:</b> Dual submission not permitted; papers must not have appeared in or be under review elsewhere. <b>Presentation:</b> In-person in Valencia, Spain. <b>Proceedings:</b> Springer LNAI (post-conference special issue in Machine Learning Journal by invitation)."

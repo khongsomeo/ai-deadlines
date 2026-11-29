@@ -1,0 +1,61 @@
+- title: Group
+  year: 2027
+  id: group27
+  full_name: The 2027 ACM International Conference on Supporting Group Work
+  link: "https://group.acm.org/conferences/group27/"
+  deadlines:
+    - type: abstract
+      label: (1st wave) Abstract and Title Submission
+      date: "2025-07-08 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (1st wave) Submission Deadline
+      date: "2025-07-15 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: (1st wave) 1st Round Reviews and Notifications
+      date: "2025-09-30 07:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (1st wave) Resubmit Contributions Invited for Revision
+      date: "2025-11-04 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: (1st wave) 2nd Round Decisions
+      date: "2025-12-09 07:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: (2nd wave) Abstract and Title Submission
+      date: "2026-03-24 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (2nd wave) Submission Deadline
+      date: "2026-03-31 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: (2nd wave) 1st Round Reviews and Notifications
+      date: "2026-06-05 07:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (2nd wave) Resubmit Contributions Invited for Revision
+      date: "2026-07-17 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: (2nd wave) 2nd Round Decisions
+      date: "2026-08-25 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: St. Simons Island, GA
+  country: United States
+  venue: Sea Palms Resort and Conference Center
+  format: in-person
+  date: "January 10-13, 2027"
+  start: 2027-01-10
+  end: 2027-01-13
+  tags:
+    - human-computer-interaction
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/57/
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Length commensurate with contribution (typically 5-15 pages excluding references). <b>Platform:</b> Precision Conference System (PCS 2.0). <b>Presentation:</b> In-person in St. Simons Island, GA. <b>Proceedings:</b> Proceedings of the ACM on Human-Computer Interaction (PACM:HCI)."

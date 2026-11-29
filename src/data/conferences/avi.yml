@@ -1,0 +1,39 @@
+- title: AVI
+  year: 2026
+  id: avi26
+  full_name: 18th International Conference on Advanced Visual Interfaces
+  link: "https://www.unive.it/avi2026"
+  deadlines:
+    - type: abstract
+      label: Abstract Submission
+      date: "2026-01-18 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Paper Submission
+      date: "2026-01-25 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Notification
+      date: "2026-03-02 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Venice
+  country: Italy
+  venue: San Servolo Island
+  format: in-person
+  date: "June 8-12, 2026"
+  start: 2026-06-08
+  end: 2026-06-12
+  tags:
+    - human-computer-interaction
+    - information-retrieval
+    - machine-learning
+    - robotics
+    - multimedia
+    - speech-processing
+    - security-and-privacy
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/93/
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Long papers max 8 pages + 1 page references; short papers max 4 pages + 1 page references. <b>Platform:</b> EasyChair. <b>Preprints:</b> Concurrent submissions must be disclosed on EasyChair. <b>Presentation:</b> In-person in Venice. <b>Proceedings:</b> ACM International Conference Proceeding Series (ICPS) in ACM Digital Library."

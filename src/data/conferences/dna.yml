@@ -1,0 +1,25 @@
+- title: DNA
+  year: 2027
+  id: dna27
+  full_name: The 33rd International Conference on DNA Computing and Molecular Programming
+  link: "https://isnsce.org/dna33-august-30-september-3-2027/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission"
+      date: TBD
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Pohang
+  country: South Korea
+  venue: Pohang University of Science and Technology (POSTECH)
+  format: in-person
+  date: "August 30 - September 3, 2027"
+  start: 2027-08-30
+  end: 2027-09-03
+  tags:
+    - robotics
+    - information-theory
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1324/

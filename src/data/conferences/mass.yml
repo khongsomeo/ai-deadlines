@@ -1,0 +1,38 @@
+- title: MASS
+  year: 2026
+  id: mass26
+  full_name: "The 23rd IEEE International Conference on Mobile Ad-Hoc and Smart Systems"
+  link: "https://mass-conf.github.io/2026/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission"
+      date: "2026-05-03 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Paper Submission"
+      date: "2026-05-24 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Author Notification"
+      date: "2026-08-14 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Hong Kong, China
+  city: Hong Kong
+  country: China
+  venue: "The Hong Kong Polytechnic University"
+  format: in-person
+  date: "October 21-23, 2026"
+  start: 2026-10-21
+  end: 2026-10-23
+  tags:
+    - machine-learning
+    - security-and-privacy
+    - robotics
+    - signal-processing
+    - human-computer-interaction
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/663/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Max 9 pages including figures, tables, and references (short papers max 5 pages). <b>Platform:</b> EDAS. <b>Presentation:</b> In-person attendance and presentation required by an author. <b>Proceedings:</b> IEEE Xplore."

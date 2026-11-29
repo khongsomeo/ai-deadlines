@@ -1,0 +1,35 @@
+- title: ITP
+  year: 2027
+  id: itp27
+  full_name: International Conference on Interactive Theorem Proving
+  link: "https://itp-conference-2027.github.io/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission Deadline"
+      date: "2027-02-08 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission Deadline"
+      date: "2027-02-15 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Author Notification"
+      date: "2027-04-26 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Glasgow
+  country: United Kingdom
+  venue: University of Strathclyde
+  format: in-person
+  date: "August 3-6, 2027"
+  start: 2027-08-03
+  end: 2027-08-06
+  tags:
+    - security-and-privacy
+    - human-computer-interaction
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1245/
+  note: "<b>Review:</b> Lightweight double-blind. <b>Length:</b> Regular papers max 16 pages excluding references (no appendix, LIPIcs format); short papers max 6 pages excluding references. <b>Platform:</b> HotCRP. <b>Preprints:</b> Allowed on web/arXiv or talks. <b>Proceedings:</b> LIPIcs (Leibniz International Proceedings in Informatics) Gold Open Access."

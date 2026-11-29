@@ -1,0 +1,43 @@
+- title: TrustCom
+  year: 2025
+  id: trustcom25
+  full_name: "The 24th IEEE International Conference on Trust, Security and Privacy in Computing and Communications"
+  link: "https://ieee-aiplus-2025.org/"
+  deadlines:
+    - type: submission
+      label: "Submission Deadline"
+      date: "2025-08-01 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Submission Deadline"
+      date: "2025-08-16 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended - Firm) Submission Deadline"
+      date: "2025-08-25 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Author Notification"
+      date: "2025-10-01 07:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(Extended) Author Notification"
+      date: "2025-10-05 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Guiyang"
+  country: "China"
+  venue: "Renaissance Guiyang Hotel"
+  format: in-person
+  date: "November 14-17, 2025"
+  start: 2025-11-14
+  end: 2025-11-17
+  tags:
+    - security-and-privacy
+    - cryptography
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/790/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Max 8 pages including figures and references (up to 12 pages with over-length charges). <b>Platform:</b> EDAS (https://edas.info/N33836). <b>Preprints:</b> Dual submission is prohibited. <b>Presentation:</b> In-person. <b>Proceedings:</b> IEEE Xplore."

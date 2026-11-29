@@ -1,0 +1,55 @@
+- title: SSTD
+  year: 2027
+  id: sstd27
+  full_name: 20th International Symposium on Spatial and Temporal Data
+  link: "https://sstdconf27.github.io/"
+  deadlines:
+    - type: abstract
+      label: (Round 1) Abstract Submission
+      date: "2026-11-29 23:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: "(Round 1) (Extended) Abstract Submission"
+      date: "2026-12-13 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (Round 1) Paper Submission
+      date: "2026-12-06 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Round 1) (Extended) Paper Submission"
+      date: "2026-12-19 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: (Round 1) Notification
+      date: "TBD"
+      timezone: UTC-12
+    - type: abstract
+      label: (Round 2) Abstract Submission
+      date: "2027-04-04 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (Round 2) Paper Submission
+      date: "2027-04-11 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: (Round 2) Notification
+      date: "TBD"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Raleigh, NC
+  country: United States
+  venue: North Carolina State University
+  format: in-person
+  date: TBD
+  start: TBD
+  end: TBD
+  tags:
+    - data-mining
+    - machine-learning
+    - information-retrieval
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1416/
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Regular research & industry/application papers max 10 pages excluding references; short research, demo, and vision papers max 4 pages excluding references (ACM sigconf format). <b>Platform:</b> Microsoft CMT (https://cmt3.research.microsoft.com/SSTD2027). <b>Preprints:</b> Dual submission prohibited; submissions must contain significant new content compared to previous publications; AI tool usage must comply with ACM policies. <b>Presentation:</b> In-person in Raleigh, NC (papers accepted in either round are expected to be presented at the conference). <b>Proceedings:</b> ACM (ACM Open Access model for ICPS); selected papers invited to special tracks in GeoInformatica or ACM TSAS."

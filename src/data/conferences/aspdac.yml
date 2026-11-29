@@ -1,0 +1,39 @@
+- title: ASPDAC
+  year: 2027
+  id: aspdac27
+  full_name: 32nd Asia and South Pacific Design Automation Conference
+  link: "https://www.aspdac.com/aspdac2027/"
+  deadlines:
+    - type: abstract
+      label: Deadline for Abstract submission
+      date: "2026-07-11 17:00:00"
+      timezone: UTC-12
+    - type: submission
+      label: Deadline for PDF uploading
+      date: "2026-07-18 17:00:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Announcement of accepted manuscript IDs
+      date: "2026-09-01 07:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Notification of acceptance
+      date: "2026-09-04 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Tokyo
+  country: Japan
+  venue: Hitotsubashi Hall, National Center of Sciences Building
+  format: in-person
+  date: "January 25-28, 2027"
+  start: 2027-01-25
+  end: 2027-01-28
+  tags:
+    - machine-learning
+    - security-and-privacy
+    - quantum-computing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/162/
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 6 pages ACM sigconf format including figures and tables, plus up to 1 page excluded references. <b>Platform:</b> EasyChair. <b>Preprints:</b> No double or parallel submissions; technical reports/preprints allowed. <b>Presentation:</b> Strictly in-person on site in Tokyo. <b>Proceedings:</b> ACM Digital Library and IEEE Xplore."

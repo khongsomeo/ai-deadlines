@@ -1,0 +1,47 @@
+- title: ESWC
+  year: 2027
+  id: eswc27
+  full_name: 24th European Semantic Web Conference
+  link: "https://2027.eswc-conferences.org/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission"
+      date: "2026-12-10 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Full Paper Submission"
+      date: "2026-12-17 23:59:00"
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: "Rebuttal Period Opens"
+      date: "2027-01-26 07:59:00"
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: "Rebuttal Period Closes"
+      date: "2027-01-29 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification to Authors"
+      date: "2027-02-19 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Limassol, Cyprus
+  city: Limassol
+  country: Cyprus
+  venue: St. Raphael Resort & Marina
+  format: in-person
+  date: "May 23-27, 2027"
+  start: 2027-05-23
+  end: 2027-05-27
+  tags:
+    - machine-learning
+    - natural-language-processing
+    - data-mining
+    - information-retrieval
+    - security-and-privacy
+    - human-computer-interaction
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2021/"
+  note: "<b>Review:</b> Double-blind (dual anonymous). <b>Length:</b> Max 15 pages excluding references, acknowledgements, Generative AI statement, and supplementary material statement (optional appendix max 2 pages). <b>Platform:</b> EasyChair. <b>Preprints:</b> Anonymity period lasts from 1 month before submission deadline until notification. <b>Presentation:</b> At least one author per contribution must register for in-person presentation in Limassol, Cyprus. <b>Proceedings:</b> Springer LNCS."

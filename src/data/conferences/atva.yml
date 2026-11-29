@@ -1,0 +1,53 @@
+- title: ATVA
+  year: 2026
+  id: atva26
+  full_name: "The 24th International Symposium on Automated Technology for Verification and Analysis"
+  link: "https://conf.researchr.org/track/aplas-atva-2026/atva-2026"
+  deadlines:
+    - type: abstract
+      label: "Titles + Abstracts due"
+      date: "2026-05-19 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Full papers due"
+      date: "2026-05-21 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Tool paper artifact submission"
+      date: "2026-05-28 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Early-rejection notification"
+      date: "2026-06-11 07:59:00"
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: "Author response period (start)"
+      date: "2026-07-02 07:59:00"
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: "Author response period (end)"
+      date: "2026-07-09 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Paper notification"
+      date: "2026-07-23 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: "Hong Kong, Hong Kong"
+  city: "Hong Kong"
+  country: "Hong Kong"
+  venue: "The Hong Kong University of Science and Technology"
+  format: in-person
+  date: "December 1-4, 2026"
+  start: 2026-12-01
+  end: 2026-12-04
+  tags:
+    - machine-learning
+    - security-and-privacy
+    - quantum-computing
+    - robotics
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1357/"
+  note: "<b>Review:</b> Double-blind for regular papers, single-blind for tool papers. <b>Length:</b> Regular papers max 18 pages excluding references and appendices (Springer LNCS); tool papers up to 18 pages excluding references. <b>Platform:</b> HotCRP (https://atva26.hotcrp.com/). <b>Presentation:</b> In-person in Hong Kong. <b>Proceedings:</b> Springer LNCS."

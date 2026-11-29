@@ -1,0 +1,47 @@
+- title: EMAS
+  year: 2026
+  id: emas26
+  full_name: The 14th International Workshop on Engineering Multi-Agent Systems
+  link: https://emas-workshop.github.io/2026/
+  deadlines:
+    - type: abstract
+      label: Abstract submission
+      date: "2026-01-28 23:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: (Extended) Abstract submission
+      date: "2026-02-11 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Paper submission
+      date: "2026-02-04 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (Extended) Paper submission
+      date: "2026-02-25 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Author notification
+      date: "2026-03-19 07:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: (Extended) Author notification
+      date: "2026-03-27 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Paphos, Cyprus
+  city: Paphos
+  country: Cyprus
+  venue: TBD
+  format: in-person
+  date: May 25–26, 2026
+  start: 2026-05-25
+  end: 2026-05-26
+  note: '<b>Review:</b> Single-blind. <b>Length:</b> Regular papers max 16 pages; short papers max 8 pages (excluding references and appendices). <b>Platform:</b> OpenReview. <b>Preprints:</b> Original work not submitted elsewhere. <b>Presentation:</b> In-person in Paphos, Cyprus. <b>Proceedings:</b> Springer LNAI.'
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2159/
+  tags:
+    - machine-learning
+    - natural-language-processing

@@ -1,0 +1,39 @@
+- title: ACNS
+  year: 2027
+  id: acns27
+  full_name: "The 25th International Conference on Applied Cryptography and Network Security"
+  link: "https://acns2027.isg.rhul.ac.uk/"
+  deadlines:
+    - type: submission
+      label: "(Cycle 1) Paper Submission"
+      date: "2026-09-24 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(Cycle 1) Author Notification"
+      date: "2026-11-26 07:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Cycle 2) Paper Submission"
+      date: "2027-01-21 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(Cycle 2) Author Notification"
+      date: "2027-03-25 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Egham"
+  country: "United Kingdom"
+  venue: "Windsor Building, Royal Holloway, University of London"
+  format: in-person
+  date: "June 28 - July 1, 2027"
+  start: 2027-06-28
+  end: 2027-07-01
+  tags:
+    - cryptography
+    - security-and-privacy
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/907/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 20 pages excluding references (Springer LNCS template); optional supplementary material permitted. <b>Platform:</b> HotCRP. <b>Preprints:</b> Preprints (such as arXiv) permitted; simultaneous submissions prohibited. <b>Presentation:</b> In-person at Royal Holloway, University of London. <b>Proceedings:</b> Springer LNCS."

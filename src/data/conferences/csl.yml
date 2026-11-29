@@ -1,0 +1,35 @@
+- title: CSL
+  year: 2027
+  id: csl27
+  full_name: 35th EACSL Annual Conference on Computer Science Logic
+  link: "https://csl2027.github.io/"
+  deadlines:
+    - type: abstract
+      label: Abstract submission
+      date: "2026-07-08 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Paper submission
+      date: "2026-07-15 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Notification
+      date: "2026-10-15 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Brighton
+  country: United Kingdom
+  venue: University of Sussex
+  format: in-person
+  date: "January 26-29, 2027"
+  start: 2027-01-26
+  end: 2027-01-29
+  tags:
+    - security-and-privacy
+    - quantum-computing
+    - data-mining
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1995/
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 15 pages in LIPIcs style, excluding appendices and references. <b>Platform:</b> HotCRP. <b>Preprints:</b> Allowed and encouraged on public repositories (e.g., arXiv); no concurrent submission to another refereed conference. <b>Presentation:</b> In-person in Brighton, UK. <b>Proceedings:</b> Leibniz International Proceedings in Informatics (LIPIcs)."

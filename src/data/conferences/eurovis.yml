@@ -1,0 +1,61 @@
+- title: EuroVis
+  year: 2027
+  id: eurovis27
+  full_name: The 29th International Eurographics Conference on Visualization
+  link: https://eurovis27.github.io/web/
+  deadlines:
+    - type: abstract
+      label: Full Papers Abstract Submission
+      date: "2026-11-23 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Full Papers Submission
+      date: "2026-12-02 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Full Papers First Round Notification
+      date: "2027-02-10 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Full Papers Revision Submission
+      date: "2027-03-03 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Full Papers Final Notification
+      date: "2027-03-17 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Short Papers Submission Deadline
+      date: "2027-02-17 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Short Papers Decision Notification
+      date: "2027-04-01 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Short Papers Revision Deadline (Conditionally Accepted Papers)
+      date: "2027-04-21 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Short Papers Conditionally Accepted Papers Notification
+      date: "2027-04-23 23:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Stuttgart, Germany
+  city: Stuttgart
+  country: Germany
+  venue: TBD
+  format: in-person
+  date: May 31 - June 4, 2027
+  start: 2027-05-31
+  end: 2027-06-04
+  note: '<b>Review:</b> Optional double-blind (two-stage review for full papers). <b>Length:</b> Full papers max 10 pages in CGF style excluding up to 2 pages of references; short papers max 4 pages plus 1 page of references. <b>Platform:</b> Precision Conference System (PCS). <b>Preprints:</b> Governed by Computer Graphics Forum (Wiley) self-archiving and Eurographics Digital Library policies. <b>Presentation:</b> In-person oral presentation required for all accepted papers. <b>Proceedings:</b> Computer Graphics Forum (Wiley) special issue and Eurographics Digital Library.'
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/462/
+  tags:
+    - human-computer-interaction
+    - data-mining
+    - computer-vision
+    - machine-learning

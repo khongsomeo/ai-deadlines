@@ -1,0 +1,37 @@
+- title: e-Science
+  year: 2026
+  id: escience26
+  full_name: "22nd IEEE International Conference on eScience"
+  link: "https://www.escience-conference.org/2026/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission"
+      date: "2026-05-18 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Paper Submission"
+      date: "2026-06-09 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Paper Notification"
+      date: "2026-07-16 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Naples, Italy
+  city: Naples
+  country: Italy
+  venue: "Villa Doria d'Angri, University of Naples Parthenope"
+  format: in-person
+  date: "September 28-October 2, 2026"
+  start: 2026-09-28
+  end: 2026-10-02
+  tags:
+    - machine-learning
+    - data-mining
+    - natural-language-processing
+    - security-and-privacy
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/648/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Full papers max 8 pages excluding references. <b>Platform:</b> EasyChair. <b>Preprints:</b> arXiv allowed. <b>Presentation:</b> In-person in Naples, Italy. <b>Proceedings:</b> IEEE CPS."

@@ -1,0 +1,42 @@
+- title: LCTES
+  year: 2026
+  id: lctes26
+  full_name: The 27th ACM SIGPLAN/SIGBED International Conference on Languages, Compilers, Tools and Theory of Embedded Systems
+  link: "https://pldi26.sigplan.org/home/LCTES-2026"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission Deadline"
+      date: "2026-03-06 23:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: "(Extended) Abstract Submission Deadline"
+      date: "2026-03-13 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission Deadline"
+      date: "2026-03-13 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Paper Submission Deadline"
+      date: "2026-03-20 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Paper Notification"
+      date: "2026-05-01 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Boulder, CO"
+  country: United States
+  venue: Limelight Boulder
+  format: in-person
+  date: "June 15-16, 2026"
+  start: 2026-06-15
+  end: 2026-06-16
+  tags:
+    - machine-learning
+    - security-and-privacy
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/49/
+  note: "<b>Length:</b> Max 10 pages for full papers (references/appendices not counted); 4 pages for WIP papers (including references/appendices). <b>Platform:</b> HotCRP (https://lctes26.hotcrp.com/). <b>Presentation:</b> In-person in Boulder, CO. <b>Proceedings:</b> ACM Digital Library."

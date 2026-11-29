@@ -1,0 +1,42 @@
+- title: ISSAC
+  year: 2027
+  id: issac27
+  full_name: International Symposium on Symbolic and Algebraic Computation
+  link: "https://www.issac-conference.org/2027/"
+  deadlines:
+    - type: abstract
+      label: Abstract Submission Deadline
+      date: "2027-01-16 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Paper Submission Deadline
+      date: "2027-01-23 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: First Notification of Acceptance/Rejection
+      date: "2027-04-10 07:59:00"
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: End of Rebuttal Phase
+      date: "2027-04-17 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Final Notification After Rebuttal Phase
+      date: "2027-04-24 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Tsukuba
+  country: Japan
+  venue: University Hall, University of Tsukuba
+  format: in-person
+  date: "July 12-15, 2027"
+  start: 2027-07-12
+  end: 2027-07-15
+  tags:
+    - machine-learning
+    - human-computer-interaction
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1420/
+  note: "<b>Length:</b> Max 8 pages in ACM two-column style plus up to 2 additional pages for references, experimental results/data, and code. <b>Preprints:</b> Dual submission not permitted (must not duplicate work published or submitted elsewhere). <b>Presentation:</b> In-person (at least one author of each accepted paper must register and present). <b>Proceedings:</b> ACM (in cooperation with ACM, application in progress)."

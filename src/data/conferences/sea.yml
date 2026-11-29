@@ -1,0 +1,33 @@
+- title: SEA
+  year: 2027
+  id: sea27
+  full_name: "International Symposium on Experimental Algorithms"
+  link: "https://sea2027.iti.kit.edu/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission Deadline"
+      date: "2027-02-05 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission Deadline"
+      date: "2027-02-12 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification"
+      date: "2027-04-14 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Karlsruhe"
+  country: "Germany"
+  venue: "Senate Hall, Karlsruhe Institute of Technology (KIT)"
+  format: in-person
+  date: "July 21-23, 2027"
+  start: 2027-07-21
+  end: 2027-07-23
+  tags:
+    - data-mining
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1378/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 12 pages excluding front matter and references (optional appendix up to 5 pages). <b>Platform:</b> EasyChair. <b>Preprints:</b> arXiv allowed anytime; dual submission strictly prohibited. <b>Presentation:</b> In-person attendance required by at least one author. <b>Proceedings:</b> LIPIcs (Leibniz International Proceedings in Informatics)."

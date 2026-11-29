@@ -1,0 +1,39 @@
+- title: CC
+  year: 2027
+  id: cc27
+  full_name: "The 36th ACM SIGPLAN International Conference on Compiler Construction"
+  link: "https://conf.researchr.org/home/CC-2027"
+  deadlines:
+    - type: abstract
+      label: "Abstract registration deadline"
+      date: "2026-12-01 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Full paper submission deadline"
+      date: "2026-12-03 23:59:00"
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: "Authors response period opens"
+      date: "2027-01-08 07:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Authors notification"
+      date: "2027-01-20 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: TBD
+  country: TBD
+  venue: TBD
+  format: in-person
+  date: "March 20-21, 2027"
+  start: 2027-03-20
+  end: 2027-03-21
+  tags:
+    - machine-learning
+    - security-and-privacy
+    - quantum-computing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/936/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 10 pages in ACM format excluding references; appendices are not allowed (supplementary materials permitted). <b>Platform:</b> HotCRP (https://cc27.hotcrp.com). <b>Presentation:</b> In-person attendance and presentation required. <b>Proceedings:</b> ACM Digital Library."

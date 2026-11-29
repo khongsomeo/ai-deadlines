@@ -1,0 +1,30 @@
+- title: ISAAC
+  year: 2026
+  id: isaac26
+  full_name: "The 37th International Symposium on Algorithms and Computation"
+  link: "https://www.algo-door.com/isaac2026/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission Deadline"
+      date: "2026-06-29 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of Paper Acceptance"
+      date: "2026-09-07 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Hangzhou"
+  country: "China"
+  venue: "Jinxi Hotel"
+  format: in-person
+  date: "December 6-9, 2026"
+  start: 2026-12-06
+  end: 2026-12-09
+  tags:
+    - cryptography
+    - quantum-computing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1349/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 12 pages in LIPIcs format (excluding title page, references, and appendix). <b>Platform:</b> EasyChair. <b>Preprints:</b> arXiv allowed anytime; dual submissions prohibited. <b>Presentation:</b> In-person attendance required for at least one author. <b>Proceedings:</b> LIPIcs."

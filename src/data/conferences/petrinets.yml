@@ -1,0 +1,29 @@
+- title: Petri Nets
+  year: 2027
+  id: petrinets27
+  full_name: "48th International Conference on Application and Theory of Petri Nets and Concurrency"
+  link: "https://petrinets2027.inria.fr/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission"
+      date: "2027-01-15 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission"
+      date: "2027-01-22 23:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Rennes"
+  country: "France"
+  venue: "Faculty of Economical Science, Rennes"
+  format: in-person
+  date: "June 21-25, 2027"
+  start: 2027-06-21
+  end: 2027-06-25
+  tags:
+    - data-mining
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1237/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Regular papers max 20 pages excluding references; tool papers max 10 pages excluding references (Springer LNCS format with line numbers). <b>Platform:</b> EasyChair. <b>Presentation:</b> In-person in Rennes, France. <b>Proceedings:</b> Springer LNCS."

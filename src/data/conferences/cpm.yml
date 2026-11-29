@@ -1,0 +1,39 @@
+- title: CPM
+  year: 2027
+  id: cpm27
+  full_name: International Symposium on Combinatorial Pattern Matching
+  link: https://cpm2027.github.io/
+  deadlines:
+    - type: submission
+      label: Round 1 Submission
+      date: "2026-11-11 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Round 1 Notification
+      date: "2026-12-23 07:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Round 2 Submission
+      date: "2027-02-12 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Round 2 Notification
+      date: "2027-04-05 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: London, United Kingdom
+  city: London
+  country: United Kingdom
+  venue: King's College London
+  format: in-person
+  date: June 16-18, 2027
+  start: 2027-06-16
+  end: 2027-06-18
+  note: '<b>Review:</b> Single-blind. <b>Length:</b> Max 12 pages in LIPIcs format excluding references and appendix. <b>Platform:</b> EasyChair. <b>Preprints:</b> Permitted (arXiv/CoRR). <b>Presentation:</b> In-person in London, UK. <b>Proceedings:</b> LIPIcs (open access).'
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/321/
+  tags:
+    - data-mining
+    - information-retrieval

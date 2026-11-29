@@ -1,0 +1,35 @@
+- title: RO-MAN
+  year: 2026
+  id: ro-man26
+  full_name: IEEE International Conference on Robot and Human Interactive Communication
+  link: "https://ro-man2026.org/"
+  deadlines:
+    - type: submission
+      label: "Regular and Special Session Paper Submission Deadline"
+      date: "2026-03-15 23:59:59"
+      timezone: America/Los_Angeles
+    - type: submission
+      label: "(Extended) Regular and Special Session Paper Submission Deadline"
+      date: "2026-03-29 23:59:59"
+      timezone: America/Los_Angeles
+    - type: final_decision
+      label: "Notification of Acceptance"
+      date: "2026-05-29 23:59:59"
+      timezone: America/Los_Angeles
+  timezone: America/Los_Angeles
+  place: Kitakyushu, Fukuoka, Japan
+  city: Kitakyushu
+  country: Japan
+  venue: Kitakyushu International Conference Center
+  format: hybrid
+  date: "August 24-28, 2026"
+  start: 2026-08-24
+  end: 2026-08-28
+  tags:
+    - robotics
+    - human-computer-interaction
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2345/"
+  note: "<b>Presentation:</b> Hybrid (at least one author of each accepted paper must attend in person). <b>Proceedings:</b> IEEE Xplore."

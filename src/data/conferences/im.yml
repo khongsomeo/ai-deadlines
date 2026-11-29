@@ -1,0 +1,49 @@
+- title: IM
+  year: 2027
+  id: im27
+  full_name: "IEEE/IFIP Network Operations and Management Symposium"
+  link: "https://noms2027.ieee-noms.org/"
+  deadlines:
+    - type: submission
+      label: "(Technical Session) Paper Submission Deadline"
+      date: "2026-11-09 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) (Technical Session) Paper Submission Deadline"
+      date: "2026-11-30 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(Technical Session) Notification of Acceptance"
+      date: "2027-02-15 07:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Experience Session) Paper Submission Deadline"
+      date: "2026-11-23 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) (Experience Session) Paper Submission Deadline"
+      date: "2026-12-15 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(Experience Session) Notification of Acceptance"
+      date: "2027-02-15 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Montreal"
+  country: "Canada"
+  venue: "École de technologie supérieure (ÉTS) - Pavillon E"
+  format: in-person
+  date: "May 10-14, 2027"
+  start: 2027-05-10
+  end: 2027-05-14
+  tags:
+    - machine-learning
+    - security-and-privacy
+    - multimedia
+    - data-mining
+    - quantum-computing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/812/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Technical full papers max 8 pages plus references and optional appendix (up to 12 pages total); short papers max 4 pages plus references/appendix (up to 6 pages total); experience session papers max 6 pages including references. <b>Platform:</b> JEMS. <b>Preprints:</b> Double submission prohibited. <b>Presentation:</b> In-person in Montreal, Canada. <b>Proceedings:</b> IEEE Xplore."

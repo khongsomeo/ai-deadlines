@@ -1,0 +1,32 @@
+- title: ITS
+  year: 2027
+  id: its27
+  full_name: "23rd International Conference on Intelligent Tutoring Systems"
+  link: "https://its2027.iis-international.org/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission"
+      date: "2027-01-15 23:59:00"
+      timezone: UTC-8
+    - type: final_decision
+      label: "Acceptance Notification"
+      date: "2027-03-05 07:59:00"
+      timezone: UTC-8
+  timezone: UTC-8
+  city: "Rome"
+  country: "Italy"
+  venue: "Mercatorum University"
+  format: hybrid
+  date: "June 14-18, 2027"
+  start: 2027-06-14
+  end: 2027-06-18
+  tags:
+    - machine-learning
+    - human-computer-interaction
+    - data-mining
+    - multimedia
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1100/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Full papers max 12 pages, short papers max 8 pages, posters max 6 pages (excluding bibliography and references). <b>Platform:</b> EasyChair. <b>Preprints:</b> Must be original; dual submission not permitted; AI generated papers not allowed. <b>Presentation:</b> Hybrid (in-person in Rome, Italy or online). <b>Proceedings:</b> Springer LNCS."

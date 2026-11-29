@@ -1,0 +1,36 @@
+- title: ICNP
+  year: 2026
+  id: icnp26
+  full_name: "The 34th IEEE International Conference on Network Protocols"
+  link: "https://icnp26.cs.ucr.edu/"
+  deadlines:
+    - type: abstract
+      label: "Title / Abstract registration"
+      date: "2026-05-15 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Full paper submission"
+      date: "2026-05-22 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of acceptance"
+      date: "2026-07-21 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Tempe, AZ"
+  country: "United States"
+  venue: "Memorial Union, 1151 S Forest Ave."
+  format: in-person
+  date: "October 5-8, 2026"
+  start: 2026-10-05
+  end: 2026-10-08
+  tags:
+    - machine-learning
+    - quantum-computing
+    - security-and-privacy
+    - cryptography
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1147/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 10 pages excluding references and appendices. <b>Platform:</b> HotCRP. <b>Preprints:</b> arXiv allowed with limited public exposure. <b>Presentation:</b> In-person in Tempe, Arizona. <b>Proceedings:</b> IEEE Xplore."

@@ -1,0 +1,32 @@
+- title: SEAA
+  year: 2027
+  id: seaa27
+  full_name: 53rd Euromicro Conference on Software Engineering and Advanced Applications
+  link: https://dsd-seaa.com/seaa2027/
+  deadlines:
+    - type: submission
+      label: Paper Submission
+      date: TBD
+      timezone: UTC-12
+    - type: final_decision
+      label: Notification of Acceptance
+      date: TBD
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Graz, Austria
+  city: Graz
+  country: Austria
+  venue: TBD
+  format: in-person
+  date: September 1-3, 2027
+  start: 2027-09-01
+  end: 2027-09-03
+  note: '<b>Review:</b> Single-blind. <b>Length:</b> Regular papers max 16 pages, short papers max 8 pages (including references, Springer LNCS single-column format). <b>Platform:</b> EasyChair. <b>Preprints:</b> Dual submission strictly prohibited. <b>Presentation:</b> In-person in Graz, Austria. <b>Proceedings:</b> Springer LNCS.'
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/464/
+  tags:
+    - machine-learning
+    - data-mining
+    - security-and-privacy

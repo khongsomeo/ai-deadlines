@@ -1,0 +1,50 @@
+- title: PACT
+  year: 2026
+  id: pact26
+  full_name: "International Conference on Parallel Architectures and Compilation Techniques"
+  link: "https://pact2026.github.io/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission"
+      date: "2026-04-17 23:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: "(Extended) Abstract Submission"
+      date: "2026-04-23 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission"
+      date: "2026-04-24 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Paper Submission"
+      date: "2026-04-30 23:59:00"
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: "Rebuttal Period Start"
+      date: "2026-07-19 07:59:00"
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: "Rebuttal Period End"
+      date: "2026-07-23 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Author Notification"
+      date: "2026-08-05 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Chicago, IL"
+  country: "United States"
+  venue: "Discovery Partners Institute, 200 S. Wacker, Chicago, IL 60606"
+  format: in-person
+  date: "October 19–22, 2026"
+  start: 2026-10-19
+  end: 2026-10-22
+  tags:
+    - machine-learning
+    - quantum-computing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1165/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 10 pages excluding references (ACM 8.5\" x 11\" format). <b>Platform:</b> HotCRP. <b>Preprints:</b> Allowed prior to submission; authors requested to refrain from publicizing or uploading during reviewing period. <b>Presentation:</b> In-person in Chicago, IL, USA (at least one author must attend). <b>Proceedings:</b> ACM Digital Library and IEEE Xplore."

@@ -1,0 +1,35 @@
+- title: WCNC
+  year: 2026
+  id: wcnc26
+  full_name: "IEEE Wireless Communications and Networking Conference"
+  link: "https://wcnc2026.ieee-wcnc.org/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission Deadline"
+      date: "2025-10-26 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of Acceptance"
+      date: "2026-01-11 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: "Kuala Lumpur, Malaysia"
+  city: "Kuala Lumpur"
+  country: "Malaysia"
+  venue: "Kuala Lumpur Convention Centre (KLCC)"
+  format: in-person
+  date: "April 13-16, 2026"
+  start: 2026-04-13
+  end: 2026-04-16
+  tags:
+    - machine-learning
+    - signal-processing
+    - information-theory
+    - security-and-privacy
+    - cryptography
+    - quantum-computing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/760/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Max 6 pages for initial review (up to 2 additional pages allowed for final manuscript with overlength fee). <b>Platform:</b> EDAS. <b>Presentation:</b> In-person in Kuala Lumpur, Malaysia. <b>Proceedings:</b> IEEE Xplore."

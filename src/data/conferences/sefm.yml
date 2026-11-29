@@ -1,0 +1,44 @@
+- title: SEFM
+  year: 2026
+  id: sefm26
+  full_name: "24th International Conference on Software Engineering and Formal Methods"
+  link: "https://sefm-conference.github.io/2026/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission"
+      date: "2026-06-16 23:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: "(Extended) Abstract Submission"
+      date: "2026-06-23 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission"
+      date: "2026-06-23 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Paper Submission"
+      date: "2026-06-30 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Author Notification"
+      date: "2026-09-07 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Valletta"
+  country: "Malta"
+  venue: "Valletta Campus, University of Malta"
+  format: in-person
+  date: "November 23-27, 2026"
+  start: 2026-11-23
+  end: 2026-11-27
+  tags:
+    - security-and-privacy
+    - machine-learning
+    - human-computer-interaction
+    - quantum-computing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1211/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Regular papers max 16 pages plus max 2 pages references; short/tool papers max 8 pages plus max 1 page references (Springer LNCS format). <b>Platform:</b> EasyChair. <b>Preprints:</b> Dual submission not permitted. <b>Presentation:</b> In-person in Valletta, Malta. <b>Proceedings:</b> Springer LNCS."

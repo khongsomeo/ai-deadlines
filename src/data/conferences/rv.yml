@@ -1,0 +1,40 @@
+- title: RV
+  year: 2026
+  id: rv26
+  full_name: "The 26th International Conference on Runtime Verification"
+  link: "https://rv2026.smithengineering.queensu.ca/"
+  deadlines:
+    - type: submission
+      label: "Paper submission"
+      date: "2026-05-31 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Paper submission"
+      date: "2026-06-16 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification"
+      date: "2026-07-16 07:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(Extended) Notification"
+      date: "2026-08-01 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Kingston"
+  country: "Canada"
+  venue: "Queen's University"
+  format: in-person
+  date: "October 6-9, 2026"
+  start: 2026-10-06
+  end: 2026-10-09
+  tags:
+    - machine-learning
+    - security-and-privacy
+    - natural-language-processing
+    - robotics
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1932/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Regular papers up to 16 pages, short/tool/benchmark papers up to 8 pages (excluding references, Springer LNCS format; appendix permitted for review but excluded from proceedings). <b>Platform:</b> EasyChair. <b>Preprints:</b> Dual submission prohibited. <b>Presentation:</b> In-person in Kingston, Canada (mandatory author registration and presentation). <b>Proceedings:</b> Springer LNCS."

@@ -1,0 +1,85 @@
+- title: LCN
+  year: 2027
+  id: lcn27
+  full_name: The 52nd IEEE Conference on Local Computer Networks (LCN)
+  link: "https://www.ieeelcn.org/"
+  deadlines:
+    - type: abstract
+      label: "Paper Registration"
+      date: "2027-04-25 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission"
+      date: "2027-05-02 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification"
+      date: "2027-07-11 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Daytona Beach, FL, United States
+  city: Daytona Beach, FL
+  country: United States
+  venue: The Shores Resort & Spa
+  format: hybrid
+  date: "October 18-21, 2027"
+  start: 2027-10-18
+  end: 2027-10-21
+  tags:
+    - machine-learning
+    - multimedia
+    - security-and-privacy
+    - natural-language-processing
+    - quantum-computing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/607/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Regular papers max 8 pages plus references and appendices; short papers max 6 pages plus references and appendices (10 pt font in IEEE format). <b>Platform:</b> EDAS. <b>Preprints:</b> Non-peer-reviewed preprints (such as arXiv or institutional technical reports) permitted. <b>Presentation:</b> In-person in Daytona Beach, FL, United States (remote presentation option offered for an additional registration fee). <b>Proceedings:</b> IEEE Xplore."
+
+- title: LCN
+  year: 2026
+  id: lcn26
+  full_name: The 51st IEEE Conference on Local Computer Networks (LCN)
+  link: "https://www.ieeelcn.org/"
+  deadlines:
+    - type: abstract
+      label: "Paper Registration"
+      date: "2026-04-13 23:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: "(Extended) Paper Registration"
+      date: "2026-05-04 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission"
+      date: "2026-04-20 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Paper Submission"
+      date: "2026-05-04 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Paper Acceptance Notification"
+      date: "2026-06-29 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Coimbra, Portugal
+  city: Coimbra
+  country: Portugal
+  venue: Hotel Quinta das Lagrimas
+  format: hybrid
+  date: "October 7-9, 2026"
+  start: 2026-10-07
+  end: 2026-10-09
+  tags:
+    - machine-learning
+    - multimedia
+    - security-and-privacy
+    - natural-language-processing
+    - quantum-computing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/607/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Regular papers max 8 pages plus references and appendices; short papers max 6 pages plus references and appendices (10 pt font in IEEE format). <b>Platform:</b> EDAS. <b>Preprints:</b> Non-peer-reviewed preprints (such as arXiv or institutional technical reports) permitted. <b>Presentation:</b> In-person in Coimbra, Portugal (remote presentation option offered for an additional registration fee). <b>Proceedings:</b> IEEE Xplore."

@@ -1,0 +1,29 @@
+- title: IPEC
+  year: 2026
+  id: ipec26
+  full_name: International Symposium on Parameterized and Exact Computation
+  link: "https://algo-conference.org/2026/ipec/"
+  deadlines:
+    - type: submission
+      label: Paper Submission Deadline
+      date: "2026-06-29 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Notification
+      date: "2026-08-02 23:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: L'Aquila
+  country: Italy
+  venue: University of L’Aquila (Luigi Zordan Congress Center)
+  format: in-person
+  date: "September 2-4, 2026"
+  start: 2026-09-02
+  end: 2026-09-04
+  tags:
+    - information-theory
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1510/
+  note: "<b>Review:</b> Double-blind (lightweight). <b>Length:</b> First 500 lines (~12 pages) in LIPIcs format (post-proceedings max 15 pages plus bibliography). <b>Platform:</b> EasyChair. <b>Preprints:</b> arXiv and public drafts allowed. <b>Presentation:</b> In-person. <b>Proceedings:</b> LIPIcs."

@@ -1,0 +1,35 @@
+- title: MDM
+  year: 2027
+  id: mdm27
+  full_name: "The 28th IEEE International Conference on Mobile Data Management"
+  link: "https://mdm2027.github.io/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission Deadline"
+      date: "2027-01-25 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of Paper Acceptance"
+      date: "2027-03-25 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Hamilton"
+  country: "New Zealand"
+  venue: TBD
+  format: in-person
+  date: "June 28 - July 1, 2027"
+  start: 2027-06-28
+  end: 2027-07-01
+  tags:
+    - data-mining
+    - machine-learning
+    - security-and-privacy
+    - robotics
+    - quantum-computing
+    - human-computer-interaction
+    - information-retrieval
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1133/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Regular papers max 10 pages, short papers max 6 pages including all figures, tables and appendix (references do not count towards the page limit). <b>Platform:</b> Microsoft CMT. <b>Preprints:</b> Original unpublished work. <b>Presentation:</b> In-person in Hamilton, New Zealand. <b>Proceedings:</b> IEEE CPS (included in IEEE Xplore)."

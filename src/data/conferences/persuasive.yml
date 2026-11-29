@@ -1,0 +1,36 @@
+- title: Persuasive
+  year: 2027
+  id: persuasive27
+  full_name: "22nd International Conference on Persuasive Technology"
+  link: "https://2027.persuasivetech.org/"
+  deadlines:
+    - type: abstract
+      label: "Abstract submission"
+      date: "2026-11-04 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Full/Short paper submission"
+      date: "2026-11-11 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of acceptance"
+      date: "2026-12-21 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Santiago de Compostela"
+  country: "Spain"
+  venue: "Higher Technical School of Engineering (ETSE), University of Santiago de Compostela"
+  format: in-person
+  date: "March 15-18, 2027"
+  start: 2027-03-15
+  end: 2027-03-18
+  tags:
+    - human-computer-interaction
+    - machine-learning
+    - robotics
+    - security-and-privacy
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1170/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Full papers up to 12 pages (excluding references); short papers up to 8 pages (excluding references); appendices count towards the page limit. <b>Platform:</b> EasyChair. <b>Preprints:</b> Work must not have been published, presented, or simultaneously submitted elsewhere. <b>Presentation:</b> In-person in Santiago de Compostela, Spain. <b>Proceedings:</b> Springer LNCS."

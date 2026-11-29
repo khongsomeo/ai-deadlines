@@ -1,0 +1,36 @@
+- title: FM
+  year: 2027
+  id: fm27
+  full_name: "The 28th International Symposium on Formal Methods"
+  link: "https://conf.researchr.org/home/fm-2027"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission"
+      date: TBD
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission"
+      date: TBD
+      timezone: UTC-12
+    - type: final_decision
+      label: "Author Notification"
+      date: TBD
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Athens"
+  country: "Greece"
+  venue: "Conference Centre: Eugenides Foundation"
+  format: in-person
+  date: "October 18-22, 2027"
+  start: 2027-10-18
+  end: 2027-10-22
+  tags:
+    - machine-learning
+    - security-and-privacy
+    - robotics
+    - human-computer-interaction
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/540/"
+  note: "<b>Presentation:</b> In-person in Athens, Greece."

@@ -1,0 +1,38 @@
+- title: VMCAI
+  year: 2027
+  id: vmcai27
+  full_name: International Conference on Verification, Model Checking, and Abstract Interpretation
+  link: "https://conf.researchr.org/home/VMCAI-2027"
+  deadlines:
+    - type: abstract
+      label: Paper Registration Deadline
+      date: "2026-09-23 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Paper Submission Deadline
+      date: "2026-09-16 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (Extended) Paper Submission Deadline
+      date: "2026-09-30 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Author Notification
+      date: "2026-11-06 23:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Mexico City
+  country: Mexico
+  venue: Hilton Mexico City Reforma (POPL 2027)
+  format: in-person
+  date: "January 11-12, 2027"
+  start: 2027-01-11
+  end: 2027-01-12
+  tags:
+    - security-and-privacy
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1847/
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 20 pages in Springer LNCS format excluding references. <b>Platform:</b> HotCRP. <b>Presentation:</b> In-person in Mexico City, Mexico (co-located with POPL 2027). <b>Proceedings:</b> Springer LNCS."

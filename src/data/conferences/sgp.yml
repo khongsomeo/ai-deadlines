@@ -1,0 +1,46 @@
+- title: SGP
+  year: 2027
+  id: sgp27
+  full_name: Symposium on Geometry Processing
+  link: "https://sgp2027.github.io/"
+  deadlines:
+    - type: abstract
+      label: (Round 1) Abstract Submission
+      date: "2027-02-02 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (Round 1) Paper Submission
+      date: "2027-02-04 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: (Round 1) Acceptance Notification
+      date: "2027-03-16 23:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: (Round 2) Abstract Submission
+      date: "2027-04-06 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (Round 2) Paper Submission
+      date: "2027-04-08 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: (Round 2) Acceptance Notification
+      date: "2027-05-18 23:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Singapore
+  country: Singapore
+  venue: Suntec Singapore Convention and Exhibition Centre
+  format: in-person
+  date: "June 21-25, 2027"
+  start: 2027-06-21
+  end: 2027-06-25
+  tags:
+    - computer-vision
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1784/
+  note: "<b>Review:</b> Dual-anonymous (double-blind). <b>Length:</b> Recommended up to 10 pages excluding references. <b>Platform:</b> SRMv2. <b>Presentation:</b> In-person in Singapore (part of International Geometry Summit 2027). <b>Proceedings:</b> Computer Graphics Forum (Eurographics/Wiley)."

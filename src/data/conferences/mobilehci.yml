@@ -1,0 +1,42 @@
+- title: MobileHCI
+  year: 2027
+  id: mobilehci27
+  full_name: "The ACM International Conference on Mobile Human-Computer Interaction"
+  link: "https://mobilehci.acm.org/2027/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submissions"
+      date: "2027-02-10 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submissions"
+      date: "2027-02-17 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of acceptance"
+      date: "2027-04-15 07:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Revised Submission"
+      date: "2027-05-13 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Final Notification"
+      date: "2027-06-17 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Limassol"
+  country: "Cyprus"
+  venue: "St. Raphael Resort & Marina"
+  format: in-person
+  date: "September 20-23, 2027"
+  start: 2027-09-20
+  end: 2027-09-23
+  tags:
+    - human-computer-interaction
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1054/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> 5000-8000 words encouraged (under 5000 words for short papers, max 12000 words), references and appendix excluded. <b>Platform:</b> Precision Conference System (PCS). <b>Preprints:</b> Must be original work and not under concurrent review. <b>Presentation:</b> In-person in Limassol, Cyprus. <b>Proceedings:</b> ACM Digital Library (PACMHCI, ACM Open)."

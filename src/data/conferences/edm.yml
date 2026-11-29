@@ -1,0 +1,50 @@
+- title: EDM
+  year: 2027
+  id: edm27
+  full_name: The 20th International Conference on Educational Data Mining
+  link: https://educationaldatamining.org/edm2027/
+  deadlines:
+    - type: abstract
+      label: Abstracts for full and short papers
+      date: "2027-02-08 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Full papers and short papers
+      date: "2027-02-15 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Industry papers
+      date: "2027-02-15 23:59:00"
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: Rebuttal starts
+      date: "2027-03-15 07:59:00"
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: Rebuttal due
+      date: "2027-03-22 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Acceptance notifications for full, short, and industry papers
+      date: "2027-04-06 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Adelaide, Australia
+  city: Adelaide
+  country: Australia
+  venue: TBD
+  format: in-person
+  date: "July 18–23, 2027"
+  start: 2027-07-18
+  end: 2027-07-23
+  note: '<b>Review:</b> Double-blind. <b>Presentation:</b> In-person in Adelaide, Australia (Festival of Learning). <b>Proceedings:</b> ACM DL.'
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/446/
+  tags:
+    - data-mining
+    - machine-learning
+    - human-computer-interaction
+    - information-retrieval
+    - security-and-privacy

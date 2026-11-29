@@ -1,0 +1,31 @@
+- title: IFIP SEC
+  year: 2027
+  id: ifipsec27
+  full_name: "42nd International Information Security and Privacy Conference"
+  link: "https://ifipsec.org/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission Deadline"
+      date: "2026-12-15 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of Acceptance"
+      date: "2027-02-18 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Linköping"
+  country: "Sweden"
+  venue: "Linköping University"
+  format: in-person
+  date: "June 14-16, 2027"
+  start: 2027-06-14
+  end: 2027-06-16
+  tags:
+    - security-and-privacy
+    - cryptography
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/804/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 14 pages in LNCS format plus bibliography and well-marked appendices (max 18 pages total). <b>Platform:</b> EasyChair. <b>Preprints:</b> Prohibited during review unless existing on arXiv prior to submission. <b>Presentation:</b> In-person in Linköping, Sweden. <b>Proceedings:</b> Springer IFIP AICT series."

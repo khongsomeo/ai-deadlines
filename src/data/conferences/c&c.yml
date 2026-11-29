@@ -1,0 +1,41 @@
+- title: "C&C"
+  year: 2027
+  id: "c&c27"
+  full_name: 19th Annual ACM Conference on Creativity & Cognition
+  link: https://cc.acm.org/2027/
+  deadlines:
+    - type: abstract
+      label: Abstract deadline
+      date: "2027-01-19 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Full submission deadline
+      date: "2027-01-25 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Supplementary Material deadline
+      date: "2027-01-27 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Desk Reject (DR + ADR) Notification
+      date: "2027-02-05 07:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Notification
+      date: "2027-03-23 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Online
+  country: Online
+  venue: Gather.town (New Gatherleans)
+  format: hybrid
+  date: "June 13–16, 2027"
+  start: 2027-06-13
+  end: 2027-06-16
+  note: '<b>Review:</b> Anonymized review following the ACM CHI relaxed model; no rebuttal phase. <b>Length:</b> Up to 10,000 words excluding title, references, and captions (typical papers ~8,000 words); ACM Primary Article single-column template. <b>Platform:</b> Precision Conference System (PCS). <b>Preprints:</b> Allowed under ACM publication policies. <b>Presentation:</b> Online on the Gather platform (New Gatherleans). <b>Proceedings:</b> ACM Digital Library.'
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2346/
+  tags:
+    - human-computer-interaction

@@ -1,0 +1,41 @@
+- title: TechDebt
+  year: 2027
+  id: techdebt27
+  full_name: "The 10th International Conference on Technical Debt"
+  link: "https://conf.researchr.org/home/TechDebt-2027"
+  deadlines:
+    - type: abstract
+      label: "Abstract deadline"
+      date: "2026-10-19 23:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: "(Extended) Abstract deadline"
+      date: "2026-10-26 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Submission Deadline"
+      date: "2026-10-26 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Submission Deadline"
+      date: "2026-11-02 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Acceptance Notification"
+      date: "2027-01-11 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Dublin"
+  country: "Ireland"
+  venue: "The Convention Centre Dublin (CCD)"
+  format: in-person
+  date: "April 25-26, 2027"
+  start: 2027-04-25
+  end: 2027-04-26
+  tags:
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2288/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Research and Experience papers max 10 pages plus 2 pages for references only; Short papers max 5 pages plus 2 pages for references only. <b>Platform:</b> HotCRP. <b>Presentation:</b> In-person in Dublin, Ireland. <b>Proceedings:</b> IEEE."

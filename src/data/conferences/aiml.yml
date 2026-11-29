@@ -1,0 +1,40 @@
+- title: AiML
+  year: 2026
+  id: aiml26
+  full_name: The 16th International Conference on Advances in Modal Logic
+  link: "https://events.illc.uva.nl/aiml2026/"
+  deadlines:
+    - type: abstract
+      label: Full papers abstract registration
+      date: "2026-02-20 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Full papers submission
+      date: "2026-03-06 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Full papers notification
+      date: "2026-04-24 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: Short presentations submission
+      date: "2026-05-05 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Short presentations notification
+      date: "2026-05-20 23:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Amsterdam
+  country: The Netherlands
+  venue: Building A, Roeterseiland Campus, University of Amsterdam
+  format: in-person
+  date: "June 29 - July 3, 2026"
+  start: 2026-06-29
+  end: 2026-07-03
+  tags: []
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/97/
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Full papers max 12 pages excluding references with optional technical appendix up to 5 pages; short presentations up to 3 pages. <b>Platform:</b> EasyChair. <b>Preprints:</b> Dual submission prohibited for full papers. <b>Presentation:</b> In-person in Amsterdam. <b>Proceedings:</b> Electronic Proceedings in Theoretical Computer Science (EPTCS)."

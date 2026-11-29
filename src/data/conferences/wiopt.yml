@@ -1,0 +1,34 @@
+- title: WiOpt
+  year: 2027
+  id: wiopt27
+  full_name: "The 25th International Symposium on Modeling and Optimization in Mobile, Ad hoc, and Wireless Networks"
+  link: "https://wiopt2027.github.io/"
+  deadlines:
+    - type: submission
+      label: "Paper Registration and Submission"
+      date: "2027-01-11 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of Acceptance"
+      date: "2027-02-28 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Sophia-Antipolis"
+  country: "France"
+  venue: "EURECOM"
+  format: in-person
+  date: "April 20-23, 2027"
+  start: 2027-04-20
+  end: 2027-04-23
+  tags:
+    - machine-learning
+    - security-and-privacy
+    - information-theory
+    - signal-processing
+    - robotics
+    - data-mining
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1401/"
+  note: "<b>Length:</b> Max 8 pages in IEEE 2-column format (online technical report allowed for supplementary material, but reviewers focus on the 8-page manuscript). <b>Platform:</b> EDAS. <b>Preprints:</b> Online technical report (e.g., in arXiv) allowed for supplementary materials. <b>Presentation:</b> In-person presentation required by an author registered at full rate. <b>Proceedings:</b> IFIP Digital Library (Open Access) and considered for publication in IEEE Xplore."

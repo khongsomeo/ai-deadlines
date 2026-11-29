@@ -1,0 +1,35 @@
+- title: IC2E
+  year: 2027
+  id: ic2e27
+  full_name: "IEEE International Conference on Cloud Engineering"
+  link: "https://conferences.computer.org/IC2E/2027/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission"
+      date: "2027-04-16 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission"
+      date: "2027-04-23 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Author Notification"
+      date: "2027-06-19 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Hannover"
+  country: "Germany"
+  venue: "Royal Horse Stable (Königlicher Pferdestall), Leibniz University Hannover"
+  format: in-person
+  date: "September 28 - October 1, 2027"
+  start: 2027-09-28
+  end: 2027-10-01
+  tags:
+    - machine-learning
+    - security-and-privacy
+    - data-mining
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2332/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Full papers max 9 pages plus references (short papers max 5 pages excluding references). <b>Platform:</b> EasyChair. <b>Presentation:</b> In-person in Hannover, Germany. <b>Proceedings:</b> IEEE Computer Society Conference Publishing Services."

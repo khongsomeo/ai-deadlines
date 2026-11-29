@@ -1,0 +1,45 @@
+- title: OPODIS
+  year: 2026
+  id: opodis26
+  full_name: "The 30th International Conference on Principles of Distributed Systems"
+  link: "https://opodis26.software.imdea.org/"
+  deadlines:
+    - type: abstract
+      label: "Abstract registration"
+      date: "2026-08-31 23:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: "(Extended) Abstract registration"
+      date: "2026-09-07 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Submission deadline"
+      date: "2026-09-03 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Submission deadline"
+      date: "2026-09-10 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Acceptance notification"
+      date: "2026-10-28 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Madrid"
+  country: "Spain"
+  venue: "IMDEA Software Institute"
+  format: in-person
+  date: "December 9-11, 2026"
+  start: 2026-12-09
+  end: 2026-12-11
+  tags:
+    - machine-learning
+    - cryptography
+    - security-and-privacy
+    - data-mining
+    - robotics
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1177/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 15 pages excluding cover page, references, and appendices (LIPIcs LaTeX style template, A4). <b>Platform:</b> HotCRP (https://crp.info.ucl.ac.be/opodis2026). <b>Preprints:</b> arXiv allowed anytime. <b>Presentation:</b> In-person in Madrid, Spain. <b>Proceedings:</b> LIPIcs (Leibniz International Proceedings in Informatics, gold open access)."

@@ -1,0 +1,42 @@
+- title: SRDS
+  year: 2026
+  id: srds26
+  full_name: International Symposium on Reliable Distributed Systems
+  link: https://srds-conference.org/
+  deadlines:
+  - type: abstract
+    label: Abstract Submission
+    date: '2026-04-24 23:59:00'
+    timezone: UTC-12
+  - type: abstract
+    label: (Extended) Abstract Submission
+    date: '2026-05-01 23:59:00'
+    timezone: UTC-12
+  - type: submission
+    label: Full Paper Submission
+    date: '2026-05-01 23:59:00'
+    timezone: UTC-12
+  - type: submission
+    label: (Extended) Full Paper Submission
+    date: '2026-05-08 23:59:00'
+    timezone: UTC-12
+  - type: final_decision
+    label: Notification to Authors
+    date: '2026-07-03 23:59:00'
+    timezone: UTC-12
+  timezone: UTC-12
+  city: Rome
+  country: Italy
+  venue: Rome
+  format: in-person
+  date: September 22-24, 2026
+  start: 2026-09-22
+  end: 2026-09-24
+  tags:
+  - security-and-privacy
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1792/
+  note: <b>Review:</b> Double-blind. <b>Length:</b> Max 10 pages plus references.
+    <b>Platform:</b> EasyChair. <b>Proceedings:</b> IEEE Computer Society.

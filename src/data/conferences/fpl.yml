@@ -1,0 +1,39 @@
+- title: FPL
+  year: 2027
+  id: fpl27
+  full_name: 37th International Conference on Field-Programmable Logic and Applications
+  link: "https://2027.fpl.org/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission"
+      date: TBD
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission"
+      date: TBD
+      timezone: UTC-12
+    - type: final_decision
+      label: "Author Notification"
+      date: TBD
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Lyon, France
+  city: Lyon
+  country: France
+  venue: TBD
+  format: in-person
+  date: "August 30 - September 3, 2027"
+  start: 2027-08-30
+  end: 2027-09-03
+  tags:
+    - machine-learning
+    - computer-vision
+    - signal-processing
+    - security-and-privacy
+    - cryptography
+    - robotics
+    - quantum-computing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2318/"

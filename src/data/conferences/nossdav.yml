@@ -1,0 +1,33 @@
+- title: NOSSDAV
+  year: 2027
+  id: nossdav27
+  full_name: "The 37th Workshop on Network and Operating System Support for Digital Audio and Video"
+  link: "https://nossdav.org/2027/"
+  deadlines:
+    - type: submission
+      label: Paper Submission
+      date: "2027-01-11 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Paper Acceptance Notification
+      date: "2027-02-01 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Ghent"
+  country: "Belgium"
+  venue: "TBD"
+  format: in-person
+  date: "April 2, 2027"
+  start: 2027-04-02
+  end: 2027-04-02
+  tags:
+    - multimedia
+    - machine-learning
+    - signal-processing
+    - human-computer-interaction
+    - computer-vision
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1638/
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 6 pages plus 1 page solely for references (ACM double-column format). <b>Platform:</b> HotCRP. <b>Presentation:</b> In-person in Ghent, Belgium. <b>Proceedings:</b> ACM Digital Library."

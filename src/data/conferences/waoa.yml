@@ -1,0 +1,33 @@
+- title: WAOA
+  year: 2026
+  id: waoa26
+  full_name: Workshop on Approximation and Online Algorithms
+  link: "https://algo-conference.org/2026/waoa/"
+  deadlines:
+    - type: submission
+      label: Paper Submission Deadline
+      date: "2026-06-28 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (Extended) Paper Submission Deadline
+      date: "2026-07-02 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Notification of Acceptance
+      date: "2026-08-04 23:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: L'Aquila
+  country: Italy
+  venue: University of L’Aquila (Luigi Zordan Congress Center)
+  format: in-person
+  date: "September 3-4, 2026"
+  start: 2026-09-03
+  end: 2026-09-04
+  tags:
+    - information-theory
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1879/
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 15 pages in Springer LNCS format. <b>Platform:</b> EasyChair. <b>Presentation:</b> In-person in L'Aquila, Italy (co-located with ALGO 2026). <b>Proceedings:</b> Springer LNCS."

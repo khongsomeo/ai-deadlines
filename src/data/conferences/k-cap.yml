@@ -1,0 +1,37 @@
+- title: K-CAP
+  year: 2027
+  id: k-cap27
+  full_name: The Fourteenth International Conference on Knowledge Capture
+  link: "https://www.k-cap.org/2027/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission"
+      date: "TBD"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission"
+      date: "TBD"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Author Notification"
+      date: "TBD"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Pittsburgh, PA
+  country: United States
+  venue: Carnegie Mellon University
+  format: in-person
+  date: "September 13-15, 2027"
+  start: 2027-09-13
+  end: 2027-09-15
+  tags:
+    - machine-learning
+    - natural-language-processing
+    - data-mining
+    - information-retrieval
+    - human-computer-interaction
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1582/
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Regular papers max 8 pages incl. references and appendices; short papers max 4 pages incl. references; visionary papers max 2 pages incl. references (ACM 2-column format). <b>Platform:</b> EasyChair. <b>Preprints:</b> Dual submission to archival venues prohibited; arXiv preprints and non-archival workshop papers allowed. <b>Presentation:</b> In-person presentation in plenary sessions at Carnegie Mellon University. <b>Proceedings:</b> ACM Conference Proceedings (ACM Digital Library)."

@@ -1,0 +1,41 @@
+- title: QoMEX
+  year: 2027
+  id: qomex27
+  full_name: "International Conference on Quality of Multimedia Experience"
+  link: "https://qomex2027.itec.aau.at/"
+  deadlines:
+    - type: submission
+      label: "Full Paper Submission"
+      date: "2027-02-13 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Full Paper Notification"
+      date: "2027-04-10 07:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Short and Demo Paper Submission"
+      date: "2027-04-17 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Short and Demo Paper Notification"
+      date: "2027-05-01 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Shanghai"
+  country: "China"
+  venue: TBD
+  format: in-person
+  date: "July 6-9, 2027"
+  start: 2027-07-06
+  end: 2027-07-09
+  tags:
+    - multimedia
+    - human-computer-interaction
+    - machine-learning
+    - computer-vision
+    - signal-processing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2312/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Full papers up to 6 pages + 1 page references only (short papers up to 3 pages + 1 page references). <b>Platform:</b> Eventsforce. <b>Presentation:</b> In-person in Shanghai, China. <b>Proceedings:</b> IEEE Xplore."

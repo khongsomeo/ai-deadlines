@@ -1,0 +1,31 @@
+- title: MDAI
+  year: 2027
+  id: mdai27
+  full_name: "The 24th International Conference on Modeling Decisions for Artificial Intelligence"
+  link: "https://www.mdai.cat/mdai2027/"
+  deadlines:
+    - type: submission
+      label: "(March round) LNAI Submission"
+      date: "2027-03-07 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(March round) LNAI Acceptance Notification"
+      date: "2027-04-30 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Kyoto"
+  country: "Japan"
+  venue: "Doshisha University"
+  format: in-person
+  date: "August 24-26, 2027"
+  start: 2027-08-24
+  end: 2027-08-26
+  tags:
+    - machine-learning
+    - data-mining
+    - security-and-privacy
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1140/"
+  note: "<b>Review:</b> Evaluated by at least two reviewers. <b>Length:</b> Max 12 pages in Springer LNCS/LNAI style. <b>Platform:</b> Email submission (mdai@mdai.cat). <b>Presentation:</b> In-person at Doshisha University, Kyoto, Japan. <b>Proceedings:</b> Springer LNAI/LNCS."

@@ -1,0 +1,36 @@
+- title: IVA
+  year: 2027
+  id: iva27
+  full_name: "The 27th ACM International Conference on Intelligent Virtual Agents"
+  link: "https://iva.acm.org/2027/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission"
+      date: TBD
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission"
+      date: TBD
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of Acceptance"
+      date: TBD
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Reykjavík"
+  country: "Iceland"
+  venue: TBD
+  format: in-person
+  date: "September 12-15, 2027"
+  start: 2027-09-12
+  end: 2027-09-15
+  tags:
+    - human-computer-interaction
+    - machine-learning
+    - robotics
+    - natural-language-processing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/849/"
+  note: "<b>Proceedings:</b> ACM Digital Library."

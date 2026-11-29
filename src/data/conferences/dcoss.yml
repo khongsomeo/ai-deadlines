@@ -1,0 +1,39 @@
+- title: DCOSS
+  year: 2027
+  id: dcoss27
+  full_name: "The 23rd International Conference on Distributed Computing in Smart Systems and the Internet of Things"
+  link: "https://dcoss.org/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Registration Deadline"
+      date: "2027-01-20 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission Deadline"
+      date: "2027-01-27 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Acceptance Notification"
+      date: "2027-03-28 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Montreal, Canada
+  city: Montreal
+  country: Canada
+  venue: "École de Technologie Supérieure (ETS)"
+  format: in-person
+  date: "June 21-23, 2027"
+  start: 2027-06-21
+  end: 2027-06-23
+  tags:
+    - data-mining
+    - human-computer-interaction
+    - machine-learning
+    - robotics
+    - security-and-privacy
+    - signal-processing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/644/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 8 pages including figures and references (up to 2 additional pages for appendix/supplementary material only at $100/page). <b>Platform:</b> EDAS. <b>Preprints:</b> arXiv and non-anonymous preprints allowed. <b>Presentation:</b> In-person in Montreal, Canada. <b>Proceedings:</b> IEEE Xplore."

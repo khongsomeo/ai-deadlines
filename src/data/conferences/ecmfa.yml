@@ -1,0 +1,63 @@
+- title: ECMFA
+  year: 2027
+  id: ecmfa27
+  full_name: European Conference on Modelling Foundations and Applications
+  link: "https://conf.researchr.org/home/ecmfa-2027"
+  deadlines:
+    - type: abstract
+      label: "Round 1 - Abstract submission"
+      date: "2026-12-04 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Round 1 - Paper submission"
+      date: "2026-12-11 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Round 1 - Author notification"
+      date: "2027-01-29 07:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: "Round 2 - Abstract submission"
+      date: "2027-02-26 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Round 1 - Revision submission"
+      date: "2027-03-05 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Round 2 - Paper submission"
+      date: "2027-03-05 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Round 1 - Revision notification"
+      date: "2027-04-16 07:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Round 2 - Author notification"
+      date: "2027-04-16 07:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Round 2 - Revision submission"
+      date: "2027-05-14 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Round 2 - Revision notification"
+      date: "2027-05-28 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Pisa, Italy
+  city: Pisa
+  country: Italy
+  venue: TBD
+  format: in-person
+  date: "July 6-9, 2027"
+  start: 2027-07-06
+  end: 2027-07-09
+  tags:
+    - machine-learning
+    - robotics
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2287/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Max 14 pages including figures, references, and appendices (secondary studies may use 2 additional pages for references). <b>Platform:</b> EasyChair. <b>Preprints:</b> Dual submission strictly prohibited. <b>Presentation:</b> In-person presentation required. <b>Proceedings:</b> Journal of Object Technology (JOT platinum open-access)."

@@ -1,0 +1,30 @@
+- title: TrustBus
+  year: 2026
+  id: trustbus26
+  full_name: "23rd International Workshop on Trust, Privacy and Security in the Digital Society"
+  link: "https://www.ares-conference.eu/trustbus"
+  deadlines:
+    - type: submission
+      label: "Submission Deadline"
+      date: "2026-05-14 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Author Notification"
+      date: "2026-06-10 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Linköping"
+  country: "Sweden"
+  venue: "Linköping Konsert & Kongress"
+  format: in-person
+  date: "August 24-27, 2026"
+  start: 2026-08-24
+  end: 2026-08-27
+  tags:
+    - security-and-privacy
+    - cryptography
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1253/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Full paper max 22 pages, short paper max 11 pages, workshop paper max 18 pages (including references). <b>Platform:</b> EasyChair. <b>Preprints:</b> Allowed to arXiv or other open repositories prior to notification with a different title and without specifying submission to ARES. <b>Presentation:</b> In-person in Linköping, Sweden. <b>Proceedings:</b> Springer LNCS."

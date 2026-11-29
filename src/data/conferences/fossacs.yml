@@ -1,0 +1,39 @@
+- title: FoSSaCS
+  year: 2027
+  id: fossacs27
+  full_name: 29th International Conference on Foundations of Software Science and Computation Structures
+  link: "https://etaps.org/2027/conferences/fossacs/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission"
+      date: "2026-10-15 23:59:00"
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: "Rebuttal Period Start"
+      date: "2026-12-07 07:59:00"
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: "Rebuttal Period End"
+      date: "2026-12-09 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Paper Notification"
+      date: "2026-12-22 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Copenhagen, Denmark
+  city: Copenhagen
+  country: Denmark
+  venue: TBD
+  format: in-person
+  date: "April 12-15, 2027"
+  start: 2027-04-12
+  end: 2027-04-15
+  tags:
+    - security-and-privacy
+    - data-mining
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/547/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Regular research papers max 18 pages excluding bibliography (Springer LNCS format). <b>Platform:</b> EasyChair. <b>Preprints:</b> Dual submission forbidden. <b>Presentation:</b> In-person in Copenhagen, Denmark (at least one author must attend). <b>Proceedings:</b> Springer LNCS ARCoSS (Gold Open Access CC-BY)."

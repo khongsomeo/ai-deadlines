@@ -1,0 +1,44 @@
+- title: RTCSA
+  year: 2026
+  id: rtcsa26
+  full_name: "The 32nd IEEE International Conference on Embedded and Real-Time Computing Systems and Applications"
+  link: "https://rtcsa2026.github.io/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission Deadline"
+      date: "2026-03-06 23:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: "(Extended) Abstract Submission Deadline"
+      date: "2026-03-25 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Full Paper Submission Deadline"
+      date: "2026-03-13 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Full Paper Submission Deadline"
+      date: "2026-03-25 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Acceptance Notification"
+      date: "2026-05-04 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Qingdao"
+  country: "China"
+  venue: "Huanghai Hotel"
+  format: in-person
+  date: "August 11-13, 2026"
+  start: 2026-08-11
+  end: 2026-08-13
+  tags:
+    - machine-learning
+    - robotics
+    - security-and-privacy
+    - signal-processing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1186/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Full papers max 10 pages plus 2 pages for references and acknowledgments; short papers max 6 pages plus 2 pages for references and acknowledgments (IEEE format, two-columns, single-space, 10pt). <b>Platform:</b> EasyChair. <b>Preprints:</b> Original work not previously published and not concurrently submitted elsewhere. <b>Presentation:</b> In-person presentation required. <b>Proceedings:</b> IEEE Xplore."

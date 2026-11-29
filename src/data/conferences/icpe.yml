@@ -1,0 +1,42 @@
+- title: ICPE
+  year: 2027
+  id: icpe27
+  full_name: 18th ACM/SPEC International Conference on Performance Engineering
+  link: "https://icpe2027.spec.org/"
+  deadlines:
+    - type: abstract
+      label: "Abstract submission"
+      date: "2026-11-09 23:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: "(Extended) Abstract submission"
+      date: "2026-11-16 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper submission"
+      date: "2026-11-16 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Paper submission"
+      date: "2026-11-23 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Author notification"
+      date: "2027-01-25 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Gothenburg
+  country: Sweden
+  venue: Conference Centre Wallenberg
+  format: in-person
+  date: "May 24-28, 2027"
+  start: 2027-05-24
+  end: 2027-05-28
+  tags:
+    - machine-learning
+    - human-computer-interaction
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2278/
+  note: "<b>Review:</b> Double-anonymous for Research Track; single-blind for Industry Track. <b>Length:</b> Max 10 pages excluding references and appendices (ACM double-column format). <b>Platform:</b> HotCRP. <b>Preprints:</b> Allowed on arXiv with a sufficiently different title. <b>Presentation:</b> Fully in-person in Gothenburg, Sweden (at least one author must attend in person). <b>Proceedings:</b> ACM Digital Library (Open Access via ACM Open or subsidized APC)."

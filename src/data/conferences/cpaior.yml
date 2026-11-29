@@ -1,0 +1,49 @@
+- title: CPAIOR
+  year: 2027
+  id: cpaior27
+  full_name: "The 24th International Conference on the Integration of Constraint Programming, Artificial Intelligence, and Operations Research"
+  link: "https://sites.google.com/view/cpaior2027/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission"
+      date: "2026-12-01 23:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: "(Extended) Abstract Submission"
+      date: "2026-12-08 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission"
+      date: "2026-12-07 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Paper Submission"
+      date: "2026-12-14 23:59:00"
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: "Rebuttal Phase Begins"
+      date: "2027-01-26 07:59:00"
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: "Rebuttal Phase Ends"
+      date: "2027-01-29 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification"
+      date: "2027-02-10 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Toulouse"
+  country: "France"
+  venue: TBD
+  format: in-person
+  date: "June 1-4, 2027"
+  start: 2027-06-01
+  end: 2027-06-04
+  tags:
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1090/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Long papers up to 15 pages, short papers up to 8 pages (excluding references). <b>Platform:</b> OpenReview. <b>Preprints:</b> Dual submission prohibited during review period; abstracts may be submitted if paper is withdrawn elsewhere by full paper deadline. <b>Presentation:</b> In-person in Toulouse, France. <b>Proceedings:</b> Springer LNCS."

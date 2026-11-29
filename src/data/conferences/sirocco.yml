@@ -1,0 +1,39 @@
+- title: SIROCCO
+  year: 2026
+  id: sirocco26
+  full_name: "33rd International Colloquium on Structural Information and Communication Complexity"
+  link: "https://sirocco2026.webspace.durham.ac.uk/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Registration"
+      date: "2025-11-02 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission Deadline"
+      date: "2025-11-09 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Paper Submission Deadline"
+      date: "2025-11-14 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of Acceptance"
+      date: "2026-01-20 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Durham"
+  country: "United Kingdom"
+  venue: "Durham University"
+  format: in-person
+  date: "June 9-11, 2026"
+  start: 2026-06-09
+  end: 2026-06-11
+  tags:
+    - information-theory
+    - computer-networks
+    - security-and-privacy
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/866/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Regular papers up to 16 pages excluding references and appendix (LNCS format); brief announcements up to 3 pages. <b>Platform:</b> EasyChair. <b>Preprints:</b> Simultaneous submission prohibited. <b>Presentation:</b> In-person in Durham, UK. <b>Proceedings:</b> Springer LNCS."

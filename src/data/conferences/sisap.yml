@@ -1,0 +1,37 @@
+- title: SISAP
+  year: 2026
+  id: sisap26
+  full_name: "International Conference on Similarity Search and Applications"
+  link: "https://www.sisap.org/2026/"
+  deadlines:
+    - type: abstract
+      label: "(Extended) Abstract Submission Deadline"
+      date: "2026-06-12 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Paper Submission Deadline"
+      date: "2026-06-12 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Acceptance Notification"
+      date: "2026-07-27 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Brno"
+  country: "Czechia"
+  venue: "Faculty of Informatics, Masaryk University"
+  format: in-person
+  date: "October 14-16, 2026"
+  start: 2026-10-14
+  end: 2026-10-16
+  tags:
+    - information-retrieval
+    - data-mining
+    - machine-learning
+    - multimedia
+    - computer-vision
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2240/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Regular full papers 9-14 pages, short papers up to 8 pages (LNCS format, references included). <b>Platform:</b> EasyChair. <b>Presentation:</b> In-person in Brno, Czechia. <b>Proceedings:</b> Springer LNCS."

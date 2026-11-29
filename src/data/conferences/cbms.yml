@@ -1,0 +1,36 @@
+- title: CBMS
+  year: 2027
+  id: cbms27
+  full_name: IEEE International Symposium on Computer-Based Medical Systems
+  link: "https://2027.cbms-conference.org/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission Deadline"
+      date: "2027-01-20 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of Acceptance"
+      date: "2027-03-05 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Rome, Italy
+  city: Rome
+  country: Italy
+  venue: "Università Campus Bio-Medico di Roma"
+  format: in-person
+  date: "June 23-25, 2027"
+  start: 2027-06-23
+  end: 2027-06-25
+  tags:
+    - machine-learning
+    - computer-vision
+    - signal-processing
+    - data-mining
+    - human-computer-interaction
+    - robotics
+    - security-and-privacy
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2350/"
+  note: "<b>Review:</b> Peer review. <b>Length:</b> Regular papers up to 6 pages, short papers up to 4 pages, poster papers up to 2 pages (IEEE two-column format). <b>Platform:</b> Official CBMS submission system. <b>Preprints:</b> Submissions must be original and not under review elsewhere. <b>Presentation:</b> In-person in Rome, Italy. <b>Proceedings:</b> IEEE Xplore."

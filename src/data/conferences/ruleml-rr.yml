@@ -1,0 +1,25 @@
+- title: RuleML+RR
+  year: 2027
+  id: ruleml-rr27
+  full_name: "11th International Joint Conference on Rules and Reasoning"
+  link: "https://2027.declarativeai.net/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission"
+      date: TBD
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Vienna"
+  country: "Austria"
+  venue: TBD
+  format: in-person
+  date: TBD
+  start: TBD
+  end: TBD
+  tags:
+    - machine-learning
+    - data-mining
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2216/"

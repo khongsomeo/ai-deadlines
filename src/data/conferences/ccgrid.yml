@@ -1,0 +1,44 @@
+- title: CCGRID
+  year: 2027
+  id: ccgrid27
+  full_name: "The 27th IEEE International Symposium on Cluster, Cloud, and Internet Computing"
+  link: "https://hpcclab.org/ccgrid27/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Deadline"
+      date: "2026-11-24 23:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: "(Extended) Abstract Deadline"
+      date: "2026-12-01 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission"
+      date: "2026-12-01 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Paper Submission"
+      date: "2026-12-08 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification"
+      date: "2027-02-01 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: Dallas, TX, United States
+  city: Dallas, TX
+  country: United States
+  venue: TBD
+  format: in-person
+  date: "May 24–27, 2027"
+  start: 2027-05-24
+  end: 2027-05-27
+  tags:
+    - machine-learning
+    - security-and-privacy
+    - quantum-computing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/695/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 10 pages including references (up to 2 additional pages for final version). <b>Platform:</b> EasyChair. <b>Preprints:</b> arXiv allowed anytime (refrain from updating during review). <b>Presentation:</b> In-person in Dallas–Fort Worth, Texas, USA. <b>Proceedings:</b> IEEE Xplore."

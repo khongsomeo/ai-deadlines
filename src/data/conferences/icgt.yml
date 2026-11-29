@@ -1,0 +1,43 @@
+- title: ICGT
+  year: 2026
+  id: icgt26
+  full_name: "The 19th International Conference on Graph Transformation"
+  link: "https://conf.researchr.org/home/icgt-2026"
+  deadlines:
+    - type: abstract
+      label: "Abstracts"
+      date: "2026-02-16 23:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: "(Extended) Abstracts"
+      date: "2026-02-23 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission"
+      date: "2026-02-23 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) Paper Submission"
+      date: "2026-03-02 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification"
+      date: "2026-04-09 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Rennes"
+  country: "France"
+  venue: "Inria Centre at Rennes University"
+  format: in-person
+  date: "July 1-2, 2026"
+  start: 2026-07-01
+  end: 2026-07-02
+  tags:
+    - machine-learning
+    - data-mining
+    - quantum-computing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1042/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Regular papers max 16 pages, tool presentation and vision papers max 8 pages, excluding references and appendices (LNCS style). <b>Platform:</b> EasyChair. <b>Proceedings:</b> Springer LNCS."

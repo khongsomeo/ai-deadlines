@@ -1,0 +1,49 @@
+- title: CAIN
+  year: 2027
+  id: cain27
+  full_name: "6th International Conference on AI Engineering – Software Engineering for AI"
+  link: "https://conf.researchr.org/home/cain-2027"
+  deadlines:
+    - type: submission
+      label: "(Research Track) Submission deadline"
+      date: "2026-10-30 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Industry Track) Submission Deadline"
+      date: "2026-11-06 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(Research Track) Notifications"
+      date: "2027-01-11 07:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(Industry Track) Author notification"
+      date: "2027-01-11 07:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Journal-First Track) Submission deadline"
+      date: "2027-01-11 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(Journal-First Track) Notification"
+      date: "2027-01-25 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Dublin"
+  country: "Ireland"
+  venue: "The Convention Centre Dublin (CCD)"
+  format: in-person
+  date: "April 25 - May 1, 2027"
+  start: 2027-04-25
+  end: 2027-05-01
+  tags:
+    - machine-learning
+    - security-and-privacy
+    - data-mining
+    - human-computer-interaction
+    - information-retrieval
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2337/"
+  note: "<b>Review:</b> Double-anonymous for Research Track (single-anonymous for Industry Track). <b>Length:</b> Research Track full papers up to 10 pages + 2 pages references, short papers up to 5 pages + 2 pages references; Industry Track papers up to 10 pages + 2 pages references, extended abstracts up to 5 pages. <b>Template:</b> IEEE Conference Proceedings Formatting Guidelines (\\documentclass[10pt,conference]{IEEEtran}). <b>Platform:</b> HotCRP. <b>Preprints:</b> Preprints on arXiv permitted. Dual submission prohibited. <b>Presentation:</b> In-person presentation required at The Convention Centre Dublin (CCD), Dublin, Ireland. <b>Proceedings:</b> ICSE 2027 Companion Proceedings published in IEEE and ACM Digital Libraries."

@@ -1,0 +1,43 @@
+- title: ICCP
+  year: 2027
+  id: iccp27
+  full_name: IEEE International Conference on Computational Photography
+  link: "https://iccp2027.iccp-conference.org/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission Deadline"
+      date: "2027-03-16 17:00:00"
+      timezone: America/Los_Angeles
+    - type: rebuttal_start
+      label: "Reviews Released / Author Rebuttal Starts"
+      date: "2027-05-04 17:00:00"
+      timezone: America/Los_Angeles
+    - type: rebuttal_end
+      label: "Rebuttal Deadline"
+      date: "2027-05-11 17:00:00"
+      timezone: America/Los_Angeles
+    - type: final_decision
+      label: "Final Notification"
+      date: "2027-06-01 17:00:00"
+      timezone: America/Los_Angeles
+  timezone: America/Los_Angeles
+  place: College Park, MD, United States
+  city: College Park, MD
+  country: United States
+  venue: University of Maryland
+  format: in-person
+  date: "August 2-4, 2027"
+  start: 2027-08-02
+  end: 2027-08-04
+  tags:
+    - computer-vision
+    - machine-learning
+    - robotics
+    - signal-processing
+    - multimedia
+    - human-computer-interaction
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2343/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> No strict page limit; papers >8 pages excluding references must justify length; >12 pages total incur $220/page fee; >18 pages eligible only for conference proceedings (not PAMI). <b>Platform:</b> OpenReview. <b>Preprints:</b> arXiv permitted and not considered prior art; dual submissions with ≥20% overlap prohibited. <b>Presentation:</b> In-person at University of Maryland, College Park. <b>Proceedings:</b> IEEE Xplore and IEEE Transactions on Pattern Analysis and Machine Intelligence (PAMI) Special Issue."

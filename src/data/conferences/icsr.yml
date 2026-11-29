@@ -1,0 +1,40 @@
+- title: ICSR
+  year: 2027
+  id: icsr27
+  full_name: "International Conference on Software and Systems Reuse, Product Lines, and Configuration"
+  link: "https://conf.researchr.org/home/variability-2027"
+  deadlines:
+    - type: submission
+      label: "(1st round) Submission Deadline"
+      date: "2027-01-07 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(1st round) Notification of Acceptance/Revisions"
+      date: "2027-03-01 07:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(2nd round) Submission Deadline"
+      date: "2027-04-02 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(2nd round) Notification of Acceptance"
+      date: "2027-06-01 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Budapest"
+  country: "Hungary"
+  venue: "Danubius Hotel Helia"
+  format: in-person
+  date: "September 28 - October 2, 2027"
+  start: 2027-09-28
+  end: 2027-10-02
+  tags:
+    - machine-learning
+    - data-mining
+    - security-and-privacy
+    - information-retrieval
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/1220/"
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Full papers up to 18 pages excluding references; short papers 6-8 pages excluding references. <b>Platform:</b> EasyChair. <b>Preprints:</b> arXiv allowed without mentioning conference submission; dual submissions prohibited. <b>Presentation:</b> In-person in Budapest, Hungary. <b>Proceedings:</b> Springer LNCS."

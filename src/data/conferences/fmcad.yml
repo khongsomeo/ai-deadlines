@@ -1,0 +1,43 @@
+- title: FMCAD
+  year: 2027
+  id: fmcad27
+  full_name: Formal Methods in Computer-Aided Design 2027
+  link: "https://fmcad.org/FMCAD27/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission"
+      date: TBD
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission"
+      date: TBD
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: "Rebuttal Phase Start"
+      date: TBD
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: "Rebuttal Phase End"
+      date: TBD
+      timezone: UTC-12
+    - type: final_decision
+      label: "Author Notification"
+      date: TBD
+      timezone: UTC-12
+  timezone: UTC-12
+  place: New York, NY, United States
+  city: New York, NY
+  country: United States
+  venue: Barnard College, Columbia University
+  format: in-person
+  date: "October 26 – 30, 2027"
+  start: 2027-10-26
+  end: 2027-10-30
+  tags:
+    - security-and-privacy
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2196/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Regular papers max 8 pages, short papers max 4 pages (excluding references, IEEE Transactions format). <b>Platform:</b> EasyChair. <b>Preprints:</b> Original research not previously published or concurrently submitted. <b>Presentation:</b> In-person in New York, NY, USA. <b>Proceedings:</b> IEEE."
