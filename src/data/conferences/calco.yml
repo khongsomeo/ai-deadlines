@@ -2,7 +2,7 @@
   year: 2027
   id: calco27
   full_name: Conference on Algebra and Coalgebra in Computer Science
-  link: https://www.coalg.org/calco2027/
+  link: "https://www.coalg.org/calco-mfps-2027/"
   deadlines:
     - type: abstract
       label: Abstract Submission

@@ -4,8 +4,16 @@
   full_name: "ACM Symposium on Principles of Distributed Computing"
   link: "https://www.podc.org/podc2027/"
   deadlines:
+    - type: abstract
+      label: "Abstract Submission"
+      date: "2027-02-02 23:59:00"
+      timezone: UTC-12
     - type: submission
       label: "Full Paper Submission"
+      date: "2027-02-08 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification"
       date: TBD
       timezone: UTC-12
   timezone: UTC-12
