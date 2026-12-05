@@ -1,4 +1,40 @@
 - title: WCNC
+  year: 2027
+  id: wcnc27
+  full_name: "IEEE Wireless Communications and Networking Conference"
+  link: "https://wcnc2027.ieee-wcnc.org/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission Deadline"
+      date: "2026-11-09 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Acceptance Notification"
+      date: "2027-01-15 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  place: "Panama City, Panama"
+  city: "Panama City"
+  country: "Panama"
+  venue: "Hilton Panama"
+  format: in-person
+  date: "April 5-8, 2027"
+  start: 2027-04-05
+  end: 2027-04-08
+  tags:
+    - machine-learning
+    - signal-processing
+    - information-theory
+    - security-and-privacy
+    - cryptography
+    - quantum-computing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/760/"
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Max 6 pages for initial review (up to 2 additional pages allowed for final manuscript at US$100 per extra page). <b>Platform:</b> EDAS. <b>Presentation:</b> In-person in Panama City, Panama. <b>Proceedings:</b> IEEE Xplore."
+
+- title: WCNC
   year: 2026
   id: wcnc26
   full_name: "IEEE Wireless Communications and Networking Conference"

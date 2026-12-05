@@ -1,4 +1,39 @@
 - title: ADMA
+  year: 2027
+  id: adma27
+  full_name: The 23rd International Conference on Advanced Data Mining and Applications
+  link: "https://adma2027.github.io/"
+  deadlines:
+    - type: submission
+      label: Paper Submission Deadline
+      date: "TBD"
+      timezone: UTC-12
+    - type: final_decision
+      label: Notification of Acceptance
+      date: "TBD"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Osaka
+  country: Japan
+  venue: TBD
+  format: in-person
+  date: "TBD"
+  start: TBD
+  end: TBD
+  tags:
+    - data-mining
+    - machine-learning
+    - multimedia
+    - computer-vision
+    - security-and-privacy
+    - information-retrieval
+  rankings:
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/888/
+  note: "<b>Review:</b> Double-blind (research track). <b>Length:</b> Max 15 pages in Springer LNAI format including references (supplementary material up to 20MB due 3 days after submission). <b>Platform:</b> Microsoft CMT. <b>Preprints:</b> No new preprints (e.g., arXiv) while under review; prior preprints allowed if blinded and disclosed to PC Chair. <b>Proceedings:</b> Springer LNAI (indexed in EI and DBLP)."
+
+- title: ADMA
   year: 2026
   id: adma26
   full_name: The 22nd International Conference on Advanced Data Mining and Applications

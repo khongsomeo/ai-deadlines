@@ -1,4 +1,36 @@
 - title: CONCUR
+  year: 2027
+  id: concur27
+  full_name: "The 38th International Conference on Concurrency Theory"
+  link: "https://confest2027.imtlucca.it/concur/"
+  deadlines:
+    - type: submission
+      label: "Paper Submission"
+      date: TBD
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification"
+      date: TBD
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Lucca"
+  country: "Italy"
+  venue: "San Francesco Complex, IMT School for Advanced Studies Lucca"
+  format: in-person
+  date: "September 7-10, 2027"
+  start: 2027-09-07
+  end: 2027-09-10
+  tags:
+    - security-and-privacy
+    - quantum-computing
+    - cryptography
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/973/"
+  note: "<b>Presentation:</b> In-person in Lucca, Italy."
+
+- title: CONCUR
   year: 2026
   id: concur26
   full_name: "The 37th International Conference on Concurrency Theory"

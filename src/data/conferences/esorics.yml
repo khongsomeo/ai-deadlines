@@ -4,25 +4,21 @@
   full_name: The 32nd European Symposium on Research in Computer Security
   link: "https://www.esorics2027.org"
   deadlines:
-    - type: abstract
-      label: Abstract Registration Deadline
-      date: "TBD"
-      timezone: UTC-12
     - type: submission
-      label: Paper Submission Deadline
-      date: "TBD"
-      timezone: UTC-12
-    - type: rebuttal_start
-      label: Reviews Released / Rebuttal Starts
-      date: "TBD"
-      timezone: UTC-12
-    - type: rebuttal_end
-      label: Rebuttal Closes
-      date: "TBD"
+      label: "(Winter Cycle) Full Paper Submission Deadline"
+      date: "2027-01-08 23:59:00"
       timezone: UTC-12
     - type: final_decision
-      label: Author Notification
-      date: "TBD"
+      label: "(Winter Cycle) Notification of Acceptance"
+      date: "2027-03-10 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Spring Cycle) Full Paper Submission Deadline"
+      date: "2027-04-20 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(Spring Cycle) Notification of Acceptance"
+      date: "2027-06-12 23:59:00"
       timezone: UTC-12
   timezone: UTC-12
   city: Vienna
@@ -39,4 +35,4 @@
       rank_name: A
       rank_source: ICORE2026
       rank_source_url: https://portal.core.edu.au/conf-ranks/515/
-  note: "<b>Review:</b> Single-blind. <b>Length:</b> Max 16 pages (up to 20 pages including references and well-marked appendices). <b>Template:</b> Springer LNCS format. <b>Proceedings:</b> Springer LNCS."
+  note: "<b>Review:</b> Single-blind. <b>Length:</b> Max 16 pages (up to 20 pages including references and well-marked appendices; Springer LNCS format). <b>Platform:</b> EasyChair. <b>Presentation:</b> In-person in Vienna, Austria. <b>Proceedings:</b> Springer LNCS."

@@ -1,4 +1,39 @@
 - title: SIROCCO
+  year: 2027
+  id: sirocco27
+  full_name: "34th International Colloquium on Structural Information and Communication Complexity"
+  link: "https://cyprusconferences.org/sirocco2027/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission Deadline"
+      date: "2026-10-31 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Full Paper Submission Deadline"
+      date: "2026-11-07 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of Acceptance"
+      date: "2027-01-30 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Larnaca"
+  country: "Cyprus"
+  venue: "Radisson Beach Resort Larnaca"
+  format: in-person
+  date: "June 2-4, 2027"
+  start: 2027-06-02
+  end: 2027-06-04
+  tags:
+    - information-theory
+    - security-and-privacy
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/866/"
+  note: "<b>Review:</b> Lightweight double-blind. <b>Length:</b> No page limit (single-column, at least 11-point font, 2.5 cm margins, with a cover page); primary content and merits must appear within the first 12 pages excluding cover page and references, with remaining pages read at reviewers' discretion; unaccepted full papers may be invited as brief announcements. <b>Platform:</b> EasyChair. <b>Preprints:</b> Drafts may be disseminated publicly on the web; simultaneous full-paper submission to other journals or conferences with published proceedings is prohibited. <b>Presentation:</b> In-person in Larnaca, Cyprus (in-person presentation and at least one full registration required for proceedings inclusion). <b>Proceedings:</b> Springer LNCS; selected papers invited to a special issue of Theoretical Computer Science."
+
+- title: SIROCCO
   year: 2026
   id: sirocco26
   full_name: "33rd International Colloquium on Structural Information and Communication Complexity"

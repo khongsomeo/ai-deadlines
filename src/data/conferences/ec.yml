@@ -1,4 +1,49 @@
 - title: EC
+  year: 2027
+  id: ec27
+  full_name: The Twenty-Eighth ACM Conference on Economics and Computation
+  link: "https://ec27.sigecom.org/"
+  deadlines:
+    - type: submission
+      label: Paper and Two-Page Summary Submission Deadline
+      date: "2027-02-04 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Phase 1 Decisions
+      date: TBD
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: Phase 2 Reviews and Meta-Reviews Sent / Author Responses Open
+      date: TBD
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: Phase 2 Author Responses Due
+      date: TBD
+      timezone: UTC-12
+    - type: final_decision
+      label: Final Paper Decisions
+      date: "2027-05-03 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Chicago, IL
+  country: United States
+  venue: Northwestern University Pritzker School of Law
+  format: in-person
+  date: "July 12-16, 2027"
+  start: 2027-07-12
+  end: 2027-07-16
+  tags:
+    - machine-learning
+    - security-and-privacy
+    - cryptography
+    - data-mining
+  rankings:
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/14/
+  note: "<b>Review:</b> Double-blind (author names embedded in white text for LLM review ingestion; multi-phase process with AI screening, two-page summary triage, and Phase 2 human+AI reviews with author response after meta-review). <b>Length:</b> Max 18 pages excluding title page and bibliography (single-column, 10pt EC'27 LaTeX style); optional appendix of arbitrary length for review only; required 2-page summary; max 2 submissions per corresponding author. <b>Preprints:</b> Allowed on arXiv or online archives provided submission is anonymized; simultaneous journal submission permitted if not accepted and not given a revise-and-resubmit decision. <b>Presentation:</b> In-person in Chicago, IL (at least one author must register and present in-person). <b>Proceedings:</b> ACM Digital Library (100% Open Access via ACM Open or APC; option for one-page extended abstract with no APC; forward-to-journal option)."
+
+- title: EC
   year: 2026
   id: ec26
   full_name: The Twenty-Seventh ACM Conference on Economics and Computation

@@ -1,4 +1,49 @@
 - title: SC
+  year: 2027
+  id: sc27
+  full_name: "International Conference for High Performance Computing, Networking, Storage and Analysis"
+  link: "https://sc27.supercomputing.org/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission Deadline"
+      date: "2027-03-25 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission Deadline"
+      date: "2027-04-01 23:59:00"
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: "Rebuttal Period Start"
+      date: "2027-05-31 07:59:00"
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: "Rebuttal Period End"
+      date: "2027-06-03 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Acceptance Notification"
+      date: "2027-07-01 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Denver, CO"
+  country: "United States"
+  venue: "Colorado Convention Center"
+  format: in-person
+  date: "November 14–19, 2027"
+  start: 2027-11-14
+  end: 2027-11-19
+  tags:
+    - machine-learning
+    - data-mining
+    - security-and-privacy
+    - quantum-computing
+  rankings:
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/77/"
+  note: "<b>Review:</b> Double-anonymous (3–4 reviews; AD/AE appendices potentially double-open). <b>Length:</b> Max 10 2-column pages (U.S. letter, ACM sigconf template), excluding references and AD/AE appendices; mandatory Artifact Description (AD) appendix due April 28, 2027 (AE appendix optional). <b>Platform:</b> Linklings. <b>Preprints:</b> arXiv, institutional repositories, and personal websites allowed; workshop papers eligible with 30% new material; AI-assisted text permitted with anonymized disclosure in acknowledgments. <b>Presentation:</b> Mandatory in-person presentation in Denver, CO (required for proceedings inclusion). <b>Proceedings:</b> ACM Digital Library (OpenTOC free access) and IEEE Xplore."
+
+- title: SC
   year: 2026
   id: sc26
   full_name: "International Conference for High Performance Computing, Networking, Storage and Analysis"

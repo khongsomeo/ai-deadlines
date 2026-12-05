@@ -1,4 +1,39 @@
 - title: WISE
+  year: 2027
+  id: wise27
+  full_name: The 28th International Conference on Web Information Systems Engineering
+  link: "https://conferences.sigappfr.org/wise2027/"
+  deadlines:
+    - type: submission
+      label: Regular Paper Submission Deadline
+      date: "2027-08-31 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Authors Notification
+      date: "2027-10-15 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Hangzhou
+  country: China
+  venue: TBD
+  format: in-person
+  date: "November 1-5, 2027"
+  start: 2027-11-01
+  end: 2027-11-05
+  tags:
+    - data-mining
+    - machine-learning
+    - information-retrieval
+    - security-and-privacy
+    - human-computer-interaction
+    - natural-language-processing
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1271/
+  note: "<b>Review:</b> Double-blind (anonymous submissions). <b>Length:</b> Springer LNCS format, max 15 pages including references. <b>Platform:</b> Microsoft CMT (Research Papers track). <b>Preprints:</b> Dual submission not allowed; must be unpublished and not under review elsewhere. <b>Proceedings:</b> Springer LNCS (indexed in Web of Science Core Collection); selected papers invited to journal special issues (DSE, WWWJ, SNCS, ARRAY)."
+
+- title: WISE
   year: 2026
   id: wise26
   full_name: The 27th International Conference on Web Information Systems Engineering

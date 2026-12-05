@@ -1,4 +1,40 @@
 - title: RO-MAN
+  year: 2027
+  id: ro-man27
+  full_name: IEEE International Conference on Robot and Human Interactive Communication
+  link: "https://ro-man2027.ca/"
+  deadlines:
+    - type: submission
+      label: "Paper Initial Submission Deadline (Firm)"
+      date: "2027-03-05 23:59:59"
+      timezone: UTC-5
+    - type: submission
+      label: "Paper Final Submission Deadline (Revision)"
+      date: "2027-03-19 23:59:59"
+      timezone: UTC-5
+    - type: final_decision
+      label: "Notification of Acceptance"
+      date: "2027-05-07 23:59:59"
+      timezone: UTC-5
+  timezone: UTC-5
+  place: Waterloo, Ontario, Canada
+  city: Waterloo
+  country: Canada
+  venue: University of Waterloo
+  format: hybrid
+  date: "August 23-27, 2027"
+  start: 2027-08-23
+  end: 2027-08-27
+  tags:
+    - robotics
+    - human-computer-interaction
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2345/"
+  note: "<b>Review:</b> Double-anonymous (non-anonymized submissions desk rejected). <b>Length:</b> 6-8 pages including references for initial submission (US Letter); 6 pages for final submission (up to 2 extra pages at $100/page). <b>Platform:</b> PaperCept. <b>Preprints:</b> Refrain from posting on arXiv or personal websites until final notification. <b>Presentation:</b> Hybrid."
+
+- title: RO-MAN
   year: 2026
   id: ro-man26
   full_name: IEEE International Conference on Robot and Human Interactive Communication

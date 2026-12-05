@@ -4,9 +4,21 @@
   full_name: "24th International Conference on Embedded Wireless Systems and Networks"
   link: "https://ewsn27.diag.uniroma1.it/"
   deadlines:
+    - type: abstract
+      label: "(Winter) Abstract Registration"
+      date: "2026-12-03 23:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: "(Extended) (Winter) Abstract Registration"
+      date: "2026-12-10 23:59:00"
+      timezone: UTC-12
     - type: submission
       label: "(Winter) Paper Submission"
       date: "2026-12-10 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) (Winter) Paper Submission"
+      date: "2026-12-17 23:59:00"
       timezone: UTC-12
     - type: submission
       label: "(Spring) Paper Submission"

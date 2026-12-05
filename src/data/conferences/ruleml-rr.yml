@@ -13,9 +13,9 @@
   country: "Austria"
   venue: TBD
   format: in-person
-  date: TBD
-  start: TBD
-  end: TBD
+  date: "September 20-22, 2027"
+  start: 2027-09-20
+  end: 2027-09-22
   tags:
     - machine-learning
     - data-mining

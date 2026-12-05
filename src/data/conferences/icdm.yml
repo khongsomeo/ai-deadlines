@@ -1,4 +1,39 @@
 - title: ICDM
+  year: 2027
+  id: icdm27
+  full_name: The 27th IEEE International Conference on Data Mining
+  link: "https://icdm2027-website.onrender.com/"
+  deadlines:
+    - type: submission
+      date: "2027-06-06 23:59:00"
+      label: "Full Paper Submission"
+      timezone: UTC-12
+    - type: final_decision
+      date: "2027-08-16 07:59:00"
+      label: "Author Notifications"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Brisbane
+  country: Australia
+  venue: TBD
+  format: in-person
+  date: November 15-18, 2027
+  start: 2027-11-15
+  end: 2027-11-18
+  tags:
+    - machine-learning
+    - data-mining
+    - natural-language-processing
+    - information-retrieval
+    - security-and-privacy
+    - multimedia
+  rankings:
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/642/
+  note: "<b>Review:</b> Double-blind (submissions must be anonymized). <b>Length:</b> Regular papers up to 10 pages including references (IEEE 2-column Conference Proceedings template). <b>Proceedings:</b> Research Track and Applied Track (tentative dates subject to change)."
+
+- title: ICDM
   year: 2026
   id: icdm26
   full_name: The 2026 IEEE International Conference on Data Mining

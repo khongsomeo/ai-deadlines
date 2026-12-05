@@ -1,4 +1,36 @@
 - title: MUM
+  year: 2027
+  id: mum27
+  full_name: 26th International Conference on Mobile and Ubiquitous Multimedia
+  link: "https://www.mum-conf.org/2027/"
+  deadlines:
+    - type: submission
+      label: Paper Submission
+      date: "TBD"
+      timezone: UTC-12
+    - type: final_decision
+      label: Decision Notification
+      date: "TBD"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Łódź
+  country: Poland
+  venue: Alchemium Conference Centre, Lodz University of Technology
+  format: in-person
+  date: November 30 - December 3, 2027
+  start: 2027-11-30
+  end: 2027-12-03
+  tags:
+    - multimedia
+    - human-computer-interaction
+    - security-and-privacy
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1615/
+  note: "<b>Presentation:</b> In-person in Łódź, Poland (single-track, four-day event)."
+
+- title: MUM
   year: 2026
   id: mum26
   full_name: 25th International Conference on Mobile and Ubiquitous Multimedia

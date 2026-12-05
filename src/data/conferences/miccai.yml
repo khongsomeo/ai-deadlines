@@ -4,11 +4,31 @@
   full_name: The 30th International Conference on Medical Image Computing and Computer Assisted Intervention
   link: "https://conferences.miccai.org/2027/"
   deadlines:
+    - type: abstract
+      label: Abstract Submission
+      date: "2027-02-11 23:59:00"
+      timezone: America/Los_Angeles
     - type: submission
       label: Paper Submission
-      date: TBD
-      timezone: UTC-12
-  timezone: UTC-12
+      date: "2027-02-25 23:59:00"
+      timezone: America/Los_Angeles
+    - type: review_released
+      label: Review Released to Author
+      date: "2027-05-06 23:59:00"
+      timezone: America/Los_Angeles
+    - type: rebuttal_start
+      label: Rebuttal Period Start
+      date: "2027-05-07 00:00:00"
+      timezone: America/Los_Angeles
+    - type: rebuttal_end
+      label: Rebuttal Period End
+      date: "2027-05-13 23:59:00"
+      timezone: America/Los_Angeles
+    - type: final_decision
+      label: Author Notification
+      date: "2027-06-11 23:59:00"
+      timezone: America/Los_Angeles
+  timezone: America/Los_Angeles
   city: Auckland
   country: New Zealand
   venue: New Zealand International Convention Centre
