@@ -6,11 +6,11 @@
   deadlines:
     - type: abstract
       label: "Abstract Submission"
-      date: TBD
+      date: "2027-04-01 23:59:00"
       timezone: UTC-12
     - type: submission
       label: "Full Paper Submission"
-      date: TBD
+      date: "2027-04-08 23:59:00"
       timezone: UTC-12
     - type: rebuttal_start
       label: "Reviews Released"
@@ -18,7 +18,7 @@
       timezone: UTC-12
     - type: final_decision
       label: "Notification"
-      date: TBD
+      date: "2027-06-10 23:59:00"
       timezone: UTC-12
   timezone: UTC-12
   city: "Guangzhou"
@@ -39,4 +39,4 @@
     rank_name: B
     rank_source: ICORE2026
     rank_source_url: "https://portal.core.edu.au/conf-ranks/2349/"
-  note: "<b>Platform:</b> PCS. <b>Preprints:</b> Submissions must be original and not under review elsewhere; authors must follow ACM publication policies. <b>Presentation:</b> In-person at HKUST(GZ) in Guangzhou, China (at least one author must register and present). <b>Proceedings:</b> ACM Digital Library."
+  note: "<b>Platform:</b> PCS. <b>Preprints:</b> Submissions must be original, unpublished, and not under review elsewhere; authors must follow ACM publication policies (including plagiarism, authorship, and generative AI use). <b>Presentation:</b> In-person at HKUST(GZ) in Guangzhou, China (at least one author must register and present). <b>Proceedings:</b> ACM Digital Library (Open Access; ACM 2027 APCs of US$500 member / US$750 non-member / US$250 LMIC apply unless covered by ACM Open or SIGCHI Financial Hardship Waiver)."

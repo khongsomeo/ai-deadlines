@@ -1,4 +1,56 @@
 - title: CoNEXT
+  year: 2027
+  id: conext27
+  full_name: ACM International Conference on emerging Networking EXperiments and Technologies
+  link: "https://conferences.sigcomm.org/co-next/2027/"
+  deadlines:
+    - type: abstract
+      label: (December Cycle) Paper Registration
+      date: "2026-11-27 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (December Cycle) Paper Submission
+      date: "2026-12-04 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: (December Cycle) Notification of Acceptance
+      date: "2027-03-31 23:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: (June Cycle) Paper Registration
+      date: "2027-05-28 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (June Cycle) Paper Submission
+      date: "2027-06-04 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: (June Cycle) Notification of Acceptance
+      date: "2027-09-10 23:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Rio de Janeiro
+  country: Brazil
+  venue: TBD
+  format: in-person
+  date: December 6-9, 2027
+  start: 2027-12-06
+  end: 2027-12-09
+  tags:
+    - machine-learning
+    - security-and-privacy
+    - multimedia
+  rankings:
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/24/
+  note: >
+    Review: Double-anonymous peer review with early reject notifications and a one-shot major revision option (Dec cycle revision due May 28, 2027, decision Jun 21, 2027; Jun cycle revision due Nov 12, 2027, decision Dec 14, 2027); 12-month resubmission ban for rejected papers; mandatory ethics statement, .bbl bibliography source, and body-text disclosure for AI tools used in research/artifacts.
+    Length: Single-column 10pt ACM acmsmall template; long papers max 16 pages (+4 pages appendices, unlimited references), short papers max 10 pages (+2 pages appendices, unlimited references).
+    Platform: HotCRP (December cycle: https://conext27-winter.hotcrp.com/; June cycle: https://conext27-june.hotcrp.com/).
+    Preprints: Permitted on non-peer-reviewed repositories, but avoid advertising on mailing lists or social media.
+    Proceedings: Published in Proceedings of the ACM on Networking (PACMNET), Open Access.
+- title: CoNEXT
   year: 2026
   id: conext26
   full_name: ACM International Conference on emerging Networking EXperiments and Technologies

@@ -1,4 +1,38 @@
 - title: SRDS
+  year: 2027
+  id: srds27
+  full_name: International Symposium on Reliable Distributed Systems
+  link: https://srds-conference.org/
+  deadlines:
+  - type: abstract
+    label: Abstract Submission
+    date: TBD
+    timezone: UTC-12
+  - type: submission
+    label: Full Paper Submission
+    date: TBD
+    timezone: UTC-12
+  - type: final_decision
+    label: Notification to Authors
+    date: TBD
+    timezone: UTC-12
+  timezone: UTC-12
+  city: Neuchâtel
+  country: Switzerland
+  venue: Université de Neuchâtel
+  format: in-person
+  date: September 13-17, 2027
+  start: 2027-09-13
+  end: 2027-09-17
+  tags:
+  - security-and-privacy
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1792/
+  note: <b>Review:</b> Double-blind. <b>Length:</b> Max 10 pages plus references.
+    <b>Platform:</b> EasyChair. <b>Proceedings:</b> IEEE Computer Society.
+- title: SRDS
   year: 2026
   id: srds26
   full_name: International Symposium on Reliable Distributed Systems

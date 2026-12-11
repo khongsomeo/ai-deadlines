@@ -6,15 +6,15 @@
   deadlines:
     - type: abstract
       label: Abstract Submission
-      date: "TBD"
+      date: "2027-03-05 23:59:00"
       timezone: UTC-12
     - type: submission
-      label: Paper Submission
-      date: "TBD"
+      label: Paper Submission (OpenReview)
+      date: "2027-03-12 23:59:00"
       timezone: UTC-12
     - type: final_decision
       label: Author Notification
-      date: "TBD"
+      date: "2027-05-26 07:59:00"
       timezone: UTC-12
   timezone: UTC-12
   city: Eindhoven
@@ -31,6 +31,7 @@
       rank_name: A
       rank_source: ICORE2026
       rank_source_url: https://portal.core.edu.au/conf-ranks/491/
+  note: "<b>Review:</b> Double-blind (reciprocal reviewing required: at least one qualified PhD/final-year PhD author with >=2 A/A* ML/DM papers must commit to reviewing). <b>Length:</b> Max 16 pages including references (Springer LNCS LaTeX format); optional separate supplementary zip up to 10 MB. <b>Platform:</b> OpenReview (opens Feb 1, 2027). <b>Preprints:</b> Non-anonymous online preprints (e.g., arXiv) and non-archival workshops allowed if not cited in the anonymized submission; no dual submission during review. <b>Presentation:</b> In-person in Eindhoven, Netherlands (poster session required; selected papers invited for oral presentation). <b>Proceedings:</b> Springer LNCS; selected promising papers may be invited to Findings of ECMLPKDD."
 
 - title: ECML-PKDD
   year: 2026

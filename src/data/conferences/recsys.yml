@@ -6,23 +6,23 @@
   deadlines:
     - type: abstract
       label: Paper Abstracts Due
-      date: "TBD"
+      date: "2027-04-01 23:59:00"
       timezone: UTC-12
     - type: submission
       label: Paper Submission
-      date: "TBD"
+      date: "2027-04-08 23:59:00"
       timezone: UTC-12
     - type: rebuttal_start
-      label: Author Rebuttal Period Start
-      date: "TBD"
+      label: Author Clarification Period Start
+      date: "2027-05-13 07:59:00"
       timezone: UTC-12
     - type: rebuttal_end
-      label: Author Rebuttal Period End
-      date: "TBD"
+      label: Author Clarification Period End
+      date: "2027-05-20 23:59:00"
       timezone: UTC-12
     - type: final_decision
       label: Paper Notification
-      date: "TBD"
+      date: "2027-06-24 07:59:00"
       timezone: UTC-12
   timezone: UTC-12
   city: Honolulu, HI
@@ -41,7 +41,7 @@
       rank_name: A
       rank_source: ICORE2026
       rank_source_url: https://portal.core.edu.au/conf-ranks/28/
-  note: "<b>Review:</b> Double-blind. <b>Length:</b> Long papers max 8 pages, short papers max 4 pages plus references. <b>Platform:</b> EasyChair. <b>Preprints:</b> Anonymous arXiv preprints permitted anytime; non-anonymized preprints prohibited during active review. <b>Presentation:</b> In-person in Honolulu, HI. <b>Proceedings:</b> ACM Digital Library."
+  note: "<b>Review:</b> Double-blind (mutually anonymous), with a 500-character anonymous author clarification period and reciprocal reviewing requirement. <b>Length:</b> Long papers max 8 pages, short papers max 4 pages excluding references (ACM two-column sigconf template; appendices count toward page limit). <b>Platform:</b> EasyChair. <b>Preprints:</b> Preprints (e.g., arXiv) permitted before or during review; any overlapping non-anonymized preprint posted before the abstract deadline must be disclosed in EasyChair with a sufficiently different title and abstract. <b>Presentation:</b> In-person in Honolulu, Oʻahu, HI (oral or poster; recorded video presentation also required). <b>Proceedings:</b> ACM Digital Library (100% Open Access via ACM Open or subsidized 2027 APCs)."
 
 - title: RecSys
   year: 2026

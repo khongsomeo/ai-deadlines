@@ -1,4 +1,48 @@
 - title: SIGGRAPH Asia
+  year: 2027
+  id: siggrapha27
+  full_name: 20th ACM SIGGRAPH Asia
+  link: "https://asia.siggraph.org/2026/about-the-event/siggraph-asia-2027/"
+  deadlines:
+    - type: abstract
+      label: Technical Papers Abstract Submission
+      date: "TBD"
+      timezone: UTC-12
+    - type: submission
+      label: Technical Papers Submission
+      date: "TBD"
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: Technical Papers Rebuttal Start
+      date: "TBD"
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: Technical Papers Rebuttal End
+      date: "TBD"
+      timezone: UTC-12
+    - type: final_decision
+      label: Technical Papers Notification
+      date: "TBD"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: "Tokyo"
+  country: Japan
+  venue: "Tokyo International Forum"
+  format: in-person
+  date: "30 November - 3 December 2027"
+  start: 2027-11-30
+  end: 2027-12-03
+  tags:
+    - human-computer-interaction
+    - robotics
+    - machine-learning
+    - computer-vision
+    - multimedia
+  rankings:
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/957/
+- title: SIGGRAPH Asia
   year: 2026
   id: siggrapha26
   full_name: 19th ACM SIGGRAPH Asia

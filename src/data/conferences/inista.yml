@@ -1,4 +1,38 @@
 - title: INISTA
+  year: 2027
+  id: inista27
+  full_name: The 21st International Conference on Innovations in Intelligent Systems and Applications
+  link: "https://conferences.sigappfr.org/inista2027/"
+  deadlines:
+    - type: submission
+      date: "2027-06-25 23:59:00"
+      label: "Paper Submission"
+      timezone: UTC-12
+    - type: final_decision
+      date: "2027-07-15 23:59:00"
+      label: "Author Notification"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: TBD
+  country: TBD
+  venue: TBD
+  format: in-person
+  date: August 23-25, 2027
+  start: 2027-08-23
+  end: 2027-08-25
+  tags:
+    - machine-learning
+    - data-mining
+    - natural-language-processing
+    - speech-processing
+    - human-computer-interaction
+    - robotics
+  rankings:
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1391/
+  note: "Length: max 6 pages (including references and graphs), IEEE template, English. Platform: EasyChair. Proceedings: IEEE Xplore, indexed in Web of Science Core Collection."
+- title: INISTA
   year: 2026
   id: inista26
   full_name: The 2026 International Conference on Innovations in Intelligent Systems and Applications

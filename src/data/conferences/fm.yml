@@ -6,15 +6,15 @@
   deadlines:
     - type: abstract
       label: "Abstract Submission"
-      date: TBD
+      date: "2027-04-08 23:59:00"
       timezone: UTC-12
     - type: submission
       label: "Paper Submission"
-      date: TBD
+      date: "2027-04-15 23:59:00"
       timezone: UTC-12
     - type: final_decision
       label: "Author Notification"
-      date: TBD
+      date: "2027-07-01 23:59:00"
       timezone: UTC-12
   timezone: UTC-12
   city: "Athens"
@@ -33,4 +33,4 @@
     rank_name: B
     rank_source: ICORE2026
     rank_source_url: "https://portal.core.edu.au/conf-ranks/540/"
-  note: "<b>Presentation:</b> In-person in Athens, Greece."
+  note: "<b>Review:</b> Double-blind for Regular Papers and work-in-progress Short Papers; single-blind for Long Tool Papers, Case Study Papers, and tool demonstration Short Papers. <b>Length:</b> Regular, Long Tool, and Case Study papers max 15 pages; Short papers max 6 pages (Springer LNCS format, excluding references and appendices). <b>Platform:</b> EasyChair. <b>Preprints:</b> Original work not published or submitted elsewhere; arXiv preprints allowed without mentioning FM 2027 (different title recommended for double-anonymous review); generative AI usage must be declared. <b>Presentation:</b> In-person in Athens, Greece. <b>Proceedings:</b> Springer LNCS (gold open access); extended versions of selected papers invited to ACM Formal Aspects of Computing Journal."

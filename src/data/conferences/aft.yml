@@ -1,4 +1,34 @@
 - title: AFT
+  year: 2027
+  id: aft27
+  full_name: The 9th International Conference on Advances in Financial Technologies
+  link: "https://aft.ifca.ai/aft27/index.html"
+  deadlines:
+    - type: abstract
+      label: Abstract submission
+      date: "TBD"
+    - type: submission
+      label: Paper submission
+      date: "TBD"
+    - type: final_decision
+      label: Notification of acceptance
+      date: "TBD"
+  timezone: UTC-12
+  city: TBD
+  country: TBD
+  venue: TBD
+  format: in-person
+  date: "TBD"
+  start: TBD
+  end: TBD
+  tags:
+    - cryptography
+    - security-and-privacy
+  rankings:
+    - rank: B
+      source: ICORE2026
+      link: "https://portal.core.edu.au/conf-ranks/2330/"
+- title: AFT
   year: 2026
   id: aft26
   full_name: The 8th International Conference on Advances in Financial Technologies

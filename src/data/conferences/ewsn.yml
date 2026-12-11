@@ -12,6 +12,10 @@
       label: "(Extended) (Winter) Abstract Registration"
       date: "2026-12-10 23:59:00"
       timezone: UTC-12
+    - type: abstract
+      label: "(Extended - Round 2) (Winter) Abstract Registration"
+      date: "2026-12-17 23:59:00"
+      timezone: UTC-12
     - type: submission
       label: "(Winter) Paper Submission"
       date: "2026-12-10 23:59:00"

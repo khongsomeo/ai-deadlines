@@ -4,16 +4,20 @@
   full_name: The Fourteenth International Conference on Knowledge Capture
   link: "https://www.k-cap.org/2027/"
   deadlines:
-    - type: abstract
-      label: "Abstract Submission"
-      date: "TBD"
+    - type: submission
+      label: "(Round 1) Paper Submission"
+      date: "2027-03-12 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "(Round 1) Author Notification"
+      date: "2027-04-23 07:59:00"
       timezone: UTC-12
     - type: submission
-      label: "Paper Submission"
+      label: "(Round 2) Paper Submission"
       date: "TBD"
       timezone: UTC-12
     - type: final_decision
-      label: "Author Notification"
+      label: "(Round 2) Author Notification"
       date: "TBD"
       timezone: UTC-12
   timezone: UTC-12

@@ -8,18 +8,27 @@
       label: Paper Submission (ARR)
       date: "2027-01-04 23:59:00"
       timezone: UTC-12
+    - type: rebuttal_start
+      label: Author Response Period Start (ARR)
+      date: "2027-02-14 07:59:00"
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: Author Response Period End (ARR)
+      date: "2027-02-18 23:59:00"
+      timezone: UTC-12
     - type: review_release
       label: Reviews Released (ARR)
-      date: "TBD"
+      date: "2027-03-09 23:59:00"
       timezone: UTC-12
     - type: commitment
       label: Commitment Deadline
-      date: "TBD"
+      date: "2027-03-15 23:59:00"
       timezone: UTC-12
     - type: final_decision
       label: Final Decision
-      date: "TBD"
+      date: "2027-05-07 23:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Kyoto
   country: Japan
   venue: Kyoto International Conference Center
@@ -35,7 +44,7 @@
       rank_name: A*
       rank_source: ICORE2026
       rank_source_url: https://portal.core.edu.au/conf-ranks/196/
-  note: "<b>January 2027 ACL Rolling Review</b>"
+  note: "<b>Review:</b> Double-blind (two-way anonymized) via January 2027 ACL Rolling Review (ARR); sustainable reviewing policy requires a qualified service contributor per paper (caps: 20 submissions/author, 5 first-author). <b>Length:</b> Long papers max 8 pages, short papers max 4 pages (+1 page for camera-ready; references/limitations/ethics excluded). <b>Platform:</b> OpenReview (via ARR submission and ACL 2027 commitment). <b>Preprints:</b> Dual submissions prohibited; follows ARR anonymity/preprint policies with optional public anonymized preprint on ARR. <b>Presentation:</b> Hybrid (in-person and virtual presentation options; at least one author must register and present). <b>Proceedings:</b> ACL Anthology (Main Conference and Findings of ACL)."
 
 - title: ACL
   year: 2026

@@ -1,4 +1,58 @@
 - title: VIS
+  year: 2027
+  id: vis27
+  full_name: "IEEE VIS: Visualization & Visual Analytics"
+  link: "https://ieeevis.org/year/2027/welcome/"
+  timezone: UTC-12
+  city: "Chicago, IL"
+  country: "United States"
+  venue: "TBD"
+  format: in-person
+  date: "November 7-12, 2027"
+  start: 2027-11-07
+  end: 2027-11-12
+  note: "<b>Review:</b> Double-blind (strongly recommended) or single-blind in first cycle (second-round revision is single-blind only); two-cycle review process; author list must be final by the abstract deadline. <b>Length:</b> Full papers max 9 pages of content + up to 2 pages for references/acknowledgements/supplemental links; short papers max 4 pages + up to 1 page of references. <b>Platform:</b> Precision Conference System (PCS). <b>Preprints:</b> arXiv preprints allowed anytime; concurrent submissions strictly forbidden. <b>Presentation:</b> In-person in Chicago, IL. <b>Proceedings:</b> Accepted full papers appear in a special issue of IEEE TVCG (IEEE Xplore); short papers in IEEE Xplore."
+  tags:
+    - human-computer-interaction
+    - machine-learning
+  rankings:
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/759/"
+  deadlines:
+    - type: abstract
+      label: "Abstract Submission (MANDATORY)"
+      date: "2027-03-21 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission"
+      date: "2027-03-31 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Supplementary Materials Submission"
+      date: "2027-04-07 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Short Papers Submission"
+      date: "2027-04-30 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Notification of Results of First Review Cycle"
+      date: "2027-06-06 07:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Short Papers Notification"
+      date: "2027-06-17 07:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission for Second Review Cycle"
+      date: "2027-07-01 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Final Notification"
+      date: "2027-07-15 07:59:00"
+      timezone: UTC-12
+- title: VIS
   year: 2026
   id: vis26
   full_name: "IEEE VIS: Visualization & Visual Analytics"

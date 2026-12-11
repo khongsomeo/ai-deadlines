@@ -1,4 +1,27 @@
 - title: UAI
+  year: 2027
+  id: uai27
+  full_name: Conference on Uncertainty in Artificial Intelligence
+  link: "https://www.auai.org/uai2027/"
+  deadlines:
+    - type: submission
+      label: Paper submission
+      date: "TBD"
+  timezone: UTC-12
+  city: Toronto
+  country: Canada
+  venue: TBD
+  format: hybrid
+  date: "August 16-20, 2027"
+  start: 2027-08-16
+  end: 2027-08-20
+  tags:
+    - machine-learning
+  rankings:
+    - rank: A
+      source: ICORE2026
+      link: "https://portal.core.edu.au/conf-ranks/346/"
+- title: UAI
   year: 2026
   id: uai26
   full_name: Conference on Uncertainty in Artificial Intelligence

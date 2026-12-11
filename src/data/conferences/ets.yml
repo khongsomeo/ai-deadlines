@@ -8,13 +8,25 @@
       label: "Abstract Deadline"
       date: "2026-12-08 23:59:00"
       timezone: UTC-12
+    - type: abstract
+      label: "(Extended) Abstract Deadline"
+      date: "2026-12-15 23:59:00"
+      timezone: UTC-12
     - type: submission
       label: "Final PDF Submission Deadline"
       date: "2026-12-15 23:59:00"
       timezone: UTC-12
     - type: submission
+      label: "(Extended) Final PDF Submission Deadline"
+      date: "2026-12-22 23:59:00"
+      timezone: UTC-12
+    - type: submission
       label: "(Industrial Track) Industrial Paper Submission"
       date: "2026-12-15 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "(Extended) (Industrial Track) Industrial Paper Submission"
+      date: "2026-12-22 23:59:00"
       timezone: UTC-12
     - type: final_decision
       label: "Authors Notification"
