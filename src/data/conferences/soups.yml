@@ -6,27 +6,27 @@
   deadlines:
     - type: abstract
       label: Mandatory Paper Registration
-      date: "2027-02-18 23:59:59"
+      date: "2027-02-18 23:59:00"
       timezone: UTC-12
     - type: submission
       label: Paper Submission
-      date: "2027-02-25 23:59:59"
+      date: "2027-02-25 23:59:00"
       timezone: UTC-12
     - type: final_decision
       label: Early Rejection Notification
-      date: "2027-03-30 23:59:59"
+      date: "2027-03-30 23:59:00"
       timezone: UTC-12
     - type: rebuttal_start
       label: Author Response Period Start
-      date: "2027-04-16 23:59:59"
+      date: "2027-04-16 23:59:00"
       timezone: UTC-12
     - type: rebuttal_end
       label: Author Response Period End
-      date: "2027-04-23 23:59:59"
+      date: "2027-04-23 23:59:00"
       timezone: UTC-12
     - type: final_decision
       label: Paper Notification
-      date: "2027-05-11 23:59:59"
+      date: "2027-05-11 23:59:00"
       timezone: UTC-12
   timezone: UTC-12
   city: Denver, CO

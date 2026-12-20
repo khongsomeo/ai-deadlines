@@ -6,15 +6,15 @@
   deadlines:
     - type: abstract
       label: Abstract Submission
-      date: "2027-03-28 23:59:59"
+      date: "2027-03-28 23:59:00"
       timezone: UTC-12
     - type: submission
       label: Paper Submission
-      date: "2027-04-01 23:59:59"
+      date: "2027-04-01 23:59:00"
       timezone: UTC-12
     - type: final_decision
       label: Author Notification
-      date: "2027-05-12 23:59:59"
+      date: "2027-05-12 23:59:00"
       timezone: UTC-12
   timezone: UTC-12
   place: Erlangen, Germany

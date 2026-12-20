@@ -68,7 +68,7 @@
   date: October 11-15, 2027
   start: 2027-10-11
   end: 2027-10-15
-  note: "Dates from official Draft CFP for community feedback (finalized CFP pending). 3-day grace period for online artifact upload (anonymous URL must still be in paper/HotCRP by full paper deadline). 7-paper submission cap per author per cycle."
+  note: "<b>Note:</b> Dates from official Draft CFP for community feedback (finalized CFP pending). 3-day grace period for online artifact upload (anonymous URL must still be in paper/HotCRP by full paper deadline). 7-paper submission cap per author per cycle."
   tags:
       - cryptography
       - security-and-privacy

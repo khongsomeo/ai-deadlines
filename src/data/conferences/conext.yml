@@ -44,12 +44,8 @@
     rank_name: A
     rank_source: ICORE2026
     rank_source_url: https://portal.core.edu.au/conf-ranks/24/
-  note: >
-    Review: Double-anonymous peer review with early reject notifications and a one-shot major revision option (Dec cycle revision due May 28, 2027, decision Jun 21, 2027; Jun cycle revision due Nov 12, 2027, decision Dec 14, 2027); 12-month resubmission ban for rejected papers; mandatory ethics statement, .bbl bibliography source, and body-text disclosure for AI tools used in research/artifacts.
-    Length: Single-column 10pt ACM acmsmall template; long papers max 16 pages (+4 pages appendices, unlimited references), short papers max 10 pages (+2 pages appendices, unlimited references).
-    Platform: HotCRP (December cycle: https://conext27-winter.hotcrp.com/; June cycle: https://conext27-june.hotcrp.com/).
-    Preprints: Permitted on non-peer-reviewed repositories, but avoid advertising on mailing lists or social media.
-    Proceedings: Published in Proceedings of the ACM on Networking (PACMNET), Open Access.
+  note: "<b>Review:</b> Double-anonymous peer review with early reject notifications and a one-shot major revision option (Dec cycle revision due May 28, 2027, decision Jun 21, 2027; Jun cycle revision due Nov 12, 2027, decision Dec 14, 2027); 12-month resubmission ban for rejected papers; mandatory ethics statement, .bbl bibliography source, and body-text disclosure for AI tools used in research/artifacts. <b>Length:</b> Single-column 10pt ACM acmsmall template; long papers max 16 pages (+4 pages appendices, unlimited references), short papers max 10 pages (+2 pages appendices, unlimited references). <b>Platform:</b> HotCRP (December cycle: https://conext27-winter.hotcrp.com/; June cycle: https://conext27-june.hotcrp.com/). <b>Preprints:</b> Permitted on non-peer-reviewed repositories, but avoid advertising on mailing lists or social media. <b>Proceedings:</b> Published in Proceedings of the ACM on Networking (PACMNET), Open Access."
+
 - title: CoNEXT
   year: 2026
   id: conext26

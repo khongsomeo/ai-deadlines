@@ -7,12 +7,15 @@
     - type: abstract
       label: Abstract submission
       date: "TBD"
+      timezone: UTC-12
     - type: submission
       label: Paper submission
       date: "TBD"
+      timezone: UTC-12
     - type: final_decision
       label: Notification of acceptance
       date: "TBD"
+      timezone: UTC-12
   timezone: UTC-12
   city: TBD
   country: TBD
@@ -25,9 +28,10 @@
     - cryptography
     - security-and-privacy
   rankings:
-    - rank: B
-      source: ICORE2026
-      link: "https://portal.core.edu.au/conf-ranks/2330/"
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/2330/"
+
 - title: AFT
   year: 2026
   id: aft26

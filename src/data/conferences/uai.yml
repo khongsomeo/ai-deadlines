@@ -32,9 +32,10 @@
   tags:
     - machine-learning
   rankings:
-    - rank: A
-      source: ICORE2026
-      link: "https://portal.core.edu.au/conf-ranks/346/"
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: "https://portal.core.edu.au/conf-ranks/346/"
+
 - title: UAI
   year: 2026
   id: uai26

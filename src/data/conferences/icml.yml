@@ -46,21 +46,26 @@
   full_name: 43rd International Conference on Machine Learning
   link: "https://icml.cc/Conferences/2026"
   deadlines:
-    - type: abstract_submission
+    - type: abstract
       label: "Abstract Submission"
       date: "2026-01-23 23:59:00"
+      timezone: UTC-12
     - type: submission
       label: "Paper Submission"
       date: "2026-01-28 23:59:00"
+      timezone: UTC-12
     - type: rebuttal_start
       label: Reviewer-Author discussion start
       date: "2026-03-24 07:59:00"
+      timezone: UTC-12
     - type: rebuttal_end
       label: Reviewer-Author discussion end
       date: "2026-04-07 23:59:00"
+      timezone: UTC-12
     - type: final_decision
       label: "Author Notification"
       date: "2026-04-30 07:59:00"
+      timezone: UTC-12
   timezone: UTC-12
   city: Seoul
   country: South Korea
