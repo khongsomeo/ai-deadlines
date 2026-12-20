@@ -10,11 +10,11 @@
       timezone: UTC-12
     - type: submission
       date: "2026-10-15 23:59:00"
-      label: (Full & Perspective Paper) Submission 
+      label: (Full & Perspective Paper) Submission
       timezone: UTC-12
     - type: submission
       date: "2026-10-29 23:59:00"
-      label: (Short Paper) Submission 
+      label: (Short Paper) Submission
       timezone: UTC-12
     - type: final_decision
       label: Author Notification
@@ -29,14 +29,14 @@
   start: 2027-03-07
   end: 2027-03-11
   tags:
-      - human-computer-interaction
-      - information-retrieval
-      - natural-language-processing
-      - machine-learning
-      - security-and-privacy
-      - multimedia
+    - human-computer-interaction
+    - information-retrieval
+    - natural-language-processing
+    - machine-learning
+    - security-and-privacy
+    - multimedia
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/2335/
-  note: "Paper length: <= 4 (short) and <= 10 (full)"
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2335/
+  note: "<b>Length:</b> Max 4 pages (short) and 10 pages (full)."

@@ -21,17 +21,17 @@
   start: 2026-06-17
   end: 2026-06-19
   tags:
-      - natural-language-processing
-      - information-retrieval
-      - machine-learning
-      - multimedia
-      - security-and-privacy
-      - human-computer-interaction
-      - data-mining
+    - natural-language-processing
+    - information-retrieval
+    - machine-learning
+    - multimedia
+    - security-and-privacy
+    - human-computer-interaction
+    - data-mining
   rankings:
-      rank_name: C
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/144/
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/144/
 
 - title: NLDB
   year: 2025
@@ -39,14 +39,14 @@
   full_name: International Conference on Natural Language & Information Systems
   link: "https://www.jaist.ac.jp/event/nldb2025/about.html"
   deadlines:
-  - type: submission
-    label: Paper Submission
-    date: "2025-03-16 23:59:00"
-    timezone: UTC-12
-  - type: final_decision
-    label: Final Decision
-    date: "2025-04-25 07:59:59"
-    timezone: UTC-12
+    - type: submission
+      label: Paper Submission
+      date: "2025-03-16 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Final Decision
+      date: "2025-04-25 07:59:00"
+      timezone: UTC-12
   timezone: UTC-12
   city: Kanazawa
   country: Japan
@@ -56,16 +56,15 @@
   start: 2025-07-04
   end: 2025-07-06
   tags:
-      - natural-language-processing
-      - machine-learning
-      - multimedia
-      - security-and-privacy
-      - human-computer-interaction
-      - data-mining
-      - information-retrieval
-      - robotics
+    - natural-language-processing
+    - machine-learning
+    - multimedia
+    - security-and-privacy
+    - human-computer-interaction
+    - data-mining
+    - information-retrieval
+    - robotics
   rankings:
-      rank_name: C
-      rank_source: CORE2023
-      rank_source_url: https://portal.core.edu.au/conf-ranks/144/
-
+    rank_name: C
+    rank_source: CORE2023
+    rank_source_url: https://portal.core.edu.au/conf-ranks/144/

@@ -29,13 +29,13 @@
   start: 2027-10-27
   end: 2027-10-29
   tags:
-      - natural-language-processing
-      - machine-learning
-      - data-mining
+    - natural-language-processing
+    - machine-learning
+    - data-mining
   rankings:
-      rank_name: C
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1111/
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1111/
 
 - title: KEOD
   year: 2026
@@ -53,7 +53,7 @@
       timezone: UTC-12
     - type: final_decision
       label: Author Notification
-      date: "2026-07-17 07:59:59"
+      date: "2026-07-17 07:59:00"
       timezone: UTC-12
   timezone: UTC-12
   city: Angers
@@ -64,10 +64,10 @@
   start: 2026-10-28
   end: 2026-10-30
   tags:
-      - natural-language-processing
-      - machine-learning
-      - data-mining
+    - natural-language-processing
+    - machine-learning
+    - data-mining
   rankings:
-      rank_name: C
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1111/
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1111/

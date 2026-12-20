@@ -21,14 +21,14 @@
   start: 2027-06-27
   end: 2027-07-02
   tags:
-      - information-theory
-      - machine-learning
-      - quantum-computing
+    - information-theory
+    - machine-learning
+    - quantum-computing
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/699/
-  note: "Submitted manuscripts must not exceed 5 pages, plus an optional 6th page containing references and acknowledgments only."
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/699/
+  note: "<b>Length:</b> Max 5 pages plus an optional 6th page containing references and acknowledgments only."
 
 - title: ISIT
   year: 2026
@@ -46,17 +46,17 @@
       timezone: UTC-12
   timezone: UTC-12
   city: Guangzhou
-  country: PR China
+  country: China
   venue: Guangzhou Yuexiu International Congress Center (GYICC).
   format: in-person
   date: June 28 - July 03, 2026
   start: 2026-06-28
   end: 2026-07-03
   tags:
-      - information-theory
-      - machine-learning
+    - information-theory
+    - machine-learning
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/699/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/699/
   note: "Submitted manuscripts must not exceed 5 pages, plus an optional 6th page containing references and acknowledgments only."

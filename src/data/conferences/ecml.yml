@@ -25,12 +25,12 @@
   start: 2027-08-30
   end: 2027-09-03
   tags:
-      - machine-learning
-      - data-mining
+    - machine-learning
+    - data-mining
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/491/
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/491/
   note: "<b>Review:</b> Double-blind (reciprocal reviewing required: at least one qualified PhD/final-year PhD author with >=2 A/A* ML/DM papers must commit to reviewing). <b>Length:</b> Max 16 pages including references (Springer LNCS LaTeX format); optional separate supplementary zip up to 10 MB. <b>Platform:</b> OpenReview (opens Feb 1, 2027). <b>Preprints:</b> Non-anonymous online preprints (e.g., arXiv) and non-archival workshops allowed if not cited in the anonymized submission; no dual submission during review. <b>Presentation:</b> In-person in Eindhoven, Netherlands (poster session required; selected papers invited for oral presentation). <b>Proceedings:</b> Springer LNCS; selected promising papers may be invited to Findings of ECMLPKDD."
 
 - title: ECML-PKDD
@@ -60,9 +60,9 @@
   start: 2026-09-07
   end: 2026-09-11
   tags:
-      - machine-learning
-      - data-mining
+    - machine-learning
+    - data-mining
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/491/
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/491/

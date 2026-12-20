@@ -33,16 +33,16 @@
   start: 2027-04-26
   end: 2027-04-30
   tags:
-      - machine-learning
-      - natural-language-processing
-      - speech-processing
-      - computer-vision
-      - robotics
+    - machine-learning
+    - natural-language-processing
+    - speech-processing
+    - computer-vision
+    - robotics
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/2273/
-  note: "OpenReview submission; Rebuttal period start at the same time reviews released."
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2273/
+  note: "<b>Review:</b> Rebuttal period starts at the same time reviews are released. <b>Platform:</b> OpenReview."
 
 - title: ICLR
   year: 2026
@@ -60,7 +60,7 @@
       timezone: UTC-12
     - type: rebuttal_start
       label: Rebuttal Start
-      date: "2025-11-11 07:59:59"
+      date: "2025-11-11 07:59:00"
       timezone: UTC-12
     - type: rebuttal_end
       label: Rebuttal End
@@ -68,7 +68,7 @@
       timezone: UTC-12
     - type: final_decision
       label: Author Notification
-      date: "2026-01-22 07:59:59"
+      date: "2026-01-22 07:59:00"
       timezone: UTC-12
   timezone: UTC-12
   city: Rio de Janeiro
@@ -79,13 +79,13 @@
   start: 2026-04-23
   end: 2026-04-27
   tags:
-      - machine-learning
-      - natural-language-processing
-      - speech-processing
-      - computer-vision
-      - robotics
+    - machine-learning
+    - natural-language-processing
+    - speech-processing
+    - computer-vision
+    - robotics
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/2273/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2273/
   note: "OpenReview submission; Rebuttal period start at the same time reviews released."

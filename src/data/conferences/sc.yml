@@ -29,7 +29,7 @@
   country: "United States"
   venue: "Colorado Convention Center"
   format: in-person
-  date: "November 14–19, 2027"
+  date: "November 14-19, 2027"
   start: 2027-11-14
   end: 2027-11-19
   tags:
@@ -74,7 +74,7 @@
   country: "United States"
   venue: "McCormick Place Convention Center"
   format: in-person
-  date: "November 15–20, 2026"
+  date: "November 15-20, 2026"
   start: 2026-11-15
   end: 2026-11-20
   tags:

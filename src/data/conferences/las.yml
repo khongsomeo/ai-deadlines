@@ -21,17 +21,17 @@
   country: Australia
   venue: Adelaide Convention Centre
   format: in-person
-  date: July 18–23, 2027
+  date: July 18-23, 2027
   start: 2027-07-18
   end: 2027-07-23
   tags:
-      - human-computer-interaction
-      - machine-learning
-      - data-mining
+    - human-computer-interaction
+    - machine-learning
+    - data-mining
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/2355/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2355/
 
 - title: L@S
   year: 2026
@@ -56,14 +56,14 @@
   country: South Korea
   venue: COEX Convention & Exhibition Center
   format: in-person
-  date: June 29 – July 3, 2026
+  date: June 29 - July 3, 2026
   start: 2026-06-29
   end: 2026-07-03
   tags:
-      - human-computer-interaction
-      - machine-learning
-      - data-mining
+    - human-computer-interaction
+    - machine-learning
+    - data-mining
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/2355/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2355/

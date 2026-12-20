@@ -18,24 +18,24 @@
       timezone: UTC-12
   timezone: UTC-12
   city: Utrecht
-  country: The Netherlands
+  country: Netherlands
   venue: Spoorwegmuseum (The Railway Museum), Utrecht, the Netherlands
   format: in-person
   date: October 17-21, 2026
   start: 2026-10-17
   end: 2026-10-21
   tags:
-      - natural-language-processing
-      - speech-processing
-      - machine-learning
-      - security-and-privacy
-      - human-computer-interaction
-      - multimedia
-      - robotics
+    - natural-language-processing
+    - speech-processing
+    - machine-learning
+    - security-and-privacy
+    - human-computer-interaction
+    - multimedia
+    - robotics
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1327/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1327/
   note: "Can submit in both <b>ACL Rolling Review</b> and <b>directly</b>; Hybrid format with allowance from organizer."
 
 - title: INLG
@@ -49,11 +49,11 @@
       label: "Paper Submission"
       timezone: UTC-12
     - type: commitment
-      date: "2025-08-07 23:59:59"
+      date: "2025-08-07 23:59:00"
       label: "Commitment Deadline"
       timezone: UTC-12
     - type: final_decision
-      date: "2025-08-21 07:59:59"
+      date: "2025-08-21 07:59:00"
       label: "Final Decision"
       timezone: UTC-12
   timezone: UTC-12
@@ -65,16 +65,15 @@
   start: 2025-10-29
   end: 2025-11-02
   tags:
-      - natural-language-processing
-      - speech-processing
-      - machine-learning
-      - security-and-privacy
-      - human-computer-interaction
-      - multimedia
-      - robotics
+    - natural-language-processing
+    - speech-processing
+    - machine-learning
+    - security-and-privacy
+    - human-computer-interaction
+    - multimedia
+    - robotics
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1327/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1327/
   note: "Can submit in both <b>ACL Rolling Review</b> and <b>directly</b>; Hybrid format with allowance from organizer."
-

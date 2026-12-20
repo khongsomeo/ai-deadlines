@@ -37,18 +37,18 @@
   start: 2027-10-03
   end: 2027-10-07
   tags:
-      - computer-vision
-      - machine-learning
-      - natural-language-processing
-      - human-computer-interaction
-      - multimedia
-      - robotics
-      - security-and-privacy
+    - computer-vision
+    - machine-learning
+    - natural-language-processing
+    - human-computer-interaction
+    - multimedia
+    - robotics
+    - security-and-privacy
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/638/
-  note: "OpenReview submission"
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/638/
+  note: "<b>Platform:</b> OpenReview."
 
 - title: ICCV
   year: 2025
@@ -66,11 +66,11 @@
       timezone: UTC-12
     - type: review_release
       label: Reviews Released
-      date: "2025-05-09 07:59:59"
+      date: "2025-05-09 07:59:00"
       timezone: UTC-12
     - type: rebuttal_start
       label: Rebuttal Period Starts
-      date: "2025-05-10 07:59:59"
+      date: "2025-05-10 07:59:00"
       timezone: UTC-12
     - type: rebuttal_end
       label: Rebuttal Period Ends
@@ -78,8 +78,9 @@
       timezone: UTC-12
     - type: final_decision
       label: Final Decision
-      date: "2025-06-26 07:59:59"
+      date: "2025-06-26 07:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Honolulu HI
   country: United States
   venue: Hawai'i Convention Center, Honolulu
@@ -88,15 +89,15 @@
   start: 2025-10-19
   end: 2025-10-23
   tags:
-      - computer-vision
-      - machine-learning
-      - natural-language-processing
-      - human-computer-interaction
-      - multimedia
-      - robotics
-      - security-and-privacy
+    - computer-vision
+    - machine-learning
+    - natural-language-processing
+    - human-computer-interaction
+    - multimedia
+    - robotics
+    - security-and-privacy
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/638/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/638/
   note: "OpenReview submission"

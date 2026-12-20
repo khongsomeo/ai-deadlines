@@ -10,7 +10,7 @@
       timezone: UTC-12
     - type: final_decision
       label: Author Notification
-      date: "2026-06-30 07:59:59"
+      date: "2026-06-30 07:59:00"
       timezone: UTC-12
   timezone: UTC-12
   city: Quy Nhon
@@ -21,9 +21,9 @@
   start: 2026-09-14
   end: 2026-09-17
   tags:
-      - data-mining
-      - natural-language-processing
+    - data-mining
+    - natural-language-processing
   rankings:
-      rank_name: Non-ranked
-      rank_source: Springer LNAI
-      rank_source_url: https://link.springer.com/conference/iukm
+    rank_name: Non-ranked
+    rank_source: Springer LNAI
+    rank_source_url: https://link.springer.com/conference/iukm

@@ -54,16 +54,16 @@
   end: 2027-08-05
   note: "<b>Review:</b> Double-blind (Research Track) / Single-blind (ADS, Datasets & Benchmarks, AI4Sciences). <b>Length:</b> Max 8 content pages + unlimited references/appendix at submission; accepted papers max 12 pages in proceedings (max 9 content pages + 3 references/appendix). <b>Platform:</b> OpenReview (complete profiles mandatory; max 5 submissions/cycle per author). <b>Preprints:</b> Non-archival preprints (arXiv/SSRN) permitted without citing them. <b>Presentation:</b> In-person at San Jose McEnery Convention Center (oral or poster). <b>Proceedings:</b> ACM Digital Library (Open Access via ACM Open or subsidized APC)."
   tags:
-      - machine-learning
-      - data-mining
-      - natural-language-processing
-      - security-and-privacy
-      - information-retrieval
-      - quantum-computing
+    - machine-learning
+    - data-mining
+    - natural-language-processing
+    - security-and-privacy
+    - information-retrieval
+    - quantum-computing
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/26/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/26/
 
 - title: KDD
   year: 2026
@@ -120,11 +120,10 @@
   start: 2026-08-09
   end: 2026-08-13
   tags:
-      - machine-learning
-      - natural-language-processing
-      - data-mining
+    - machine-learning
+    - natural-language-processing
+    - data-mining
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/26/
-
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/26/

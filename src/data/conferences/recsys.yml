@@ -33,14 +33,14 @@
   start: 2027-08-23
   end: 2027-08-27
   tags:
-      - information-retrieval
-      - machine-learning
-      - data-mining
-      - human-computer-interaction
+    - information-retrieval
+    - machine-learning
+    - data-mining
+    - human-computer-interaction
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/28/
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/28/
   note: "<b>Review:</b> Double-blind (mutually anonymous), with a 500-character anonymous author clarification period and reciprocal reviewing requirement. <b>Length:</b> Long papers max 8 pages, short papers max 4 pages excluding references (ACM two-column sigconf template; appendices count toward page limit). <b>Platform:</b> EasyChair. <b>Preprints:</b> Preprints (e.g., arXiv) permitted before or during review; any overlapping non-anonymized preprint posted before the abstract deadline must be disclosed in EasyChair with a sufficiently different title and abstract. <b>Presentation:</b> In-person in Honolulu, Oʻahu, HI (oral or poster; recorded video presentation also required). <b>Proceedings:</b> ACM Digital Library (100% Open Access via ACM Open or subsidized 2027 APCs)."
 
 - title: RecSys
@@ -78,12 +78,12 @@
   start: 2026-09-28
   end: 2026-10-02
   tags:
-      - information-retrieval
-      - machine-learning
-      - data-mining
-      - human-computer-interaction
+    - information-retrieval
+    - machine-learning
+    - data-mining
+    - human-computer-interaction
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/28/
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/28/
   note: "<b>Review:</b> Double-blind. <b>Length:</b> Long papers max 8 pages, short papers max 4 pages plus references. <b>Platform:</b> EasyChair. <b>Preprints:</b> Anonymous arXiv preprints permitted anytime; non-anonymized preprints prohibited during active review. <b>Presentation:</b> In-person in Minneapolis, MN. <b>Proceedings:</b> ACM Digital Library."

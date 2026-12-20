@@ -36,6 +36,9 @@
   date: "June 5-11, 2027"
   start: 2027-06-05
   end: 2027-06-11
+  tags:
+    - security-and-privacy
+    - machine-learning
   rankings:
     rank_name: A*
     rank_source: ICORE2026

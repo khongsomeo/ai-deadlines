@@ -25,9 +25,9 @@
   start: 2027-06-21
   end: 2027-06-25
   tags:
-      - data-mining
+    - data-mining
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/60/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/60/
   note: "<b>Review:</b> Lightweight double-blind. <b>Length:</b> Max 500 lines using LIPIcs class (socg-lipics-v2021) excluding front matter, references, and appendix; max 6 submissions per co-author. <b>Platform:</b> HotCRP. <b>Preprints:</b> arXiv/HAL preprints allowed; no simultaneous submissions to venues with published proceedings. <b>Presentation:</b> In-person or online (presenting author must be a CG Society member). <b>Proceedings:</b> LIPIcs (special issues in DCG, JoCG, JACM, and TheoretiCS)."

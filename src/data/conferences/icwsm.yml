@@ -30,7 +30,7 @@
       timezone: UTC-12
   timezone: UTC-12
   city: Edinburgh
-  country: Scotland, United Kingdom
+  country: United Kingdom
   venue: TBD
   format: in-person
   date: TBD
@@ -47,7 +47,7 @@
     rank_name: A
     rank_source: ICORE2026
     rank_source_url: https://portal.core.edu.au/conf-ranks/2169/
-  note: "Dates are planned. AAAI style, double-blind review. Full papers up to 11 pages, references/ethics checklist excluded from count."
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Full papers up to 11 pages (8 recommended) in AAAI style including references (checklist and appendices excluded). <b>Note:</b> Dates are planned."
 
 - title: ICWSM
   year: 2026

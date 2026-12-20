@@ -33,14 +33,14 @@
   start: 2027-05-03
   end: 2027-05-07
   tags:
-      - machine-learning
-      - natural-language-processing
-      - robotics
+    - machine-learning
+    - natural-language-processing
+    - robotics
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/922/
-  note: "OpenReview submission"
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/922/
+  note: "<b>Platform:</b> OpenReview."
 
 - title: AAMAS
   year: 2026
@@ -77,11 +77,11 @@
   start: 2026-05-25
   end: 2026-05-29
   tags:
-      - machine-learning
-      - natural-language-processing
-      - robotics
+    - machine-learning
+    - natural-language-processing
+    - robotics
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/922/
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/922/
   note: "OpenReview submission"

@@ -41,11 +41,11 @@
   start: 2026-12-08
   end: 2026-12-11
   tags:
-      - machine-learning
-      - robotics
-      - security-and-privacy
+    - machine-learning
+    - robotics
+    - security-and-privacy
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1701/
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1701/
   note: "<b>Review:</b> Double-blind (two-stage review with early rejection). <b>Length:</b> Max 11 pages of technical content for submission (12 pages for camera-ready) excluding acknowledgements and bibliography (IEEE conference template). <b>Platform:</b> HotCRP (https://rtss26.hotcrp.com/). <b>Preprints:</b> Dual submission strictly prohibited; original unpublished work only (workshop papers with DOI require >=30% new material). <b>Presentation:</b> In-person attendance required (pre-recorded video presentations not permitted). <b>Proceedings:</b> IEEE Xplore."

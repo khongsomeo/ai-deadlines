@@ -16,6 +16,7 @@
       label: Final Decision
       date: "2026-10-16 07:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Siem Reap
   country: Cambodia
   venue: Sokha Angkor Resort
@@ -24,18 +25,18 @@
   start: 2027-01-05
   end: 2027-01-08
   tags:
-      - multimedia
-      - signal-processing
-      - speech-processing
-      - machine-learning
-      - information-retrieval
-      - natural-language-processing
-      - security-and-privacy
-      - human-computer-interaction
+    - multimedia
+    - signal-processing
+    - speech-processing
+    - machine-learning
+    - information-retrieval
+    - natural-language-processing
+    - security-and-privacy
+    - human-computer-interaction
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1143/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1143/
 
 - title: MMM
   year: 2026
@@ -51,18 +52,19 @@
       label: Final Decision
       date: "2025-10-29 07:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Prague
-  country: Czech Republic
+  country: Czechia
   venue: Orea Hotel Pyramida, Bělohorská 24, 169 00, Prague 6
   format: hybrid
   date: January 29-31, 2026
   start: 2026-01-29
   end: 2026-01-31
   tags:
-      - multimedia
-      - speech-processing
-      - signal-processing
+    - multimedia
+    - speech-processing
+    - signal-processing
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1143/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1143/

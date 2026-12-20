@@ -33,13 +33,13 @@
   start: 2026-10-26
   end: 2026-10-30
   tags:
-      - machine-learning
-      - multimedia
-      - security-and-privacy
-      - signal-processing
-      - information-theory
+    - machine-learning
+    - multimedia
+    - security-and-privacy
+    - signal-processing
+    - information-theory
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/76/
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/76/
   note: "<b>Review:</b> Single-blind. <b>Length:</b> Regular papers max 8 pages (up to 2 additional pages with fee, max 10 pages total) in IEEE double-column format including figures, tables, and references; short papers also considered. <b>Platform:</b> EDAS (https://edas.info/N34910). <b>Preprints:</b> Must be unpublished original work not submitted elsewhere. <b>Presentation:</b> In-person in Paris, France (at least one author must attend to present). <b>Proceedings:</b> IEEE Xplore; extended versions of selected papers considered for fast-track in Elsevier Computer Communications."

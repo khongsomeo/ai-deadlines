@@ -21,15 +21,15 @@
   start: 2027-07-19
   end: 2027-07-22
   tags:
-      - human-computer-interaction
-      - machine-learning
-      - data-mining
-      - natural-language-processing
-      - multimedia
+    - human-computer-interaction
+    - machine-learning
+    - data-mining
+    - natural-language-processing
+    - multimedia
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/628/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/628/
 
 - title: ICALT
   year: 2026
@@ -58,12 +58,12 @@
   start: 2026-07-06
   end: 2026-07-09
   tags:
-      - human-computer-interaction
-      - machine-learning
-      - data-mining
-      - natural-language-processing
-      - multimedia
+    - human-computer-interaction
+    - machine-learning
+    - data-mining
+    - natural-language-processing
+    - multimedia
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/628/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/628/

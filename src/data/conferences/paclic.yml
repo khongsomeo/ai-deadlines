@@ -16,6 +16,7 @@
       label: Final Decision
       date: "2026-09-30 23:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Taipei
   country: Taiwan
   venue: National Taiwan University, No. 1, Sec. 4, Roosevelt Rd., Da'an District, Taipei City 106
@@ -24,10 +25,10 @@
   start: 2026-11-10
   end: 2026-11-12
   tags:
-      - natural-language-processing
-      - speech-processing
-      - information-retrieval
+    - natural-language-processing
+    - speech-processing
+    - information-retrieval
   rankings:
-      rank_name: C
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1658/
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1658/

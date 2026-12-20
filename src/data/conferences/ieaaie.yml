@@ -25,17 +25,17 @@
   start: 2027-07-20
   end: 2027-07-22
   tags:
-      - machine-learning
-      - data-mining
-      - computer-vision
-      - natural-language-processing
-      - speech-processing
-      - human-computer-interaction
-      - robotics
+    - machine-learning
+    - data-mining
+    - computer-vision
+    - natural-language-processing
+    - speech-processing
+    - human-computer-interaction
+    - robotics
   rankings:
-      rank_name: C
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1064/
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1064/
 
 - title: IEA/AIE
   year: 2026
@@ -60,14 +60,14 @@
   start: 2026-07-06
   end: 2026-07-09
   tags:
-      - machine-learning
-      - data-mining
-      - computer-vision
-      - natural-language-processing
-      - speech-processing
-      - human-computer-interaction
-      - robotics
+    - machine-learning
+    - data-mining
+    - computer-vision
+    - natural-language-processing
+    - speech-processing
+    - human-computer-interaction
+    - robotics
   rankings:
-      rank_name: C
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1064/
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1064/

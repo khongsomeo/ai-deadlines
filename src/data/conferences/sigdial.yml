@@ -25,16 +25,59 @@
   start: TBD
   end: TBD
   tags:
-      - natural-language-processing
-      - speech-processing
-      - information-retrieval
-      - human-computer-interaction
-      - robotics
-      - machine-learning
+    - natural-language-processing
+    - speech-processing
+    - information-retrieval
+    - human-computer-interaction
+    - robotics
+    - machine-learning
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1729/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1729/
+
+- title: SIGDIAL
+  year: 2026
+  id: sigdial26
+  full_name: 27th Annual Meeting of the Special Interest Group on Discourse and Dialogue
+  link: "https://2026.sigdial.org/"
+  deadlines:
+    - type: abstract
+      label: "Abstract and Title Submission"
+      date: "2026-04-13 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: "Paper Submission (pdf only)"
+      date: "2026-04-20 23:59:00"
+      timezone: UTC-12
+    - type: commitment
+      label: "ARR Reviews released & Commitment Deadline"
+      date: "2026-05-25 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: "Author Notification"
+      date: "2026-06-15 07:59:00"
+      timezone: UTC-12
+  timezone: UTC-12
+  city: Atlanta, GA
+  country: United States
+  venue: Emory Student Center - 605 Asbury Cir, Atlanta, GA 30322
+  format: hybrid
+  date: August 1-5, 2026
+  start: 2026-08-01
+  end: 2026-08-05
+  tags:
+    - natural-language-processing
+    - speech-processing
+    - information-retrieval
+    - human-computer-interaction
+    - robotics
+    - machine-learning
+  rankings:
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1729/
+  note: "ARR January Cycle; <b>Remote presentations will only be considered in exceptional circumstances (e.g., visa or health issues) with prior approval from the organizers.</b>"
 
 - title: SIGDIAL
   year: 2025
@@ -63,58 +106,14 @@
   start: 2025-08-25
   end: 2025-08-27
   tags:
-      - natural-language-processing
-      - speech-processing
-      - information-retrieval
-      - human-computer-interaction
-      - robotics
-      - machine-learning
+    - natural-language-processing
+    - speech-processing
+    - information-retrieval
+    - human-computer-interaction
+    - robotics
+    - machine-learning
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1729/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1729/
   note: "ARR"
-
-- title: SIGDIAL
-  year: 2026
-  id: sigdial26
-  full_name: 27th Annual Meeting of the Special Interest Group on Discourse and Dialogue
-  link: "https://2026.sigdial.org/"
-  deadlines:
-    - type: abstract_deadline
-      label: "Abstract and Title Submission"
-      date: "2026-04-13 23:59:00"
-      timezone: UTC-12
-    - type: submission
-      label: "Paper Submission (pdf only)"
-      date: "2026-04-20 23:59:00"
-      timezone: UTC-12
-    - type: commitment
-      label: "ARR Reviews released & Commitment Deadline"
-      date: "2026-05-25 23:59:00"
-      timezone: UTC-12
-    - type: final_decision
-      label: "Author Notification"
-      date: "2026-06-15 07:59:00"
-      timezone: UTC-12
-  timezone: UTC-12
-  city: Atlanta, GA
-  country: United States
-  venue: Emory Student Center - 605 Asbury Cir, Atlanta, GA 30322
-  format: hybrid
-  date: August 1-5, 2026
-  start: 2026-08-01
-  end: 2026-08-05
-  tags:
-      - natural-language-processing
-      - speech-processing
-      - information-retrieval
-      - human-computer-interaction
-      - robotics
-      - machine-learning
-  rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1729/
-  note: "ARR January Cycle; <b>Remote presentations will only be considered in exceptional circumstances (e.g., visa or health issues) with prior approval from the organizers.</b>"
-

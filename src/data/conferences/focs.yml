@@ -21,12 +21,12 @@
   start: 2026-11-08
   end: 2026-11-11
   tags:
-      - machine-learning
-      - cryptography
-      - information-theory
-      - information-retrieval
-      - security-and-privacy
+    - machine-learning
+    - cryptography
+    - information-theory
+    - information-retrieval
+    - security-and-privacy
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/745/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/745/

@@ -29,14 +29,14 @@
   start: 2027-04-06
   end: 2027-04-08
   tags:
-      - computer-vision
-      - signal-processing
-      - speech-processing
-      - machine-learning
-      - robotics
-      - information-retrieval
-      - security-and-privacy
+    - computer-vision
+    - signal-processing
+    - speech-processing
+    - machine-learning
+    - robotics
+    - information-retrieval
+    - security-and-privacy
   rankings:
-      rank_name: C
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/2333/
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2333/

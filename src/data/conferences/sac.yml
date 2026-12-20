@@ -16,6 +16,7 @@
       label: Final Decision
       date: "2026-11-20 23:59:00"
       timezone: America/New_York
+  timezone: America/New_York
   city: Gwangju
   country: South Korea
   venue: TBD
@@ -24,13 +25,13 @@
   start: 2027-04-05
   end: 2027-04-09
   tags:
-      - machine-learning
-      - natural-language-processing
-      - multimedia
-      - signal-processing
-      - quantum-computing
+    - machine-learning
+    - natural-language-processing
+    - multimedia
+    - signal-processing
+    - quantum-computing
   rankings:
-      rank_name: Multiconference
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/59/
-  note: "Multiconference from CORE2021, B from CORE2020 backwards"
+    rank_name: Multiconference
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/59/
+  note: "<b>Note:</b> Multiconference from CORE2021, B from CORE2020 backwards."

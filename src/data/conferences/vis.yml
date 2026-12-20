@@ -66,12 +66,7 @@
   date: "November 9-13, 2026"
   start: 2026-11-09
   end: 2026-11-13
-  note: |
-    <b>Important Submission Guidelines:</b><br>
-    <b>Page Limit:</b> Strictly 9 pages of content + up to 2 pages of references/acknowledgements/supplemental links.<br>
-    <b>Author List:</b> Must be final by the abstract deadline and cannot be changed later.<br>
-    <b>Anonymity:</b> Both double-blind (recommended) and single-blind submissions are allowed.<br>
-    <b>Revisions:</b> A two-cycle review process; accepted papers appear in a special issue of IEEE TVCG.
+  note: "<b>Important Submission Guidelines:</b><br><b>Page Limit:</b> Strictly 9 pages of content + up to 2 pages of references/acknowledgements/supplemental links.<br><b>Author List:</b> Must be final by the abstract deadline and cannot be changed later.<br><b>Anonymity:</b> Both double-blind (recommended) and single-blind submissions are allowed.<br><b>Revisions:</b> A two-cycle review process; accepted papers appear in a special issue of IEEE TVCG."
   tags:
     - human-computer-interaction
     - machine-learning

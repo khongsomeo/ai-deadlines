@@ -21,12 +21,12 @@
   start: 2027-01-24
   end: 2027-01-25
   tags:
-      - machine-learning
-      - data-mining
-      - security-and-privacy
-      - quantum-computing
+    - machine-learning
+    - data-mining
+    - security-and-privacy
+    - quantum-computing
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1870/
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1870/
   note: "<b>Review:</b> Lightweight double-blind. <b>Length:</b> Max 10 pages in SIAM double-column format (excluding title/abstract on separate first page, references, and appendix). <b>Platform:</b> HotCRP. <b>Preprints:</b> Results accepted by a journal are not allowed; papers under journal review allowed if stated on front page. <b>Presentation:</b> In-person attendance required for speakers. <b>Proceedings:</b> Published by SIAM."

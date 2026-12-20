@@ -25,5 +25,5 @@
     - natural-language-processing
   rankings:
     rank_name: Non-ranked
-    rank_source: IEEEXplore
+    rank_source: IEEE Xplore
     rank_source_url: https://ieeexplore.ieee.org/xpl/conhome/1858120/all-proceedings

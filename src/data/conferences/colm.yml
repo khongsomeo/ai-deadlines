@@ -33,12 +33,12 @@
   start: 2026-10-06
   end: 2026-10-09
   tags:
-      - natural-language-processing
-      - machine-learning
-      - information-retrieval
-      - security-and-privacy
+    - natural-language-processing
+    - machine-learning
+    - information-retrieval
+    - security-and-privacy
   rankings:
-      rank_name: Non-ranked
-      rank_source: ICORE2026
-      rank_source_url: "#"
+    rank_name: Non-ranked
+    rank_source: ICORE2026
+    rank_source_url: "#"
   note: OpenReview submission

@@ -15,16 +15,16 @@
   timezone: UTC-12
   city: Halong Bay
   country: Vietnam
-  venue: TBD 
+  venue: TBD
   format: in-person
   date: November 14-17, 2026
   start: 2026-11-14
   end: 2026-11-17
   tags:
-      - computer-vision
-      - robotics
-      - human-computer-interaction
+    - computer-vision
+    - robotics
+    - human-computer-interaction
   rankings:
-      rank_name: C
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/977/
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/977/

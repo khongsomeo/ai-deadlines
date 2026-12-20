@@ -37,14 +37,14 @@
   start: 2026-09-01
   end: 2026-09-04
   tags:
-      - machine-learning
-      - natural-language-processing
-      - computer-vision
-      - robotics
-      - data-mining
-      - human-computer-interaction
+    - machine-learning
+    - natural-language-processing
+    - computer-vision
+    - robotics
+    - data-mining
+    - human-computer-interaction
   rankings:
-      rank_name: C
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/2340/
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2340/
   note: OpenReview submission

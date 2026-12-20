@@ -49,20 +49,20 @@
       timezone: UTC-12
   timezone: UTC-12
   city: Shenyang
-  country: PR China
+  country: China
   venue: TBD
   format: in-person
   date: November 12-15, 2026
   start: 2026-11-12
   end: 2026-11-15
   tags:
-      - machine-learning
-      - data-mining
-      - natural-language-processing
-      - information-retrieval
-      - security-and-privacy
-      - multimedia
+    - machine-learning
+    - data-mining
+    - natural-language-processing
+    - information-retrieval
+    - security-and-privacy
+    - multimedia
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/642/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/642/

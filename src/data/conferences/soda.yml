@@ -29,13 +29,13 @@
   start: 2027-01-24
   end: 2027-01-27
   tags:
-      - machine-learning
-      - cryptography
-      - security-and-privacy
-      - information-retrieval
-      - information-theory
+    - machine-learning
+    - cryptography
+    - security-and-privacy
+    - information-retrieval
+    - information-theory
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/80/
-  note: "Algorithmic aspects of other areas of computer science. Conference theme mainly accepts combinatorics and discrete mathematics."
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/80/
+  note: "<b>Note:</b> Algorithmic aspects of other areas of computer science; conference theme mainly accepts combinatorics and discrete mathematics."

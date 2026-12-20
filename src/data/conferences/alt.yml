@@ -29,11 +29,11 @@
   start: 2027-03-09
   end: 2027-03-12
   tags:
-      - machine-learning
-      - information-theory
-      - security-and-privacy
+    - machine-learning
+    - information-theory
+    - security-and-privacy
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/106/
-  note: OpenReview submission; Proceedings in PMLR
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/106/
+  note: "<b>Platform:</b> OpenReview. <b>Proceedings:</b> PMLR."

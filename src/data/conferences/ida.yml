@@ -25,12 +25,12 @@
   start: 2027-04-21
   end: 2027-04-23
   tags:
-      - machine-learning
-      - data-mining
+    - machine-learning
+    - data-mining
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/845/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/845/
 
 - title: IDA
   year: 2026
@@ -52,16 +52,16 @@
       timezone: UTC-12
   timezone: UTC-12
   city: Leiden
-  country: The Netherlands
+  country: Netherlands
   venue: Academy Building (Leiden University), Rapenburg 73, 2311 GJ Leiden, The Netherlands
   format: in-person
   date: April 22-24, 2026
   start: 2026-04-22
   end: 2026-04-24
   tags:
-      - machine-learning
-      - data-mining
+    - machine-learning
+    - data-mining
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/845/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/845/

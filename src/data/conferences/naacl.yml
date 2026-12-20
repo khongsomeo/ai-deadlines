@@ -29,10 +29,10 @@
   start: 2027-06-01
   end: 2027-06-05
   tags:
-      - natural-language-processing
-      - speech-processing
+    - natural-language-processing
+    - speech-processing
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1648/
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1648/
   note: "<b>ACL Rolling Review</b>"

@@ -25,20 +25,20 @@
   start: 2027-05-09
   end: 2027-05-14
   tags:
-      - natural-language-processing
-      - human-computer-interaction
-      - data-mining
-      - security-and-privacy
-      - information-retrieval
-      - machine-learning
-      - multimedia
-      - speech-processing
-      - computer-vision
-      - robotics
+    - natural-language-processing
+    - human-computer-interaction
+    - data-mining
+    - security-and-privacy
+    - information-retrieval
+    - machine-learning
+    - multimedia
+    - speech-processing
+    - computer-vision
+    - robotics
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/949/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/949/
 
 - title: COLING
   year: 2025
@@ -52,33 +52,33 @@
       timezone: UTC-12
     - type: commitment
       label: Commitment Deadline
-      date: "2024-10-20 23:59:59"
+      date: "2024-10-20 23:59:00"
       timezone: UTC-12
     - type: final_decision
       label: Author Notification
-      date: "2024-11-29 07:59:59"
+      date: "2024-11-29 07:59:00"
       timezone: UTC-12
   timezone: UTC-12
   city: Abu Dhabi
-  country: UAE
+  country: United Arab Emirates
   venue: Abu Dhabi National Exhibitions Company, Khaleej Al Arabi Street, P.O. Box 5546, Abu Dhabi, United Arab Emirates
   format: hybrid
   date: January 19-24, 2025
   start: 2025-01-19
   end: 2025-01-24
   tags:
-      - natural-language-processing
-      - human-computer-interaction
-      - data-mining
-      - security-and-privacy
-      - information-retrieval
-      - machine-learning
-      - multimedia
-      - speech-processing
-      - computer-vision
-      - robotics
+    - natural-language-processing
+    - human-computer-interaction
+    - data-mining
+    - security-and-privacy
+    - information-retrieval
+    - machine-learning
+    - multimedia
+    - speech-processing
+    - computer-vision
+    - robotics
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/949/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/949/
   note: "Can submit in both <b>ACL Rolling Review</b> and <b>directly</b>"

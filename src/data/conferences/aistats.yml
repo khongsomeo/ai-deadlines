@@ -33,15 +33,15 @@
   start: 2027-05-03
   end: 2027-05-06
   tags:
-      - machine-learning
-      - natural-language-processing
-      - signal-processing
-      - computer-vision
+    - machine-learning
+    - natural-language-processing
+    - signal-processing
+    - computer-vision
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/913/
-  note: "OpenReview submission"
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/913/
+  note: "<b>Platform:</b> OpenReview."
 
 - title: AISTATS
   year: 2026
@@ -78,12 +78,12 @@
   start: 2026-05-02
   end: 2026-05-05
   tags:
-      - machine-learning
-      - natural-language-processing
-      - signal-processing
-      - computer-vision
+    - machine-learning
+    - natural-language-processing
+    - signal-processing
+    - computer-vision
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/913/
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/913/
   note: "OpenReview submission"

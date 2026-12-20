@@ -25,12 +25,11 @@
       date: TBD
       timezone: UTC-12
   timezone: UTC-12
-  place: New York, NY, United States
   city: New York, NY
   country: United States
   venue: Barnard College, Columbia University
   format: in-person
-  date: "October 26 – 30, 2027"
+  date: "October 26-30, 2027"
   start: 2027-10-26
   end: 2027-10-30
   tags:

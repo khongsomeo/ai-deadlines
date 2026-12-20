@@ -21,12 +21,12 @@
   start: 2026-09-03
   end: 2026-09-05
   tags:
-      - machine-learning
-      - natural-language-processing
-      - speech-processing
-      - human-computer-interaction
-      - security-and-privacy
+    - machine-learning
+    - natural-language-processing
+    - speech-processing
+    - human-computer-interaction
+    - security-and-privacy
   rankings:
-      rank_name: C
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/661/
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/661/

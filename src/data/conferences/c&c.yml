@@ -1,6 +1,6 @@
 - title: "C&C"
   year: 2027
-  id: "c&c27"
+  id: candc27
   full_name: 19th Annual ACM Conference on Creativity & Cognition
   link: https://cc.acm.org/2027/
   deadlines:
@@ -29,7 +29,7 @@
   country: Online
   venue: Gather.town (New Gatherleans)
   format: hybrid
-  date: "June 13–16, 2027"
+  date: "June 13-16, 2027"
   start: 2027-06-13
   end: 2027-06-16
   note: '<b>Review:</b> Anonymized review following the ACM CHI relaxed model; no rebuttal phase. <b>Length:</b> Up to 10,000 words excluding title, references, and captions (typical papers ~8,000 words); ACM Primary Article single-column template. <b>Platform:</b> Precision Conference System (PCS). <b>Preprints:</b> Allowed under ACM publication policies. <b>Presentation:</b> Online on the Gather platform (New Gatherleans). <b>Proceedings:</b> ACM Digital Library.'

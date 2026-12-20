@@ -21,7 +21,7 @@
   country: Italy
   venue: Fortezza da Basso
   format: in-person
-  date: September 27 – October 1, 2027
+  date: September 27 - October 1, 2027
   start: 2027-09-27
   end: 2027-10-01
   tags:
@@ -53,6 +53,7 @@
       label: Author Notification
       date: "2026-06-16 07:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Pittsburgh, PA
   country: United States
   venue: DAVID L. LAWRENCE CONVENTION CENTER, 1000 Fort Duquesne Boulevard, Pittsburgh, PA 15222
@@ -61,12 +62,12 @@
   start: 2026-09-27
   end: 2026-10-01
   tags:
-      - robotics
-      - machine-learning
-      - computer-vision
-      - signal-processing
-      - human-computer-interaction
+    - robotics
+    - machine-learning
+    - computer-vision
+    - signal-processing
+    - human-computer-interaction
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/792/
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/792/

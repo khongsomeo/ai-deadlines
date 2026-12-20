@@ -25,16 +25,16 @@
   start: 2026-11-23
   end: 2026-11-27
   tags:
-      - machine-learning
-      - natural-language-processing
-      - human-computer-interaction
-      - data-mining
-      - information-retrieval
-      - robotics
-      - computer-vision
-      - multimedia
+    - machine-learning
+    - natural-language-processing
+    - human-computer-interaction
+    - data-mining
+    - information-retrieval
+    - robotics
+    - computer-vision
+    - multimedia
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1152/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1152/
   note: "Email submission; Single-blind review."

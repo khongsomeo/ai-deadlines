@@ -4,7 +4,7 @@
   full_name: 19th European Conference on Computer Vision
   link: "https://eccv.ecva.net/"
   deadlines:
-    - type: abstract_deadline
+    - type: abstract
       date: "2026-02-26 22:00:00"
       label: "Paper Registration Deadline"
       timezone: UTC+0
@@ -37,15 +37,15 @@
   start: 2026-09-08
   end: 2026-09-13
   tags:
-      - computer-vision
-      - machine-learning
-      - natural-language-processing
-      - signal-processing
-      - robotics
-      - security-and-privacy
-      - multimedia
+    - computer-vision
+    - machine-learning
+    - natural-language-processing
+    - signal-processing
+    - robotics
+    - security-and-privacy
+    - multimedia
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/479/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/479/
   note: "OpenReview submission; All are approximate dates, rebuttal start at reviews released;"

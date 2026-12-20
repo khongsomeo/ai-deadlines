@@ -37,13 +37,13 @@
   start: 2027-08-17
   end: 2027-08-22
   tags:
-      - natural-language-processing
-      - speech-processing
-      - information-retrieval
+    - natural-language-processing
+    - speech-processing
+    - information-retrieval
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/196/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/196/
   note: "<b>Review:</b> Double-blind (two-way anonymized) via January 2027 ACL Rolling Review (ARR); sustainable reviewing policy requires a qualified service contributor per paper (caps: 20 submissions/author, 5 first-author). <b>Length:</b> Long papers max 8 pages, short papers max 4 pages (+1 page for camera-ready; references/limitations/ethics excluded). <b>Platform:</b> OpenReview (via ARR submission and ACL 2027 commitment). <b>Preprints:</b> Dual submissions prohibited; follows ARR anonymity/preprint policies with optional public anonymized preprint on ARR. <b>Presentation:</b> Hybrid (in-person and virtual presentation options; at least one author must register and present). <b>Proceedings:</b> ACL Anthology (Main Conference and Findings of ACL)."
 
 - title: ACL
@@ -53,7 +53,7 @@
   link: "https://2026.aclweb.org/"
   deadlines:
     - type: submission
-      label: Paper Submission (ARR) 
+      label: Paper Submission (ARR)
       date: "2026-01-05 23:59:00"
       timezone: UTC-12
     - type: review_release
@@ -68,6 +68,7 @@
       label: Final Decision
       date: "2026-04-04 07:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: San Diego, CA
   country: United States
   venue: Grand Hyatt Manchester San Diego, 1 Market Place, San Diego, CA 92101
@@ -76,11 +77,11 @@
   start: 2026-07-02
   end: 2026-07-07
   tags:
-      - natural-language-processing
-      - speech-processing
-      - information-retrieval
+    - natural-language-processing
+    - speech-processing
+    - information-retrieval
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/196/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/196/
   note: "<b>January 2026 ACL Rolling Review</b>"

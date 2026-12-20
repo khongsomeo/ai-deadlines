@@ -21,14 +21,14 @@
   start: 2026-11-02
   end: 2026-11-04
   tags:
-      - machine-learning
-      - natural-language-processing
-      - computer-vision
-      - robotics
-      - data-mining
-      - information-retrieval
-      - security-and-privacy
+    - machine-learning
+    - natural-language-processing
+    - computer-vision
+    - robotics
+    - data-mining
+    - information-retrieval
+    - security-and-privacy
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1251/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1251/

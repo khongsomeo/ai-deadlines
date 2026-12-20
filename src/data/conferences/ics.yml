@@ -33,7 +33,7 @@
   country: "United States"
   venue: "TBD"
   format: in-person
-  date: "June 5–11, 2027"
+  date: "June 5-11, 2027"
   start: 2027-06-05
   end: 2027-06-11
   tags:
@@ -95,7 +95,7 @@
   country: "United Kingdom"
   venue: "Assembly Buildings Conference Centre"
   format: in-person
-  date: "July 6–9, 2026"
+  date: "July 6-9, 2026"
   start: 2026-07-06
   end: 2026-07-09
   tags:

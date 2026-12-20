@@ -69,12 +69,12 @@
   start: 2027-06-13
   end: 2027-06-18
   tags:
-      - data-mining
-      - machine-learning
-      - security-and-privacy
-      - information-retrieval
+    - data-mining
+    - machine-learning
+    - security-and-privacy
+    - information-retrieval
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/46/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/46/
   note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 15 pages (ACM acmsmall format) excluding references, plus unlimited references and optional appendix of unlimited length. <b>Platform:</b> EasyChair. <b>Preprints:</b> Drafts/preprints on the web are allowed; dual submissions strictly prohibited. <b>Presentation:</b> Invited for presentation at the SIGMOD/PODS 2027 conference. <b>Proceedings:</b> Published in a PODS 2027 issue of PACMMOD (ACM Digital Library)."

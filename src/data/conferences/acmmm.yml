@@ -30,7 +30,7 @@
       timezone: UTC-12
   timezone: UTC-12
   city: Hong Kong
-  country: China
+  country: Hong Kong
   venue: AsiaWorld-Expo
   format: in-person
   date: November 8-12, 2027
@@ -59,7 +59,7 @@
   full_name: 34th ACM International Conference on Multimedia
   link: "https://2026.acmmm.org/"
   deadlines:
-    - type: abstract_deadline
+    - type: abstract
       label: Paper Registration
       date: "2026-03-25 23:59:00"
       timezone: UTC-12
@@ -83,6 +83,7 @@
       label: Author Notification (Main Track)
       date: "2026-07-09 07:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Rio de Janeiro
   country: Brazil
   venue: Windsor Conventions & Expo Center, R. Martinho de Mesquita, 129 - Barra da Tijuca, Rio de Janeiro - RJ, 22620-220, Brazil.
@@ -113,7 +114,7 @@
   full_name: 33rd ACM International Conference on Multimedia
   link: "https://acmmm2025.org/"
   deadlines:
-    - type: abstract_deadline
+    - type: abstract
       label: Paper Registration
       date: "2025-04-04 23:59:00"
       timezone: UTC-12
@@ -145,6 +146,7 @@
       label: Final Decision (DS & Reproducibility Companion Paper)
       date: "2025-08-26 07:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Dublin
   country: Ireland
   venue: Dublin Royal Convention Centre / Radisson

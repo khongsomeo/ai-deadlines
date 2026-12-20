@@ -37,16 +37,16 @@
   start: 2026-12-04
   end: 2026-12-05
   tags:
-      - computer-vision
-      - machine-learning
-      - speech-processing
-      - human-computer-interaction
-      - multimedia
-      - security-and-privacy
+    - computer-vision
+    - machine-learning
+    - speech-processing
+    - human-computer-interaction
+    - multimedia
+    - security-and-privacy
   rankings:
-      rank_name: Non-ranked
-      rank_source: Springer CCIS
-      rank_source_url: https://link.springer.com/conference/soict
+    rank_name: Non-ranked
+    rank_source: Springer CCIS
+    rank_source_url: https://link.springer.com/conference/soict
 
 - title: SoICT
   year: 2025
@@ -64,7 +64,7 @@
       timezone: UTC+7
     - type: final_decision
       label: Author Notification
-      date: "2025-10-15 07:59:59"
+      date: "2025-10-15 07:59:00"
       timezone: UTC+7
   timezone: UTC+7
   city: Nha Trang
@@ -75,12 +75,12 @@
   start: 2025-12-12
   end: 2025-12-14
   tags:
-      - computer-vision
-      - machine-learning
-      - speech-processing
-      - human-computer-interaction
-      - multimedia
+    - computer-vision
+    - machine-learning
+    - speech-processing
+    - human-computer-interaction
+    - multimedia
   rankings:
-      rank_name: Non-ranked
-      rank_source: Springer CCIS
-      rank_source_url: https://link.springer.com/conference/soict
+    rank_name: Non-ranked
+    rank_source: Springer CCIS
+    rank_source_url: https://link.springer.com/conference/soict

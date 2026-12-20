@@ -25,12 +25,11 @@
       date: "2027-02-01 07:59:00"
       timezone: UTC-12
   timezone: UTC-12
-  place: Dallas, TX, United States
   city: Dallas, TX
   country: United States
   venue: TBD
   format: in-person
-  date: "May 24–27, 2027"
+  date: "May 24-27, 2027"
   start: 2027-05-24
   end: 2027-05-27
   tags:

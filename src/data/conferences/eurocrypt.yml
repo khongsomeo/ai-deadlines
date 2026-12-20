@@ -67,8 +67,8 @@
   start: 2026-05-10
   end: 2026-05-14
   tags:
-      - cryptography
+    - cryptography
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1242/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1242/

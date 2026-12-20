@@ -25,10 +25,10 @@
   start: 2027-02-08
   end: 2027-02-12
   tags:
-      - cryptography
-      - security-and-privacy
+    - cryptography
+    - security-and-privacy
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/533/
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/533/
   note: "<b>Review:</b> Double-blind. <b>Length:</b> Regular papers max 15 pages + references/appendices; short papers max 8 pages + references (no appendices); SoK max 20 pages + references/appendices (LNCS format). <b>Platform:</b> HotCRP. <b>Preprints:</b> arXiv/ePrint allowed; no dual submissions. <b>Presentation:</b> In-person in Barbados. <b>Proceedings:</b> Springer LNCS."

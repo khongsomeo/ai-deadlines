@@ -41,10 +41,10 @@
   start: 2027-10-19
   end: 2027-10-22
   tags:
-      - machine-learning
-      - security-and-privacy
+    - machine-learning
+    - security-and-privacy
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1411/
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1411/
   note: "<b>Review:</b> Double-blind. <b>Length:</b> RES and PER papers max 12 pages including references; TAR papers 6-10 pages including references (IEEE two-column format). <b>Platform:</b> HotCRP. <b>Preprints:</b> arXiv allowed anytime without mentioning ISSRE 2027 submission; no dual submissions. <b>Presentation:</b> In-person in Macau. <b>Proceedings:</b> IEEE CPS (IEEE Xplore)."

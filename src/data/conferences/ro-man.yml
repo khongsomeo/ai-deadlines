@@ -6,18 +6,17 @@
   deadlines:
     - type: submission
       label: "Paper Initial Submission Deadline (Firm)"
-      date: "2027-03-05 23:59:59"
+      date: "2027-03-05 23:59:00"
       timezone: UTC-5
     - type: submission
       label: "Paper Final Submission Deadline (Revision)"
-      date: "2027-03-19 23:59:59"
+      date: "2027-03-19 23:59:00"
       timezone: UTC-5
     - type: final_decision
       label: "Notification of Acceptance"
-      date: "2027-05-07 23:59:59"
+      date: "2027-05-07 23:59:00"
       timezone: UTC-5
   timezone: UTC-5
-  place: Waterloo, Ontario, Canada
   city: Waterloo
   country: Canada
   venue: University of Waterloo
@@ -42,18 +41,17 @@
   deadlines:
     - type: submission
       label: "Regular and Special Session Paper Submission Deadline"
-      date: "2026-03-15 23:59:59"
+      date: "2026-03-15 23:59:00"
       timezone: America/Los_Angeles
     - type: submission
       label: "(Extended) Regular and Special Session Paper Submission Deadline"
-      date: "2026-03-29 23:59:59"
+      date: "2026-03-29 23:59:00"
       timezone: America/Los_Angeles
     - type: final_decision
       label: "Notification of Acceptance"
-      date: "2026-05-29 23:59:59"
+      date: "2026-05-29 23:59:00"
       timezone: America/Los_Angeles
   timezone: America/Los_Angeles
-  place: Kitakyushu, Fukuoka, Japan
   city: Kitakyushu
   country: Japan
   venue: Kitakyushu International Conference Center

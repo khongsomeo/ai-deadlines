@@ -50,18 +50,18 @@
   timezone: UTC-12
   city: Guimarães
   country: Portugal
-  venue: Hotel de Guimarães, Rua Eduardo Manuel de Almeida, 4810-440 Guimarães 
+  venue: Hotel de Guimarães, Rua Eduardo Manuel de Almeida, 4810-440 Guimarães
   format: in-person
   date: September 17-19, 2026
   start: 2026-09-17
   end: 2026-09-19
   tags:
-      - machine-learning
-      - data-mining
-      - natural-language-processing
-      - speech-processing
-      - human-computer-interaction
+    - machine-learning
+    - data-mining
+    - natural-language-processing
+    - speech-processing
+    - human-computer-interaction
   rankings:
-      rank_name: C
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1391/
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1391/

@@ -41,15 +41,15 @@
   start: 2027-06-09
   end: 2027-06-12
   tags:
-      - human-computer-interaction
-      - information-retrieval
-      - machine-learning
-      - data-mining
-      - natural-language-processing
-      - multimedia
-      - security-and-privacy
+    - human-computer-interaction
+    - information-retrieval
+    - machine-learning
+    - data-mining
+    - natural-language-processing
+    - multimedia
+    - security-and-privacy
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1259/
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1259/
   note: "<b>Review:</b> Double-blind (single-blind for Industry track). <b>Length:</b> Long papers max 8 pages + 2 pages references (max 10 pages total); short papers max 4 pages + 2 pages references (max 6 pages total); Industry papers max 4 pages + 1 page references (ACM double-column sigconf format). <b>Platform:</b> EasyChair. <b>Preprints:</b> arXiv and non-peer-reviewed preprints allowed anytime provided anonymity is preserved; dual submission prohibited. <b>Presentation:</b> In-person in Chicago, IL, USA (at least one author must register and present). <b>Proceedings:</b> ACM Digital Library (Open Access via ACM Open or author APC)."

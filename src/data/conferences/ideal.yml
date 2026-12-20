@@ -15,16 +15,16 @@
   timezone: UTC-12
   city: Manchester
   country: United Kingdom
-  venue: The University of Manchester, Oxford Road, Manchester M13 9PL 
+  venue: The University of Manchester, Oxford Road, Manchester M13 9PL
   format: in-person
   date: November 19-21, 2026
   start: 2026-11-19
   end: 2026-11-21
   tags:
-      - machine-learning
-      - data-mining
-      - information-retrieval
+    - machine-learning
+    - data-mining
+    - information-retrieval
   rankings:
-      rank_name: C
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1093/
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1093/

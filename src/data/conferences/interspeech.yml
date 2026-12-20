@@ -24,6 +24,7 @@
       label: Final Decision
       date: "2027-06-02 23:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: São Paulo
   country: Brazil
   venue: Mercado Livre Arena Pacaembu
@@ -32,14 +33,14 @@
   start: 2027-08-29
   end: 2027-09-02
   tags:
-      - signal-processing
-      - speech-processing
-      - natural-language-processing
+    - signal-processing
+    - speech-processing
+    - natural-language-processing
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/494/
-  note: "Short paper maximum 4 pages, 8 pages to long paper."
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/494/
+  note: "<b>Length:</b> Short papers max 4 pages; long papers max 8 pages."
 
 - title: Interspeech
   year: 2026
@@ -67,6 +68,7 @@
       label: Final Decision
       date: "2026-06-05 07:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Sydney
   country: Australia
   venue: International Convention Centre Sydney (ICC Sydney), 14 Darling Drive, Sydney NSW 2000
@@ -75,11 +77,11 @@
   start: 2026-09-27
   end: 2026-10-01
   tags:
-      - signal-processing
-      - speech-processing
-      - natural-language-processing
+    - signal-processing
+    - speech-processing
+    - natural-language-processing
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/494/
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/494/
   note: "Short paper maximum 4 pages, 8 pages to long paper."

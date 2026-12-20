@@ -12,6 +12,7 @@
       label: Journal Paper Submission
       date: "2027-04-30 23:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Darmstadt
   country: Germany
   venue: darmstadtium
@@ -20,13 +21,13 @@
   start: 2027-08-30
   end: 2027-09-03
   tags:
-      - signal-processing
-      - speech-processing
+    - signal-processing
+    - speech-processing
   rankings:
-      rank_name: Non-ranked
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/506/
-  note: Ranked B in CORE2018, discontinued from CORE ranking after that due to "Not CS", still, a well-known SP conference.
+    rank_name: Non-ranked
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/506/
+  note: '<b>Note:</b> Ranked B in CORE2018, discontinued from CORE ranking after that due to "Not CS", still a well-known SP conference.'
 
 - title: EUSIPCO
   year: 2026
@@ -50,6 +51,7 @@
       label: Journal Paper - Author Notification
       date: "2026-05-19 07:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Bruges
   country: Belgium
   venue: Concertgebouw, 'T Zand 34 | 8000 Bruges
@@ -58,10 +60,10 @@
   start: 2026-08-31
   end: 2026-09-04
   tags:
-      - signal-processing
-      - speech-processing
+    - signal-processing
+    - speech-processing
   rankings:
-      rank_name: Non-ranked
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/506/
+    rank_name: Non-ranked
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/506/
   note: Ranked B in CORE2018, discontinued from CORE ranking after that due to "Not CS", still, a well-known SP conference.

@@ -21,14 +21,14 @@
   start: 2027-06-07
   end: 2027-06-11
   tags:
-      - data-mining
-      - natural-language-processing
-      - computer-vision
+    - data-mining
+    - natural-language-processing
+    - computer-vision
   rankings:
-      rank_name: C
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/524/
-  note: "Submission site: http://ejc.komazawa-u.ac.jp/ejc2027review/"
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/524/
+  note: "<b>Platform:</b> http://ejc.komazawa-u.ac.jp/ejc2027review/."
 
 - title: EJC
   year: 2026
@@ -41,7 +41,7 @@
       label: "Paper Submission"
       timezone: UTC-12
     - type: final_decision
-      date: "2026-03-30 07:59:59"
+      date: "2026-03-30 07:59:00"
       label: "Author Notificattion"
       timezone: UTC-12
   timezone: UTC-12
@@ -53,11 +53,11 @@
   start: 2026-06-08
   end: 2026-06-12
   tags:
-      - data-mining
-      - natural-language-processing
-      - computer-vision
+    - data-mining
+    - natural-language-processing
+    - computer-vision
   rankings:
-      rank_name: C
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/524/
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/524/
   note: "Submission site: http://ejc.komazawa-u.ac.jp/ejc2026review/"

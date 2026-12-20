@@ -22,26 +22,27 @@
       timezone: UTC-12
     - type: final_decision
       label: Final Decision
-      date: "2026-11-13 07:59:59"
+      date: "2026-11-13 07:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Valleta
   country: Malta
-  venue: Grand Hotel Excelsior, Great Siege Road, FRN 1810 Valletta, Malta 
+  venue: Grand Hotel Excelsior, Great Siege Road, FRN 1810 Valletta, Malta
   format: hybrid
   date: February 23-25, 2027
   start: 2027-02-23
   end: 2027-02-25
   tags:
-      - machine-learning
-      - natural-language-processing
-      - computer-vision
-      - data-mining
-      - robotics
-      - security-and-privacy
+    - machine-learning
+    - natural-language-processing
+    - computer-vision
+    - data-mining
+    - robotics
+    - security-and-privacy
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/902/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/902/
 
 - title: ICAART
   year: 2026
@@ -55,23 +56,24 @@
       timezone: UTC-12
     - type: final_decision
       label: Final Decision
-      date: "2025-12-04 07:59:59"
+      date: "2025-12-04 07:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Marbella
   country: Spain
-  venue: Barceló Marbella, Urbanizacion Guadalmina Alta 29670 
+  venue: Barceló Marbella, Urbanizacion Guadalmina Alta 29670
   format: hybrid
   date: March 5-7, 2026
   start: 2026-03-05
   end: 2026-03-07
   tags:
-      - machine-learning
-      - natural-language-processing
-      - computer-vision
-      - data-mining
-      - robotics
-      - security-and-privacy
+    - machine-learning
+    - natural-language-processing
+    - computer-vision
+    - data-mining
+    - robotics
+    - security-and-privacy
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/902/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/902/

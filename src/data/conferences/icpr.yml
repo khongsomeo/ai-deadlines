@@ -21,20 +21,20 @@
   start: 2028-08-20
   end: 2028-08-24
   tags:
-      - computer-vision
-      - machine-learning
-      - natural-language-processing
-      - speech-processing
-      - signal-processing
-      - human-computer-interaction
-      - multimedia
-      - robotics
-      - security-and-privacy
+    - computer-vision
+    - machine-learning
+    - natural-language-processing
+    - speech-processing
+    - signal-processing
+    - human-computer-interaction
+    - multimedia
+    - robotics
+    - security-and-privacy
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1169/
-  note: "Deadlines not yet announced."
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1169/
+  note: "<b>Note:</b> Deadlines not yet announced."
 
 - title: ICPR
   year: 2027
@@ -63,27 +63,27 @@
       date: "2027-06-14 07:59:00"
       timezone: UTC-12
   timezone: UTC-12
-  city: ""
-  country: Virtually
-  venue: Virtually
+  city: Online
+  country: Online
+  venue: Online
   format: hybrid
   date: October 4-5-6 and 14-15, 2027
   start: 2027-10-04
   end: 2027-10-15
   tags:
-      - computer-vision
-      - machine-learning
-      - natural-language-processing
-      - speech-processing
-      - signal-processing
-      - human-computer-interaction
-      - multimedia
-      - robotics
-      - security-and-privacy
+    - computer-vision
+    - machine-learning
+    - natural-language-processing
+    - speech-processing
+    - signal-processing
+    - human-computer-interaction
+    - multimedia
+    - robotics
+    - security-and-privacy
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1169/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1169/
   note: "<b>Review:</b> Double-blind peer review; mandatory 2-page self-review after references. <b>Length:</b> Long papers max 15 pages; short papers max 8 pages (excluding references and 2-page self-review; Springer LNCS format). <b>Platform:</b> Microsoft CMT. <b>Preprints:</b> Non-peer-reviewed preprints (e.g. arXiv) permitted without compromising anonymity; dual submission prohibited. <b>Presentation:</b> 100% virtual conference; at least one author must register and present in 2-hour thematic sessions. <b>Proceedings:</b> Springer LNCS (both long and short papers published)."
 
 - title: ICPR
@@ -98,7 +98,7 @@
       timezone: UTC-12
     - type: rebuttal_start
       label: Rebuttal Period Starts
-      date: "2026-03-02 07:59:59"
+      date: "2026-03-02 07:59:00"
       timezone: UTC-12
     - type: rebuttal_end
       label: Rebuttal Period Ends
@@ -106,8 +106,9 @@
       timezone: UTC-12
     - type: final_decision
       label: Final Decision
-      date: "2026-03-31 07:59:59"
+      date: "2026-03-31 07:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Lyon
   country: France
   venue: International Convention Center
@@ -116,13 +117,13 @@
   start: 2026-08-17
   end: 2026-08-21
   tags:
-      - machine-learning
-      - computer-vision
-      - natural-language-processing
-      - speech-processing
-      - human-computer-interaction
+    - machine-learning
+    - computer-vision
+    - natural-language-processing
+    - speech-processing
+    - human-computer-interaction
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1169/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1169/
   note: "Review period start when reviews released."

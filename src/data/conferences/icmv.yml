@@ -33,10 +33,10 @@
   start: 2026-10-15
   end: 2026-10-18
   tags:
-      - machine-learning
-      - computer-vision
-      - robotics
+    - machine-learning
+    - computer-vision
+    - robotics
   rankings:
-      rank_name: C
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1124/
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1124/

@@ -37,12 +37,12 @@
   start: 2027-06-20
   end: 2027-06-25
   tags:
-      - machine-learning
-      - computer-vision
+    - machine-learning
+    - computer-vision
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/604/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/604/
   note: "<b>OpenReview submission</b>; Paper registration and submission deadlines are fixed and will not be extended."
 
 - title: CVPR
@@ -61,7 +61,7 @@
       timezone: UTC-12
     - type: rebuttal_start
       label: Rebuttal Period Start
-      date: "2026-01-22 07:59:59"
+      date: "2026-01-22 07:59:00"
       timezone: UTC-12
     - type: rebuttal_end
       label: Rebuttal Period End
@@ -80,10 +80,10 @@
   start: 2026-06-03
   end: 2026-06-07
   tags:
-      - machine-learning
-      - computer-vision
+    - machine-learning
+    - computer-vision
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/604/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/604/
   note: "<b>OpenReview submission</b>; Rebuttal start when review released."

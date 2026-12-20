@@ -1,7 +1,7 @@
 - title: ICRA
   year: 2027
   id: icra27
-  full_name: 2027 IEEE International Conference on Robotics & Automation 
+  full_name: 2027 IEEE International Conference on Robotics & Automation
   link: "https://2027.ieee-icra.org/"
   deadlines:
     - type: submission
@@ -16,6 +16,7 @@
       label: Author Notification
       date: "2027-01-31 23:59:00"
       timezone: UTC-8
+  timezone: UTC-8
   city: Seoul
   country: South Korea
   venue: Coex, 513, Yeongdong-daero, Gangnam-gu, 06164 Seoul
@@ -24,8 +25,8 @@
   start: 2027-05-24
   end: 2027-05-28
   tags:
-      - robotics
+    - robotics
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/2051/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2051/

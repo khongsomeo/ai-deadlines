@@ -21,11 +21,11 @@
   start: 2026-08-24
   end: 2026-08-26
   tags:
-      - machine-learning
-      - computer-vision
-      - multimedia
-      - information-retrieval
+    - machine-learning
+    - computer-vision
+    - multimedia
+    - information-retrieval
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1766/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1766/

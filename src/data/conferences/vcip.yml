@@ -21,13 +21,13 @@
   start: 2026-12-13
   end: 2026-12-16
   tags:
-      - computer-vision
-      - signal-processing
-      - multimedia
-      - machine-learning
-      - security-and-privacy
-      - human-computer-interaction
+    - computer-vision
+    - signal-processing
+    - multimedia
+    - machine-learning
+    - security-and-privacy
+    - human-computer-interaction
   rankings:
-      rank_name: C
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1757/
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1757/

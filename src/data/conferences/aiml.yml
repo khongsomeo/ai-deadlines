@@ -26,13 +26,14 @@
       timezone: UTC-12
   timezone: UTC-12
   city: Amsterdam
-  country: The Netherlands
+  country: Netherlands
   venue: Building A, Roeterseiland Campus, University of Amsterdam
   format: in-person
   date: "June 29 - July 3, 2026"
   start: 2026-06-29
   end: 2026-07-03
-  tags: []
+  tags:
+    - machine-learning
   rankings:
     rank_name: B
     rank_source: ICORE2026

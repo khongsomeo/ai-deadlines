@@ -12,7 +12,7 @@
       date: "2026-08-20 23:59:00"
       label: Paper Submission
       timezone: UTC-12
-    - type: review_released
+    - type: review_release
       label: Initial Notification
       date: "2026-10-29 07:59:00"
       timezone: UTC-12
@@ -33,13 +33,13 @@
   start: 2027-02-08
   end: 2027-02-11
   tags:
-      - human-computer-interaction
-      - natural-language-processing
-      - machine-learning
-      - security-and-privacy
-      - multimedia
+    - human-computer-interaction
+    - natural-language-processing
+    - machine-learning
+    - security-and-privacy
+    - multimedia
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1101/
-  note: "NLP topics related to Large Language Models and Agentic AI - please check on the website."
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1101/
+  note: "<b>Note:</b> NLP topics related to Large Language Models and Agentic AI - please check on the website."

@@ -70,12 +70,12 @@
   end: 2027-10-15
   note: "<b>Note:</b> Dates from official Draft CFP for community feedback (finalized CFP pending). 3-day grace period for online artifact upload (anonymous URL must still be in paper/HotCRP by full paper deadline). 7-paper submission cap per author per cycle."
   tags:
-      - cryptography
-      - security-and-privacy
+    - cryptography
+    - security-and-privacy
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/12/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/12/
 
 - title: CCS
   year: 2026
@@ -145,16 +145,16 @@
       timezone: UTC-12
   timezone: UTC-12
   city: The Hague
-  country: The Netherlands
+  country: Netherlands
   venue: The World Forum, Churchillplein 10, 2517 JW Den Haag
   format: in-person
   date: November 15-19, 2026
   start: 2026-11-15
   end: 2026-11-19
   tags:
-      - cryptography
-      - security-and-privacy
+    - cryptography
+    - security-and-privacy
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/12/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/12/

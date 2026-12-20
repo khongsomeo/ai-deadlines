@@ -17,13 +17,13 @@
       date: "2027-04-02 23:59:00"
       timezone: UTC-12
   timezone: UTC-12
-  city: TBD
-  country: TBD
-  venue: TBD
+  city: Philadelphia, PA
+  country: United States
+  venue: Cesium
   format: in-person
-  date: "May 2027"
-  start: 2027-05-01
-  end: 2027-05-31
+  date: "May 24-26, 2027"
+  start: 2027-05-24
+  end: 2027-05-26
   tags:
     - human-computer-interaction
     - computer-vision

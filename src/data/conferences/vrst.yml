@@ -6,11 +6,11 @@
   deadlines:
     - type: abstract
       label: Paper Abstracts Submission Due
-      date: "2026-06-17 23:59:59"
+      date: "2026-06-17 23:59:00"
       timezone: UTC-12
     - type: submission
       label: Papers (all materials) Submission Due
-      date: "2026-06-24 23:59:59"
+      date: "2026-06-24 23:59:00"
       timezone: UTC-12
     - type: final_decision
       label: Author Notification for Papers
@@ -18,11 +18,11 @@
       timezone: UTC-12
     - type: submission
       label: Revised Papers Submission Due
-      date: "2026-09-04 23:59:59"
+      date: "2026-09-04 23:59:00"
       timezone: UTC-12
     - type: submission
       label: (Extended) Revised Papers Submission Due
-      date: "2026-09-06 23:59:59"
+      date: "2026-09-06 23:59:00"
       timezone: UTC-12
     - type: final_decision
       label: Final Author Notification for Papers

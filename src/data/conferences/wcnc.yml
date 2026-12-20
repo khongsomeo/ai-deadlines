@@ -13,7 +13,6 @@
       date: "2027-01-15 07:59:00"
       timezone: UTC-12
   timezone: UTC-12
-  place: "Panama City, Panama"
   city: "Panama City"
   country: "Panama"
   venue: "Hilton Panama"
@@ -49,7 +48,6 @@
       date: "2026-01-11 07:59:00"
       timezone: UTC-12
   timezone: UTC-12
-  place: "Kuala Lumpur, Malaysia"
   city: "Kuala Lumpur"
   country: "Malaysia"
   venue: "Kuala Lumpur Convention Centre (KLCC)"

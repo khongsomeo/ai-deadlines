@@ -6,7 +6,7 @@
   deadlines:
     - type: submission
       label: (1st round) Paper Submission
-      date: "2026-07-15 23:59:59"
+      date: "2026-07-15 23:59:00"
       timezone: UTC-12
     - type: rebuttal_start
       label: (1st round) Rebuttal Period Start
@@ -22,7 +22,7 @@
       timezone: UTC-12
     - type: submission
       label: (2nd round) Paper Submission
-      date: "2026-10-15 23:59:59"
+      date: "2026-10-15 23:59:00"
       timezone: UTC-12
     - type: rebuttal_start
       label: (2nd round) Rebuttal Period Start
@@ -38,7 +38,7 @@
       timezone: UTC-12
     - type: submission
       label: (3rd round) Paper Submission
-      date: "2027-01-15 23:59:59"
+      date: "2027-01-15 23:59:00"
       timezone: UTC-12
     - type: rebuttal_start
       label: (3rd round) Rebuttal Period Start
@@ -54,7 +54,7 @@
       timezone: UTC-12
     - type: submission
       label: (4th round) Paper Submission
-      date: "2027-04-15 23:59:59"
+      date: "2027-04-15 23:59:00"
       timezone: UTC-12
     - type: rebuttal_start
       label: (4th round) Rebuttal Period Start
@@ -73,7 +73,7 @@
   country: Mexico
   venue: TBD
   format: in-person
-  date: "September 6–9, 2027"
+  date: "September 6-9, 2027"
   start: 2027-09-06
   end: 2027-09-09
   tags:

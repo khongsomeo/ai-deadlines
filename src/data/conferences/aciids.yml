@@ -20,6 +20,7 @@
       label: Final Decision
       date: "TBD"
       timezone: UTC-12
+  timezone: UTC-12
   city: Bali
   country: Indonesia
   venue: Bali Dynasty Resort
@@ -28,17 +29,16 @@
   start: 2027-04-05
   end: 2027-04-07
   tags:
-      - machine-learning
-      - natural-language-processing
-      - speech-processing
-      - computer-vision
-      - robotics
-      - quantum-computing
+    - machine-learning
+    - natural-language-processing
+    - speech-processing
+    - computer-vision
+    - robotics
+    - quantum-computing
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/2188/
-
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2188/
 
 - title: ACIIDS
   year: 2026
@@ -54,6 +54,7 @@
       label: Final Decision
       date: "2026-01-31 07:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Kaohsiung
   country: Taiwan
   venue: No. 311號, Qixian 1st Rd, Sinsing District, Kaohsiung City, Taiwan 800
@@ -62,13 +63,13 @@
   start: 2026-04-13
   end: 2026-04-15
   tags:
-      - machine-learning
-      - natural-language-processing
-      - speech-processing
-      - computer-vision
-      - robotics
+    - machine-learning
+    - natural-language-processing
+    - speech-processing
+    - computer-vision
+    - robotics
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/2188/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2188/
   note: "<b>Hard deadline; Submission max. 15 pages;</b>"

@@ -8,7 +8,7 @@
       label: Paper Submission
       date: "2027-01-29 23:59:00"
       timezone: UTC-12
-    - type: reviews_released
+    - type: review_release
       label: Reviews Released
       date: "2027-03-29 07:59:00"
       timezone: UTC-12
@@ -37,9 +37,9 @@
   start: 2027-06-28
   end: 2027-07-02
   tags:
-      - machine-learning
-      - quantum-computing
+    - machine-learning
+    - quantum-computing
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/124/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/124/

@@ -44,6 +44,9 @@
   date: "June 28 - July 2, 2027"
   start: 2027-06-28
   end: 2027-07-02
+  tags:
+    - security-and-privacy
+    - machine-learning
   rankings:
     rank_name: A
     rank_source: ICORE2026

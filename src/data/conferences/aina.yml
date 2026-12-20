@@ -1,6 +1,6 @@
 - title: AINA
   year: 2027
-  id: aina26
+  id: aina27
   full_name: The 41st International Conference on Advanced Information Networking and Applications
   link: "https://voyager.ce.fit.ac.jp/conf/aina/2027/"
   deadlines:
@@ -33,12 +33,12 @@
   start: 2027-03-24
   end: 2027-03-26
   tags:
-      - information-theory
-      - multimedia
-      - data-mining
-      - security-and-privacy
-      - machine-learning
+    - information-theory
+    - multimedia
+    - data-mining
+    - security-and-privacy
+    - machine-learning
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/890/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/890/

@@ -29,20 +29,20 @@
   start: 2027-07-19
   end: 2027-07-21
   tags:
-      - machine-learning
-      - data-mining
-      - natural-language-processing
-      - computer-vision
-      - security-and-privacy
+    - machine-learning
+    - data-mining
+    - natural-language-processing
+    - computer-vision
+    - security-and-privacy
   rankings:
-      rank_name: C
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/2302/
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2302/
 
 - title: DATA
   year: 2026
   id: data26
-  full_name: The 15th International Conference on Data Science, Technology and Applications 
+  full_name: The 15th International Conference on Data Science, Technology and Applications
   link: "https://data.scitevents.org/"
   deadlines:
     - type: submission
@@ -51,7 +51,7 @@
       timezone: UTC-12
     - type: final_decision
       label: Author Notification
-      date: "2026-04-30 07:59:59"
+      date: "2026-04-30 07:59:00"
       timezone: UTC-12
     - type: submission
       label: (Late-Breaking) Paper Submission
@@ -59,7 +59,7 @@
       timezone: UTC-12
     - type: final_decision
       label: (Late-Breaking) Author Notification
-      date: "2026-06-05 07:59:59"
+      date: "2026-06-05 07:59:00"
       timezone: UTC-12
   timezone: UTC-12
   city: Porto
@@ -70,12 +70,12 @@
   start: 2026-07-16
   end: 2026-07-18
   tags:
-      - machine-learning
-      - data-mining
-      - natural-language-processing
-      - computer-vision
-      - security-and-privacy
+    - machine-learning
+    - data-mining
+    - natural-language-processing
+    - computer-vision
+    - security-and-privacy
   rankings:
-      rank_name: C
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/2302/
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2302/

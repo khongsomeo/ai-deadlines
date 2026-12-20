@@ -25,20 +25,19 @@
   country: Mexico
   venue: CENTRO DE CONVENCIONES DE PUEBLA WILLIAM O. JENKINS
   format: in-person
-  date: May 10-14, 2027
-  start: 2027-05-10
-  end: 2027-05-14
+  date: September 7-10, 2026
+  start: 2026-09-07
+  end: 2026-09-10
   tags:
-      - natural-language-processing
-      - speech-processing
-      - human-computer-interaction
-      - robotics
-      - machine-learning
-      - computer-vision
-      - security-and-privacy
-      - multimedia
+    - natural-language-processing
+    - speech-processing
+    - human-computer-interaction
+    - robotics
+    - machine-learning
+    - computer-vision
+    - security-and-privacy
+    - multimedia
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/901/
-
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/901/

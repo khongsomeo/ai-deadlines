@@ -20,6 +20,7 @@
       label: Final Decision
       date: "2027-01-13 07:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Toronto
   country: Canada
   venue: TBD
@@ -28,16 +29,16 @@
   start: 2027-05-16
   end: 2027-05-21
   tags:
-      - machine-learning
-      - signal-processing
-      - speech-processing
-      - computer-vision
-      - quantum-computing
+    - machine-learning
+    - signal-processing
+    - speech-processing
+    - computer-vision
+    - quantum-computing
   rankings:
-      rank_name: Multiconference
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/2042/
-  note: "Ranked B back in CORE2023, now considered as a series of conferences. Authors of papers published or accepted in IEEE SPS and Eurasip journals may present their work at ICASSP 2027. These papers will not be re-reviewed or included in the proceedings."
+    rank_name: Multiconference
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2042/
+  note: "<b>Note:</b> Ranked B back in CORE2023, now considered as a series of conferences. <b>Proceedings:</b> Authors of papers published or accepted in IEEE SPS and EURASIP journals may present their work at ICASSP 2027 (not re-reviewed or included in the proceedings)."
 
 - title: ICASSP
   year: 2026
@@ -59,8 +60,9 @@
       timezone: UTC-12
     - type: final_decision
       label: Final Decision
-      date: "2026-01-16 07:59:59"
+      date: "2026-01-16 07:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Barcelona
   country: Spain
   venue: Barcelona International Convention Centre (CCIB), Plaça de Willy Brandt, 11-14, Sant Martí
@@ -69,11 +71,11 @@
   start: 2026-05-04
   end: 2026-05-08
   tags:
-      - machine-learning
-      - signal-processing
-      - speech-processing
-      - computer-vision
+    - machine-learning
+    - signal-processing
+    - speech-processing
+    - computer-vision
   rankings:
-      rank_name: B
-      rank_source: CORE2023
-      rank_source_url: https://portal.core.edu.au/conf-ranks/2042/
+    rank_name: B
+    rank_source: CORE2023
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2042/

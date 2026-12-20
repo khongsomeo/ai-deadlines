@@ -60,6 +60,9 @@
   date: "October 10-15, 2027"
   start: 2027-10-10
   end: 2027-10-15
+  tags:
+    - security-and-privacy
+    - machine-learning
   rankings:
     rank_name: A
     rank_source: ICORE2026

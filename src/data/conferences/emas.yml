@@ -17,12 +17,11 @@
       date: "2027-03-05 07:59:00"
       timezone: UTC-12
   timezone: UTC-12
-  place: Hanoi, Vietnam
   city: Hanoi
   country: Vietnam
   venue: TBD
   format: in-person
-  date: May 3–4, 2027
+  date: May 3-4, 2027
   start: 2027-05-03
   end: 2027-05-04
   note: '<b>Review:</b> Single-blind. <b>Length:</b> Regular papers max 16 pages; short papers max 8 pages; student papers max 6 pages; tools/demo papers max 4 pages (excluding references and appendices, LNCS format). <b>Preprints:</b> Original work not submitted elsewhere. <b>Presentation:</b> In-person in Hanoi, Vietnam (co-located with AAMAS 2027). <b>Proceedings:</b> Accepted papers considered for post-proceedings in Springer LNAI.'
@@ -65,12 +64,11 @@
       date: "2026-03-27 07:59:00"
       timezone: UTC-12
   timezone: UTC-12
-  place: Paphos, Cyprus
   city: Paphos
   country: Cyprus
   venue: TBD
   format: in-person
-  date: May 25–26, 2026
+  date: May 25-26, 2026
   start: 2026-05-25
   end: 2026-05-26
   note: '<b>Review:</b> Single-blind. <b>Length:</b> Regular papers max 16 pages; short papers max 8 pages (excluding references and appendices). <b>Platform:</b> OpenReview. <b>Preprints:</b> Original work not submitted elsewhere. <b>Presentation:</b> In-person in Paphos, Cyprus. <b>Proceedings:</b> Springer LNAI.'

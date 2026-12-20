@@ -29,12 +29,12 @@
   start: 2027-05-17
   end: 2027-05-20
   tags:
-      - robotics
-      - machine-learning
-      - signal-processing
-      - security-and-privacy
+    - robotics
+    - machine-learning
+    - signal-processing
+    - security-and-privacy
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/725/
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/725/
   note: "<b>Review:</b> Double-blind (double-anonymous; optional two-round review). <b>Length:</b> Max 11 pages of technical content plus unlimited references and acknowledgments (camera-ready max 12 pages; IEEE conference format, 10pt, two-column). <b>Platform:</b> HotCRP. <b>Preprints:</b> Original work not previously published or concurrently submitted elsewhere; workshop extensions with DOI require at least 30% new technical material. <b>Presentation:</b> In-person presentation required (pre-recorded video presentations not permitted). <b>Proceedings:</b> IEEE Xplore."

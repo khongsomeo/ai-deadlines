@@ -1,4 +1,4 @@
-- title: ACML 
+- title: ACML
   year: 2026
   id: acml26
   full_name: The 18th Asian Conference in Machine Learning
@@ -28,7 +28,7 @@
       label: (Journal Track) Submission Deadline
       date: "2026-06-20 23:59:00"
       timezone: UTC-12
-    - type: reviews_released
+    - type: review_release
       label: (Journal Track) 1st round review results released to author (accept, minor revision, or reject)
       date: "2026-08-27 23:59:00"
       timezone: UTC-12
@@ -49,15 +49,15 @@
   start: 2026-12-01
   end: 2026-12-04
   tags:
-      - machine-learning
-      - natural-language-processing
-      - speech-processing
-      - computer-vision
-      - robotics
+    - machine-learning
+    - natural-language-processing
+    - speech-processing
+    - computer-vision
+    - robotics
   rankings:
-      rank_name: C
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/2174/
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2174/
 
 - title: ACML
   year: 2025
@@ -71,7 +71,7 @@
       timezone: UTC-12
     - type: rebuttal_start
       label: "Rebuttal Period Start"
-      date: "2025-08-04 07:59:59"
+      date: "2025-08-04 07:59:00"
       timezone: UTC-12
     - type: rebuttal_end
       label: "Rebuttal Period End"
@@ -79,7 +79,7 @@
       timezone: UTC-12
     - type: final_decision
       label: "Author Notification"
-      date: "2025-09-01 07:59:59"
+      date: "2025-09-01 07:59:00"
       timezone: UTC-12
   timezone: UTC-12
   city: Taipei
@@ -90,12 +90,12 @@
   start: 2025-12-09
   end: 2025-12-12
   tags:
-      - machine-learning
-      - natural-language-processing
-      - speech-processing
-      - computer-vision
-      - robotics
+    - machine-learning
+    - natural-language-processing
+    - speech-processing
+    - computer-vision
+    - robotics
   rankings:
-      rank_name: C
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/2174/
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2174/

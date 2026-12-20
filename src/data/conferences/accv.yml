@@ -4,7 +4,7 @@
   full_name: Asian Conference on Computer Vision
   link: "https://accv2026.org/"
   deadlines:
-    - type: abstract_deadline
+    - type: abstract
       label: Paper Registration
       date: "2026-07-03 23:59:00"
       timezone: UTC-12
@@ -28,6 +28,7 @@
       label: Final Decision
       date: "2026-09-20 07:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Osaka
   country: Japan
   venue: Osaka International Convention Center (Grand Cube Osaka).
@@ -36,13 +37,13 @@
   start: 2026-12-16
   end: 2026-12-18
   tags:
-      - computer-vision
-      - machine-learning
-      - natural-language-processing
-      - signal-processing
-      - robotics
+    - computer-vision
+    - machine-learning
+    - natural-language-processing
+    - signal-processing
+    - robotics
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/167/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/167/
   note: "Rebuttal start at the same time reviews released."

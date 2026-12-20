@@ -29,9 +29,9 @@
   start: 2027-07-12
   end: 2027-07-16
   tags:
-      - machine-learning
+    - machine-learning
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/556/
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/556/
   note: "<b>Review:</b> Double-blind. <b>Length:</b> Regular full papers max 8 pages excluding references (appendices as supplementary material); poster-only papers max 4 pages including references. <b>Template:</b> ACM acmart sigconf (\\documentclass[dvipsnames, format=sigconf, anonymous=true, review=true]{acmart}). <b>Preprints:</b> arXiv allowed. <b>Presentation:</b> In-person in Kraków, Poland. <b>Proceedings:</b> ACM Digital Library (Main Proceedings for full papers, Companion Proceedings for poster-only papers)."

@@ -16,7 +16,7 @@
       label: (Round 1) Supplementary Material Submission
       date: "2026-06-28 23:59:00"
       timezone: UTC-12
-    - type: review_released
+    - type: review_release
       label: (Round 1) Reviews and Decisions To Authors
       date: "2026-08-09 23:59:00"
       timezone: UTC-12
@@ -49,18 +49,18 @@
   start: 2027-01-04
   end: 2027-01-08
   tags:
-      - computer-vision
-      - machine-learning
-      - natural-language-processing
-      - signal-processing
-      - robotics
-      - security-and-privacy
-      - multimedia
+    - computer-vision
+    - machine-learning
+    - natural-language-processing
+    - signal-processing
+    - robotics
+    - security-and-privacy
+    - multimedia
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/763/
-  note: "OpenReview submission"
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/763/
+  note: "<b>Platform:</b> OpenReview."
 
 - title: WACV
   year: 2026
@@ -80,7 +80,7 @@
       label: Supplementary Material Submission (Round 1)
       date: "2025-07-18 23:59:00"
       timezone: UTC+0
-    - type: review_released
+    - type: review_release
       label: Reviews and Decisions To Authors (Round 1)
       date: "2025-09-05 06:39:00"
       timezone: UTC+0
@@ -96,7 +96,7 @@
       label: Supplementary Material Submission (Round 2)
       date: "2025-09-19 23:59:00"
       timezone: UTC+0
-    - type: rebuttal_period_end
+    - type: rebuttal_end
       label: Rebuttal and Revision Submission (Round 1)
       date: "2025-09-19 23:59:00"
       timezone: UTC+0
@@ -117,10 +117,10 @@
   start: 2026-03-06
   end: 2026-03-10
   tags:
-      - machine-learning
-      - computer-vision
+    - machine-learning
+    - computer-vision
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/763/
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/763/
   note: "OpenReview submission"

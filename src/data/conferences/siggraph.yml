@@ -18,7 +18,7 @@
     rank_source: ICORE2026
     rank_source_url: "https://portal.core.edu.au/conf-ranks/38/"
   deadlines:
-    - type: abstract_submission
+    - type: abstract
       label: "Submission form deadline"
       date: "2027-01-21 22:00:00"
       timezone: UTC
@@ -51,7 +51,7 @@
     rank_source: CORE2023
     rank_source_url: "https://portal.core.edu.au/conf-ranks/38/"
   deadlines:
-    - type: abstract_submission
+    - type: abstract
       label: "Submission form deadline"
       date: "2026-01-15 22:00:00"
       timezone: UTC

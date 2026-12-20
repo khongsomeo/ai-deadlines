@@ -6,22 +6,21 @@
   deadlines:
     - type: abstract
       label: "Abstract Submission"
-      date: "2026-06-06 23:59:59"
+      date: "2026-06-06 23:59:00"
       timezone: UTC-12
     - type: submission
       label: "Paper Submission"
-      date: "2026-06-13 23:59:59"
+      date: "2026-06-13 23:59:00"
       timezone: UTC-12
     - type: submission
       label: "(Extended) Paper Submission"
-      date: "2026-06-16 23:59:59"
+      date: "2026-06-16 23:59:00"
       timezone: UTC-12
     - type: final_decision
       label: "Notification"
       date: "2026-07-26 07:59:00"
       timezone: UTC-12
   timezone: UTC-12
-  place: Benevento, Italy
   city: Benevento
   country: Italy
   venue: Complesso Sant'Agostino / Auditorium Sant'Agostino, University of Sannio

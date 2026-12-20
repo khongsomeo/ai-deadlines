@@ -73,11 +73,11 @@
   start: 2026-11-03
   end: 2026-11-06
   tags:
-      - data-mining
-      - machine-learning
-      - information-retrieval
+    - data-mining
+    - machine-learning
+    - information-retrieval
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/22/
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/22/
   note: "<b>Review:</b> Single-blind. <b>Length:</b> Regular research & experiment papers max 10 pages excluding references plus up to 2 pages for appendices; short papers max 4 pages including references (ACM two-column format). <b>Platform:</b> EasyChair (https://easychair.org/conferences/?conf=acmsigspatial2026). <b>Preprints:</b> Dual submission prohibited; preprints permitted; generative AI tool usage must be disclosed. <b>Presentation:</b> In-person in Riverside, CA (mandatory registration and presentation). <b>Proceedings:</b> ACM Digital Library (Open Access via ACM OPEN)."

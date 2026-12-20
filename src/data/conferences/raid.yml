@@ -33,11 +33,11 @@
   start: TBD
   end: TBD
   tags:
-      - security-and-privacy
-      - cryptography
-      - machine-learning
+    - security-and-privacy
+    - cryptography
+    - machine-learning
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1408/
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1408/
   note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 20 pages excluding references (Springer LNCS template) with unlimited appendices. <b>Platform:</b> HotCRP. <b>Preprints:</b> Preprints permitted without compromising double-blind review anonymity; dual submissions prohibited. <b>Presentation:</b> In-person in Chicago, IL. <b>Proceedings:</b> Springer LNCS."

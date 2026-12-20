@@ -45,13 +45,13 @@
   start: 2026-11-07
   end: 2026-11-11
   tags:
-      - machine-learning
-      - data-mining
-      - natural-language-processing
-      - speech-processing
-      - computer-vision
-      - robotics
+    - machine-learning
+    - data-mining
+    - natural-language-processing
+    - speech-processing
+    - computer-vision
+    - robotics
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/25/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/25/

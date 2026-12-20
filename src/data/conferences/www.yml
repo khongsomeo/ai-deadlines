@@ -41,18 +41,18 @@
   start: 2027-05-10
   end: 2027-05-14
   tags:
-      - machine-learning
-      - multimedia
-      - computer-vision
-      - natural-language-processing
-      - information-retrieval
-      - data-mining
-      - security-and-privacy
-      - cryptography
+    - machine-learning
+    - multimedia
+    - computer-vision
+    - natural-language-processing
+    - information-retrieval
+    - data-mining
+    - security-and-privacy
+    - cryptography
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1548/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1548/
 
 - title: WWW
   year: 2026
@@ -82,22 +82,22 @@
       timezone: UTC-12
   timezone: UTC-12
   city: Dubai
-  country: UAE
+  country: United Arab Emirates
   venue: Al Kheeran, Dubai Festival City, Dubai, United Arab Emirates
   format: in-person
   date: June 29 - July 03, 2026
   start: 2026-06-29
   end: 2026-07-03
   tags:
-      - machine-learning
-      - multimedia
-      - computer-vision
-      - natural-language-processing
-      - information-retrieval
-      - data-mining
-      - security-and-privacy
-      - cryptography
+    - machine-learning
+    - multimedia
+    - computer-vision
+    - natural-language-processing
+    - information-retrieval
+    - data-mining
+    - security-and-privacy
+    - cryptography
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1548/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1548/

@@ -25,14 +25,14 @@
   start: 2026-12-07
   end: 2026-12-09
   tags:
-      - signal-processing
-      - speech-processing
-      - computer-vision
-      - multimedia
+    - signal-processing
+    - speech-processing
+    - computer-vision
+    - multimedia
   rankings:
-      rank_name: C
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/701/
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/701/
 
 - title: ISM
   year: 2025
@@ -45,7 +45,7 @@
       label: "Paper Submission"
       timezone: UTC-8
     - type: final_decision
-      date: "2025-10-01 07:59:59"
+      date: "2025-10-01 07:59:00"
       label: Author Notification
       timezone: UTC-8
   timezone: UTC-8
@@ -57,11 +57,11 @@
   start: 2025-12-08
   end: 2025-12-10
   tags:
-      - signal-processing
-      - speech-processing
-      - computer-vision
-      - multimedia
+    - signal-processing
+    - speech-processing
+    - computer-vision
+    - multimedia
   rankings:
-      rank_name: C
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/701/
+    rank_name: C
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/701/

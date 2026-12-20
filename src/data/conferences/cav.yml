@@ -26,18 +26,18 @@
       timezone: UTC-12
   timezone: UTC-12
   city: Amsterdam
-  country: The Netherlands
+  country: Netherlands
   venue: KIT (Royal Tropical Institute)
   format: in-person
   date: July 19-23, 2027
   start: 2027-07-19
   end: 2027-07-23
   tags:
-      - machine-learning
-      - security-and-privacy
-      - quantum-computing
+    - machine-learning
+    - security-and-privacy
+    - quantum-computing
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/331/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/331/
   note: "<b>Review:</b> Two-stage review (double-blind for regular papers, single-blind for tool and application/case study papers; rebuttal for stage two papers). <b>Length:</b> Max 18 pages for regular and tool papers, max 10 pages for application papers, excluding references and appendices (Springer LNCS format). <b>Platform:</b> HotCRP. <b>Preprints:</b> Dual submission is not allowed. arXiv preprints permitted, but authors are strongly encouraged not to post within 1 week before or 1 month after the submission deadline. <b>Presentation:</b> In-person in Amsterdam, The Netherlands. <b>Proceedings:</b> Springer LNCS (special issue invitations to Formal Methods in System Design and Journal of the ACM)."

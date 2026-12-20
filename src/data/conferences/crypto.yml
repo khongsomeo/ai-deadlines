@@ -34,14 +34,14 @@
   end: 2027-08-19
   note: "<b>Review:</b> Papers must be registered 1 week prior to submission; single common AI review unless opted out; designated author required. <b>Preprints:</b> Must follow IACR policy on generative AI. <b>Presentation:</b> Accepted-paper authors are not required to travel to Santa Barbara to attend in person."
   tags:
-      - cryptography
-      - information-theory
-      - security-and-privacy
-      - quantum-computing
+    - cryptography
+    - information-theory
+    - security-and-privacy
+    - quantum-computing
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/94/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/94/
 
 - title: CRYPTO
   year: 2026
@@ -74,9 +74,9 @@
   start: 2026-08-17
   end: 2026-08-20
   tags:
-      - cryptography
-      - information-theory
+    - cryptography
+    - information-theory
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/94/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/94/

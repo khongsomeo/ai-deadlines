@@ -12,6 +12,7 @@
       label: Final Decision
       date: "2027-04-15 23:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Cádiz
   country: Spain
   venue: Edificio Constitución de 1812 (Aulario La Bomba), University of Cadiz
@@ -20,16 +21,16 @@
   start: 2027-09-15
   end: 2027-09-17
   tags:
-      - machine-learning
-      - natural-language-processing
-      - computer-vision
-      - data-mining
-      - quantum-computing
+    - machine-learning
+    - natural-language-processing
+    - computer-vision
+    - data-mining
+    - quantum-computing
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/942/
-  note: "Springer LNAI/LNCS 12-15 pages;"
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/942/
+  note: "<b>Length:</b> 12-15 pages. <b>Proceedings:</b> Springer LNAI/LNCS."
 
 - title: ICCCI
   year: 2026
@@ -43,8 +44,9 @@
       timezone: UTC-12
     - type: final_decision
       label: Final Decision
-      date: "2026-05-15 07:59:59"
+      date: "2026-05-15 07:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Crete
   country: Greece
   venue: Capsis Astoria Hotel 11 Eleftherias Sq., 712 01 Heraklion, Crete
@@ -53,12 +55,12 @@
   start: 2026-09-23
   end: 2026-09-25
   tags:
-      - machine-learning
-      - natural-language-processing
-      - computer-vision
-      - data-mining
+    - machine-learning
+    - natural-language-processing
+    - computer-vision
+    - data-mining
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/942/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/942/
   note: "Springer LNAI/LNCS 12-15 pages;"

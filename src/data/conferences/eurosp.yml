@@ -37,10 +37,10 @@
   start: 2027-07-05
   end: 2027-07-09
   tags:
-      - security-and-privacy
-      - cryptography
+    - security-and-privacy
+    - cryptography
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/2185/
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/2185/
   note: "<b>Review:</b> Double-blind. <b>Length:</b> Max 13 pages of body text (unlimited references and appendices). Must use supplied IEEE A4 LaTeX template. <b>Platform:</b> HotCRP. <b>Preprints:</b> arXiv preprints allowed anytime. <b>Presentation:</b> In-person in Madrid (short talk and poster required; remote allowances for legitimate reasons). <b>Proceedings:</b> IEEE Xplore."

@@ -41,12 +41,12 @@
   start: 2026-12-01
   end: 2026-12-04
   tags:
-      - machine-learning
-      - data-mining
-      - security-and-privacy
-      - quantum-computing
+    - machine-learning
+    - data-mining
+    - security-and-privacy
+    - quantum-computing
   rankings:
-      rank_name: A
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1204/
+    rank_name: A
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1204/
   note: "<b>Review:</b> Double-blind. <b>Length:</b> Initial submission 10-15 pages including references (accepted full papers max 15 pages, short papers max 8 pages, Springer LNCS format). <b>Platform:</b> EasyChair. <b>Preprints:</b> arXiv preprints allowed; dual submissions prohibited. <b>Presentation:</b> In-person in Lodz, Poland. <b>Proceedings:</b> Springer LNCS."

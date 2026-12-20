@@ -45,11 +45,11 @@
   start: 2027-05-17
   end: 2027-05-21
   tags:
-      - data-mining
-      - machine-learning
-      - security-and-privacy
-      - quantum-computing
+    - data-mining
+    - machine-learning
+    - security-and-privacy
+    - quantum-computing
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/986/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/986/

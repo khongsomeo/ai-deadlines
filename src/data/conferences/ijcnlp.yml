@@ -16,7 +16,7 @@
       label: Rebuttal Period Ends
       date: "2026-07-13 23:59:00"
       timezone: UTC-12
-    - type: review_released
+    - type: review_release
       label: Meta-review Released
       date: "2026-07-30 07:59:00"
       timezone: UTC-12
@@ -36,21 +36,22 @@
       label: Final Decision
       date: "2026-09-07 07:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Hengqin
-  country: PR China
+  country: China
   venue: Tianmu Melody Convention Exhibition Center, Artificial Island, Tianmu River, Hengqin Island, Zhuhai, PR China
   format: hybrid
   date: November 06-10, 2026
   start: 2026-11-06
   end: 2026-11-10
   tags:
-      - natural-language-processing
-      - speech-processing
-      - information-retrieval
+    - natural-language-processing
+    - speech-processing
+    - information-retrieval
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1317/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1317/
   note: "<b>ACL Rolling Review</b>"
 
 - title: IJCNLP-AACL
@@ -69,7 +70,7 @@
       timezone: UTC-12
     - type: rebuttal_start
       label: Rebuttal Period Starts
-      date: "2025-09-04 07:59:59"
+      date: "2025-09-04 07:59:00"
       timezone: UTC-12
     - type: rebuttal_end
       label: Rebuttal Period Ends
@@ -79,6 +80,7 @@
       label: Final Decision
       date: "2025-10-25 07:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Mumbai
   country: India
   venue: Victor Menezes Convention Centre (VMCC), IIT Bombay
@@ -87,10 +89,10 @@
   start: 2025-12-20
   end: 2025-12-24
   tags:
-      - natural-language-processing
-      - speech-processing
+    - natural-language-processing
+    - speech-processing
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/1317/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/1317/
   note: "<b>ACL Rolling Review</b>"

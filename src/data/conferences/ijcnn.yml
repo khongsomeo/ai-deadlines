@@ -10,8 +10,9 @@
       timezone: UTC-12
     - type: final_decision
       label: Final Decision
-      date: "2027-03-15 07:59:59"
+      date: "2027-03-15 07:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Cape Town
   country: South Africa
   venue:  Cape Town International Convention Centre, 1 Lower Long Street, Cape Town, South Africa
@@ -20,15 +21,15 @@
   start: 2027-06-14
   end: 2027-06-18
   tags:
-      - machine-learning
-      - natural-language-processing
-      - speech-processing
-      - computer-vision
-      - quantum-computing
+    - machine-learning
+    - natural-language-processing
+    - speech-processing
+    - computer-vision
+    - quantum-computing
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/685/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/685/
 
 - title: IJCNN-WCCI
   year: 2026
@@ -42,22 +43,23 @@
       timezone: UTC-12
     - type: final_decision
       label: Final Decision
-      date: "2026-03-15 07:59:59"
+      date: "2026-03-15 07:59:00"
       timezone: UTC-12
+  timezone: UTC-12
   city: Maastricht
-  country: The Netherlands
+  country: Netherlands
   venue: Maastricht Exhibition & Congress Centre (MECC), Forum 100, 6229 GV Maastricht, The Netherlands
   format: hybrid
   date: June 21-26, 2026
   start: 2026-06-21
   end: 2026-06-26
   tags:
-      - machine-learning
-      - speech-processing
-      - computer-vision
-      - robotics
+    - machine-learning
+    - speech-processing
+    - computer-vision
+    - robotics
   rankings:
-      rank_name: B
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/685/
+    rank_name: B
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/685/
   note: "3 events at WCCI: The International Joint Conference on Neural Networks (IJCNN), the IEEE International Conference on Fuzzy Systems (FUZZ-IEEE) and the IEEE Congress on Evolutionary Computation (IEEE CEC) - all 3 ranked B in ICORE2026."

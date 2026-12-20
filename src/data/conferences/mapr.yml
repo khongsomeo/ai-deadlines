@@ -13,12 +13,12 @@
       date: "2026-05-10 23:59:00"
       timezone: Asia/Saigon
     - type: submission
-      label: (Extended) Paper Submission 
+      label: (Extended) Paper Submission
       date: "2026-05-15 23:59:00"
       timezone: Asia/Saigon
     - type: final_decision
       label: Author Notification
-      date: "2026-07-06 23:59:59"
+      date: "2026-07-06 23:59:00"
       timezone: Asia/Saigon
   timezone: Asia/Saigon
   city: Hue
@@ -29,19 +29,18 @@
   start: 2026-08-13
   end: 2026-08-14
   tags:
-      - data-mining
-      - machine-learning
-      - multimedia
-      - natural-language-processing
-      - speech-processing
-      - computer-vision
-      - robotics
+    - data-mining
+    - machine-learning
+    - multimedia
+    - natural-language-processing
+    - speech-processing
+    - computer-vision
+    - robotics
   rankings:
-      rank_name: Non-ranked
-      rank_source: IEEE Xplore
-      rank_source_url: https://dblp.org/db/conf/mapr/index.html
+    rank_name: Non-ranked
+    rank_source: IEEE Xplore
+    rank_source_url: https://dblp.org/db/conf/mapr/index.html
   note: "Authors are required to submit an abstract by <b>May 10, 2026</b> to allow for later editing of submissions"
-
 
 - title: MAPR
   year: 2025
@@ -55,9 +54,9 @@
       timezone: UTC-12
     - type: final_decision
       label: Author Notification
-      date: "2025-07-01 07:59:59"
+      date: "2025-07-01 07:59:00"
       timezone: UTC-12
-  timezone: UTC+7
+  timezone: UTC-12
   city: Nha Trang
   country: Vietnam
   venue: Novotel, Nha Trang , Vietnam
@@ -66,12 +65,12 @@
   start: 2025-08-14
   end: 2025-08-15
   tags:
-      - machine-learning
-      - natural-language-processing
-      - speech-processing
-      - computer-vision
-      - robotics
+    - machine-learning
+    - natural-language-processing
+    - speech-processing
+    - computer-vision
+    - robotics
   rankings:
-      rank_name: Non-ranked
-      rank_source: IEEE Xplore
-      rank_source_url: https://dblp.org/db/conf/mapr/index.html
+    rank_name: Non-ranked
+    rank_source: IEEE Xplore
+    rank_source_url: https://dblp.org/db/conf/mapr/index.html

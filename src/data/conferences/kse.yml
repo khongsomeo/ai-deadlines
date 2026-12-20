@@ -21,16 +21,16 @@
   start: 2026-11-11
   end: 2026-11-14
   tags:
-      - computer-vision
-      - machine-learning
-      - natural-language-processing
-      - human-computer-interaction
-      - security-and-privacy
-      - cryptography
+    - computer-vision
+    - machine-learning
+    - natural-language-processing
+    - human-computer-interaction
+    - security-and-privacy
+    - cryptography
   rankings:
-      rank_name: Non-ranked
-      rank_source: IEEE Xplore
-      rank_source_url: https://ieeexplore.ieee.org/xpl/conhome/1003010/all-proceedings
+    rank_name: Non-ranked
+    rank_source: IEEE Xplore
+    rank_source_url: https://ieeexplore.ieee.org/xpl/conhome/1003010/all-proceedings
 
 - title: KSE
   year: 2025
@@ -44,9 +44,9 @@
       timezone: UTC-12
     - type: final_decision
       label: Author Notification
-      date: "2025-09-01 07:59:59"
+      date: "2025-09-01 07:59:00"
       timezone: UTC-12
-  timezone: UTC+7
+  timezone: UTC-12
   city: Da Lat
   country: Vietnam
   venue: Da Lat University
@@ -55,11 +55,11 @@
   start: 2025-11-06
   end: 2025-11-08
   tags:
-      - computer-vision
-      - machine-learning
-      - natural-language-processing
-      - human-computer-interaction
+    - computer-vision
+    - machine-learning
+    - natural-language-processing
+    - human-computer-interaction
   rankings:
-      rank_name: Non-ranked
-      rank_source: IEEE Xplore
-      rank_source_url: https://ieeexplore.ieee.org/xpl/conhome/1003010/all-proceedings
+    rank_name: Non-ranked
+    rank_source: IEEE Xplore
+    rank_source_url: https://ieeexplore.ieee.org/xpl/conhome/1003010/all-proceedings

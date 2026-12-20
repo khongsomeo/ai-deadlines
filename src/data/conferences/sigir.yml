@@ -25,17 +25,17 @@
   start: 2027-07-18
   end: 2027-07-24
   tags:
-      - natural-language-processing
-      - machine-learning
-      - information-retrieval
-      - multimedia
-      - human-computer-interaction
-      - data-mining
-      - security-and-privacy
+    - natural-language-processing
+    - machine-learning
+    - information-retrieval
+    - multimedia
+    - human-computer-interaction
+    - data-mining
+    - security-and-privacy
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/29/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/29/
 
 - title: SIGIR
   year: 2026
@@ -68,10 +68,10 @@
   start: 2026-07-20
   end: 2026-07-24
   tags:
-      - natural-language-processing
-      - machine-learning
-      - information-retrieval
+    - natural-language-processing
+    - machine-learning
+    - information-retrieval
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/29/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/29/

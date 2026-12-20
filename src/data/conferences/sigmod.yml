@@ -24,7 +24,7 @@
       label: (Round 1) Notification of Accept/Reject/Revision
       date: "2026-04-19 07:59:00"
       timezone: UTC-12
-    - type: revision
+    - type: submission
       label: (Round 1) Revised Paper Submission
       date: "2026-05-19 23:59:00"
       timezone: UTC-12
@@ -52,7 +52,7 @@
       label: (Round 2) Notification of Accept/Reject/Revision
       date: "2026-07-19 07:59:00"
       timezone: UTC-12
-    - type: revision
+    - type: submission
       label: (Round 2) Revised Paper Submission
       date: "2026-08-19 23:59:00"
       timezone: UTC-12
@@ -80,7 +80,7 @@
       label: (Round 3) Notification of Accept/Reject/Revision
       date: "2026-10-19 07:59:00"
       timezone: UTC-12
-    - type: revision
+    - type: submission
       label: (Round 3) Revised Paper Submission
       date: "2026-11-19 23:59:00"
       timezone: UTC-12
@@ -108,7 +108,7 @@
       label: (Round 4) Notification of Accept/Reject/Revision
       date: "2027-01-19 07:59:00"
       timezone: UTC-12
-    - type: revision
+    - type: submission
       label: (Round 4) Revised Paper Submission
       date: "2027-02-19 23:59:00"
       timezone: UTC-12
@@ -125,13 +125,13 @@
   start: 2027-06-13
   end: 2027-06-19
   tags:
-      - machine-learning
-      - natural-language-processing
-      - data-mining
-      - information-retrieval
-      - security-and-privacy
-      - human-computer-interaction
+    - machine-learning
+    - natural-language-processing
+    - data-mining
+    - information-retrieval
+    - security-and-privacy
+    - human-computer-interaction
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/56/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/56/

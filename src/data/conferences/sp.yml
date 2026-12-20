@@ -77,10 +77,10 @@
   start: 2027-05-17
   end: 2027-05-20
   tags:
-      - security-and-privacy
-      - cryptography
-      - machine-learning
+    - security-and-privacy
+    - cryptography
+    - machine-learning
   rankings:
-      rank_name: A*
-      rank_source: ICORE2026
-      rank_source_url: https://portal.core.edu.au/conf-ranks/750/
+    rank_name: A*
+    rank_source: ICORE2026
+    rank_source_url: https://portal.core.edu.au/conf-ranks/750/

@@ -59,17 +59,17 @@
   start: 2026-10-10
   end: 2026-10-12
   tags:
-      - machine-learning
-      - multimedia
-      - natural-language-processing
-      - speech-processing
-      - computer-vision
-      - robotics
-      - human-computer-interaction
+    - machine-learning
+    - multimedia
+    - natural-language-processing
+    - speech-processing
+    - computer-vision
+    - robotics
+    - human-computer-interaction
   rankings:
-      rank_name: Non-ranked
-      rank_source: Springer LNAI
-      rank_source_url: https://link.springer.com/conference/miwai
+    rank_name: Non-ranked
+    rank_source: Springer LNAI
+    rank_source_url: https://link.springer.com/conference/miwai
 
 - title: MIWAI
   year: 2025
@@ -83,7 +83,7 @@
       timezone: UTC-12
     - type: final_decision
       label: Author Notification
-      date: "2025-09-01 07:59:59"
+      date: "2025-09-01 07:59:00"
       timezone: UTC-12
   timezone: UTC-12
   city: Ho Chi Minh City
@@ -94,13 +94,13 @@
   start: 2025-12-03
   end: 2025-12-05
   tags:
-      - machine-learning
-      - natural-language-processing
-      - speech-processing
-      - computer-vision
-      - robotics
-      - human-computer-interaction
+    - machine-learning
+    - natural-language-processing
+    - speech-processing
+    - computer-vision
+    - robotics
+    - human-computer-interaction
   rankings:
-      rank_name: Non-ranked
-      rank_source: Springer LNAI
-      rank_source_url: https://link.springer.com/conference/miwai
+    rank_name: Non-ranked
+    rank_source: Springer LNAI
+    rank_source_url: https://link.springer.com/conference/miwai
