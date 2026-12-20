@@ -6,15 +6,15 @@
   deadlines:
     - type: abstract
       label: Abstract Submission
-      date: TBD
+      date: "2027-03-28 23:59:59"
       timezone: UTC-12
     - type: submission
       label: Paper Submission
-      date: TBD
+      date: "2027-04-01 23:59:59"
       timezone: UTC-12
     - type: final_decision
       label: Author Notification
-      date: TBD
+      date: "2027-05-12 23:59:59"
       timezone: UTC-12
   timezone: UTC-12
   place: Erlangen, Germany
@@ -25,7 +25,7 @@
   date: July 12-16, 2027
   start: 2027-07-12
   end: 2027-07-16
-  note: '<b>Review:</b> Single-blind. <b>Length:</b> Regular papers up to 15 pages in LIPIcs style (excluding references). <b>Platform:</b> EasyChair. <b>Preprints:</b> Permitted. <b>Presentation:</b> In-person in Erlangen, Germany. <b>Proceedings:</b> LIPIcs (open access).'
+  note: '<b>Review:</b> Single-blind. <b>Length:</b> Regular and (Co)Algebraic Pearl papers up to 15 pages in LIPIcs style (excluding references and appendices); tool presentation papers max 5 pages; early idea abstracts max 2 pages. <b>Platform:</b> EasyChair (https://easychair.org/conferences/?conf=calco27). <b>Preprints:</b> Permitted. <b>Presentation:</b> In-person in Erlangen, Germany (co-located with MFPS XLIII). <b>Proceedings:</b> LIPIcs (open access); special issue planned in LMCS.'
   rankings:
     rank_name: B
     rank_source: ICORE2026

@@ -6,20 +6,21 @@
   deadlines:
     - type: submission
       label: Paper Submission
-      date: "TBD"
+      date: "2027-03-16 23:59:00"
       timezone: UTC-12
     - type: final_decision
       label: Final Decision
-      date: "TBD"
+      date: "2027-06-02 23:59:00"
       timezone: UTC-12
   timezone: UTC-12
   city: Linköping
   country: Sweden
-  venue: Collegium, Linköping Science Park, Sweden
+  venue: Collegium, Linköping Science Park and Linköping University, Linköping, Sweden
   format: in-person
   date: August 24-27, 2027
   start: 2027-08-24
   end: 2027-08-27
+  note: "<b>Length:</b> Max 12 pages including references. <b>Platform:</b> Microsoft CMT. <b>Proceedings:</b> Springer LNCS."
   tags:
     - machine-learning
     - natural-language-processing

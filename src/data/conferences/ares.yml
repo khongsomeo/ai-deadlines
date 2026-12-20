@@ -6,15 +6,15 @@
   deadlines:
     - type: abstract
       label: "Abstract Submission Deadline"
-      date: TBD
+      date: "2027-03-04 23:59:59"
       timezone: UTC-12
     - type: submission
       label: "Paper Submission Deadline"
-      date: TBD
+      date: "2027-03-11 23:59:59"
       timezone: UTC-12
     - type: final_decision
       label: "Author Notification"
-      date: TBD
+      date: "2027-05-13 23:59:59"
       timezone: UTC-12
   timezone: UTC-12
   city: "Venice"
@@ -31,4 +31,4 @@
     rank_name: B
     rank_source: ICORE2026
     rank_source_url: "https://portal.core.edu.au/conf-ranks/923/"
-  note: "<b>Review:</b> Double-blind. <b>Length:</b> Full paper max 22 pages, short paper max 11 pages, SoK paper max 22 pages (including references). <b>Platform:</b> EasyChair. <b>Preprints:</b> Allowed to arXiv or other open repositories prior to notification with a different title and without specifying submission to ARES. <b>Presentation:</b> In-person in Venice, Italy (at least one author must register and present). <b>Proceedings:</b> Springer LNCS."
+  note: "<b>Review:</b> Double-blind. <b>Length:</b> Full paper max 22 pages, short paper max 11 pages, SoK paper max 22 pages (including references). <b>Platform:</b> EasyChair (https://easychair.org/conferences?conf=ares2027). <b>Preprints:</b> Allowed to arXiv or other open repositories prior to notification with a different title and without specifying submission to ARES. <b>Presentation:</b> In-person in Venice, Italy (at least one author must register and present). <b>Proceedings:</b> Springer LNCS. No deadline extension."

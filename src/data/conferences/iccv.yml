@@ -32,9 +32,9 @@
   country: Hong Kong
   venue: Hong Kong Convention and Exhibition Centre
   format: in-person
-  date: October 02-08, 2027
-  start: 2027-10-02
-  end: 2027-10-08
+  date: October 3-7, 2027
+  start: 2027-10-03
+  end: 2027-10-07
   tags:
       - computer-vision
       - machine-learning

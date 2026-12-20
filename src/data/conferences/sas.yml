@@ -13,9 +13,9 @@
   country: Czechia
   venue: Diplomat Hotel Prague
   format: in-person
-  date: "October 10-15, 2027"
-  start: 2027-10-10
-  end: 2027-10-15
+  date: "October 11-12, 2027"
+  start: 2027-10-11
+  end: 2027-10-12
   tags:
     - security-and-privacy
     - machine-learning

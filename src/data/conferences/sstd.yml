@@ -41,9 +41,9 @@
   country: United States
   venue: North Carolina State University
   format: in-person
-  date: TBD
-  start: TBD
-  end: TBD
+  date: August 9-11, 2027
+  start: 2027-08-09
+  end: 2027-08-11
   tags:
     - data-mining
     - machine-learning

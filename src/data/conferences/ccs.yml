@@ -4,9 +4,61 @@
   full_name: ACM Conference on Computer and Communications Security
   link: "https://www.sigsac.org/ccs/CCS2027/"
   deadlines:
+    - type: abstract
+      label: (1st cycle) Abstract Submission
+      date: "2027-01-11 23:59:00"
+      timezone: UTC-12
     - type: submission
-      label: Paper Submission
-      date: "TBD"
+      label: (1st cycle) Paper Submission
+      date: "2027-01-15 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (1st cycle) Online Artifact Submission
+      date: "2027-01-18 23:59:00"
+      timezone: UTC-12
+    - type: author_notification
+      label: (1st cycle) Early Rejection
+      date: "2027-03-03 07:59:00"
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: (1st cycle) Rebuttal Period Start
+      date: "2027-03-15 07:59:00"
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: (1st cycle) Rebuttal Period End
+      date: "2027-03-22 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: (1st cycle) Author Notification
+      date: "2027-04-14 07:59:00"
+      timezone: UTC-12
+    - type: abstract
+      label: (2nd cycle) Abstract Submission
+      date: "2027-04-12 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (2nd cycle) Paper Submission
+      date: "2027-04-19 23:59:00"
+      timezone: UTC-12
+    - type: submission
+      label: (2nd cycle) Online Artifact Submission
+      date: "2027-04-22 23:59:00"
+      timezone: UTC-12
+    - type: author_notification
+      label: (2nd cycle) Early Rejection
+      date: "2027-06-02 07:59:00"
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: (2nd cycle) Rebuttal Period Start
+      date: "2027-06-21 07:59:00"
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: (2nd cycle) Rebuttal Period End
+      date: "2027-06-28 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: (2nd cycle) Author Notification
+      date: "2027-07-14 07:59:00"
       timezone: UTC-12
   timezone: UTC-12
   city: Atlanta, GA
@@ -16,6 +68,7 @@
   date: October 11-15, 2027
   start: 2027-10-11
   end: 2027-10-15
+  note: "Dates from official Draft CFP for community feedback (finalized CFP pending). 3-day grace period for online artifact upload (anonymous URL must still be in paper/HotCRP by full paper deadline). 7-paper submission cap per author per cycle."
   tags:
       - cryptography
       - security-and-privacy

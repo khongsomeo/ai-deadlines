@@ -5,16 +5,30 @@
   link: "https://www.auai.org/uai2027/"
   deadlines:
     - type: submission
-      label: Paper submission
-      date: "TBD"
+      label: Paper submission deadline
+      date: "2027-02-26 23:59:00"
+      timezone: UTC-12
+    - type: rebuttal_start
+      label: Reviews released to Authors
+      date: "2027-04-23 23:59:00"
+      timezone: UTC-12
+    - type: rebuttal_end
+      label: Author response/discussion deadline
+      date: "2027-05-07 23:59:00"
+      timezone: UTC-12
+    - type: final_decision
+      label: Author notification
+      date: "2027-06-01 23:59:00"
+      timezone: UTC-12
   timezone: UTC-12
   city: Toronto
   country: Canada
-  venue: TBD
+  venue: The Carlu
   format: hybrid
   date: "August 16-20, 2027"
   start: 2027-08-16
   end: 2027-08-20
+  note: "<b>Length:</b> Max 8 pages main text (unlimited references and appendices). <b>Platform:</b> OpenReview (opens Jan 25, 2027; max 10 papers per author). <b>Proceedings:</b> PMLR."
   tags:
     - machine-learning
   rankings:
